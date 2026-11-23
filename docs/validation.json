@@ -1,0 +1,72 @@
+{
+  "schema_version": "cell.validation.v1",
+  "recorded_at": "2026-11-23T16:49:27.567769+00:00",
+  "manifest_sha256": "d1ad6a308821a857903c6323463ece0fe4b18b6a350b4d18376b2fa21a4770e4",
+  "summary": {
+    "libraries": 3,
+    "files": 270,
+    "bytes": 189853874,
+    "skipped_large_files": 0
+  },
+  "source_verification": {
+    "bytes": 189853874,
+    "command": "verify",
+    "files": 270,
+    "new": 0,
+    "status": "passed",
+    "unchanged": 270
+  },
+  "identical_replay": {
+    "bytes": 189853874,
+    "command": "apply",
+    "files": 270,
+    "new": 0,
+    "status": "passed",
+    "unchanged": 270
+  },
+  "import_and_view_safety_tests": {
+    "status": "passed",
+    "cases": 19,
+    "command": "python3 -m unittest discover -s scripts -p 'test_*.py' -v"
+  },
+  "documentation_links": {
+    "status": "passed",
+    "checked": 31
+  },
+  "structural_scope": "Original selected cells/ports/native attributes summarized; selected GDS/OAS files loaded by KLayout. Exact-name differences retained, no normalization or electrical equivalence claimed.",
+  "skipped_large_files": 0,
+  "no_git_lfs": true,
+  "not_performed": [
+    "Recharacterization",
+    "all-cell/all-PVT electrical simulation",
+    "full library DRC/LVS",
+    "foundry signoff",
+    "automatic repair of pin or cell mismatches"
+  ],
+  "representative_original_fragment_assembly": {
+    "status": "passed",
+    "scope": "GF180 native header/fragments assembled in external workspace and parsed by OpenSTA",
+    "assemblies": [
+      {
+        "header": "gf180mcu/gf180mcu_fd_sc_mcu7t5v0/snapshot_b0d8d89e0578/liberty/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib",
+        "condition": "tt_025C_5v00",
+        "cells": 229,
+        "sha256": "a4853f7ff847f46322a1ed2b873eaf0faa0466465de875e8864e56e0f238535d",
+        "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification"
+      },
+      {
+        "header": "gf180mcu/gf180mcu_fd_io/snapshot_7c52384549cd/liberty/gf180mcu_fd_io__tt_025C_3v30.lib",
+        "condition": "tt_025C_3v30",
+        "cells": 14,
+        "sha256": "97515db3a62f5b971d7b8745a029345dae730bb2dbceed0274ad95ec0122c966",
+        "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification"
+      }
+    ]
+  },
+  "representative_io_pairing": {
+    "status": "passed",
+    "library": "ihp-sg13g2/sg13g2_io/2935954230d6",
+    "cells_paired": 22,
+    "scope": "Exact named cells and port sets across Liberty/LEF/Verilog/CDL; GDS contains all selected IO cells. No ESD or electrical qualification."
+  }
+}

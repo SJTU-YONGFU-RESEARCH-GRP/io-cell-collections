@@ -1,0 +1,671 @@
+{
+  "process": "ics55",
+  "family": "ICsprout_55LLULP1233_IO_251013",
+  "edition": "v1.10.103-IO-251013",
+  "source_key": "ICS55",
+  "license": "Apache-2.0",
+  "notes": [
+    "IO characterization is independent of the missing ICS55 transistor model cards; no transistor simulation qualification is implied."
+  ],
+  "id": "ics55/ICsprout_55LLULP1233_IO_251013/b9a77e690c6f",
+  "source_subdirectory": "IP/IO/ICsprout_55LLULP1233_IO_251013",
+  "tree_sha256": "b9a77e690c6f38280fa207a65380c6ac63c0fa91edd1445b31bb8eb4734b87e8",
+  "views": {
+    "cdl": [
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/cdl/ICSIOA_N55_3P3.cdl"
+    ],
+    "gds": [
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/gds/ICSIOA_N55_3P3_1P6M1TM.gds"
+    ],
+    "lef": [
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/lef/ICSIOA_N55_3P3_1P6M1TM.lef"
+    ],
+    "liberty": [
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib"
+    ],
+    "verilog": [
+      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/verilog/icsIOA_N55_3P3.v"
+    ]
+  },
+  "skipped_large_files": [],
+  "deferred_views": [
+    {
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_125c.lib",
+      "size": 51071,
+      "reason": "single-representation_and_selected-corner_first_batch"
+    },
+    {
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_m40c.lib",
+      "size": 51026,
+      "reason": "single-representation_and_selected-corner_first_batch"
+    }
+  ],
+  "validation": "readable_views_with_pairing_observations",
+  "source_notice_paths": [
+    "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/source_notices/58889a0f774b_LICENSE"
+  ],
+  "missing_views": [],
+  "structural_summary": {
+    "cell_counts": {
+      "cdl": 69,
+      "gds": 24,
+      "lef": 23,
+      "liberty": 12,
+      "verilog": 13
+    },
+    "pairing": {
+      "lef": {
+        "cells_in_view": 23,
+        "cells_also_in_liberty": 12,
+        "liberty_cells_not_observed_in_view": [],
+        "extra_view_cells": [
+          "P65_1233_CORNER",
+          "P65_1233_CUT",
+          "P65_1233_FILLER0005",
+          "P65_1233_FILLER001",
+          "P65_1233_FILLER01",
+          "P65_1233_FILLER1",
+          "P65_1233_FILLER10",
+          "P65_1233_FILLER2",
+          "P65_1233_FILLER20",
+          "P65_1233_FILLER5",
+          "P65_1233_FILLER50"
+        ],
+        "pin_set_differences": [
+          {
+            "cell": "P65_1233_PAR",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_PAR_5",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_PBMUX",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_PWE",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD1",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD1A",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD3",
+            "liberty_only": [],
+            "view_only": [
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDDIO3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS1",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS1A",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSSIO3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS"
+            ]
+          }
+        ],
+        "scope": "Exact original names only; no bus/rail/conditional-port normalization and no electrical equivalence claim."
+      },
+      "verilog": {
+        "cells_in_view": 13,
+        "cells_also_in_liberty": 12,
+        "liberty_cells_not_observed_in_view": [],
+        "extra_view_cells": [
+          "P65_1233_CUT"
+        ],
+        "pin_set_differences": [
+          {
+            "cell": "P65_1233_PAR",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_PAR_5",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_PBMUX",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_PWE",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD1",
+            "liberty_only": [],
+            "view_only": [
+              "VDDIO",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD1A",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD3",
+            "liberty_only": [],
+            "view_only": [
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS1",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS1A",
+            "liberty_only": [],
+            "view_only": [
+              "VDDA"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSSIO3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS"
+            ]
+          }
+        ],
+        "scope": "Exact original names only; no bus/rail/conditional-port normalization and no electrical equivalence claim."
+      },
+      "cdl": {
+        "cells_in_view": 69,
+        "cells_also_in_liberty": 12,
+        "liberty_cells_not_observed_in_view": [],
+        "extra_view_cells": [
+          "MUX_PAD",
+          "P65_1233_CUT",
+          "P65_1233_PWE_lever_shift",
+          "P65_1233_PWE_nand",
+          "P65_1233_PWE_shimit",
+          "inv2",
+          "inv4",
+          "inv_1p_2n",
+          "inv_4p_2n",
+          "inv_5p_2n",
+          "inv_NW08",
+          "invio",
+          "level_shifter",
+          "level_shifter_invn1u",
+          "level_shifter_invn2u",
+          "level_shifter_invn8u",
+          "mom_2t",
+          "mom_3t",
+          "nand2",
+          "nor2",
+          "nor2_w2",
+          "re_alpa_2t",
+          "re_alpa_3t",
+          "re_hrpo_2t",
+          "re_hrpo_3t",
+          "re_m1_2t",
+          "re_m1_3t",
+          "re_m2_2t",
+          "re_m2_3t",
+          "re_m3_2t",
+          "re_m3_3t",
+          "re_m4_2t",
+          "re_m4_3t",
+          "re_ndif_2t",
+          "re_ndif_3t",
+          "re_ndif_sab_2t",
+          "re_ndif_sab_3t",
+          "re_npo_2t",
+          "re_npo_3t",
+          "re_npo_sab_2t",
+          "re_npo_sab_3t",
+          "re_nwaa_2t",
+          "re_nwaa_3t",
+          "re_nwsti_2t",
+          "re_nwsti_3t",
+          "re_pdif_2t",
+          "re_pdif_3t",
+          "re_pdif_sab_2t",
+          "re_pdif_sab_3t",
+          "re_ppo_2t",
+          "re_ppo_3t",
+          "re_ppo_sab_2t",
+          "re_ppo_sab_3t",
+          "re_tm2_2t",
+          "re_tm2_3t",
+          "var1p2_npd_nw_lp",
+          "var3p3_npd_nw_lp"
+        ],
+        "pin_set_differences": [
+          {
+            "cell": "P65_1233_PAR",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_PAR_5",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_PBMUX",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_PWE",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD1",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD1A",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VSS",
+              "VSSA"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDD3",
+            "liberty_only": [],
+            "view_only": [
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VDDIO3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS1",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS1A",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDA",
+              "VSS"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSS3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSSIO"
+            ]
+          },
+          {
+            "cell": "P65_1233_VSSIO3",
+            "liberty_only": [],
+            "view_only": [
+              "VDD",
+              "VDDIO",
+              "VSS"
+            ]
+          }
+        ],
+        "scope": "Exact original names only; no bus/rail/conditional-port normalization and no electrical equivalence claim."
+      },
+      "gds": {
+        "cells_in_view": 24,
+        "cells_also_in_liberty": 12,
+        "liberty_cells_not_observed_in_view": [],
+        "extra_view_cells": [
+          "P65_1233_1P6M",
+          "P65_1233_CORNER",
+          "P65_1233_CUT",
+          "P65_1233_FILLER0005",
+          "P65_1233_FILLER001",
+          "P65_1233_FILLER01",
+          "P65_1233_FILLER1",
+          "P65_1233_FILLER10",
+          "P65_1233_FILLER2",
+          "P65_1233_FILLER20",
+          "P65_1233_FILLER5",
+          "P65_1233_FILLER50"
+        ],
+        "pin_set_differences": [],
+        "scope": "Exact original names only; no bus/rail/conditional-port normalization and no electrical equivalence claim."
+      }
+    },
+    "missing_views": [],
+    "physical_abstract_only": false,
+    "liberty_conditions": [
+      {
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+        "native_library_names": [
+          "ICSIOA_N55_3P3_ff_1p32_3p63_m40c"
+        ],
+        "native_attributes": {
+          "time_unit": "1ns",
+          "voltage_unit": "1V",
+          "current_unit": "1mA",
+          "leakage_power_unit": "1nW",
+          "nom_voltage": "3.630000",
+          "nom_temperature": "-40.000000",
+          "nom_process": "1.000000"
+        },
+        "direct_cell_count": 12,
+        "matching_fragments": 0
+      },
+      {
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+        "native_library_names": [
+          "ICSIOA_N55_3P3_ff_1p32_3p63v_0c"
+        ],
+        "native_attributes": {
+          "time_unit": "1ns",
+          "voltage_unit": "1V",
+          "current_unit": "1mA",
+          "leakage_power_unit": "1nW",
+          "nom_voltage": "3.630000",
+          "nom_temperature": "0.000000",
+          "nom_process": "1.000000"
+        },
+        "direct_cell_count": 12,
+        "matching_fragments": 0
+      },
+      {
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+        "native_library_names": [
+          "ICSIOA_N55_3P3_ss_1p08_2p97_125c"
+        ],
+        "native_attributes": {
+          "time_unit": "1ns",
+          "voltage_unit": "1V",
+          "current_unit": "1mA",
+          "leakage_power_unit": "1nW",
+          "nom_voltage": "2.970000",
+          "nom_temperature": "125.000000",
+          "nom_process": "1.000000"
+        },
+        "direct_cell_count": 12,
+        "matching_fragments": 0
+      },
+      {
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
+        "native_library_names": [
+          "ICSIOA_N55_3P3_tt_1p2_3p3_25c"
+        ],
+        "native_attributes": {
+          "time_unit": "1ns",
+          "voltage_unit": "1V",
+          "current_unit": "1mA",
+          "leakage_power_unit": "1nW",
+          "nom_voltage": "3.300000",
+          "nom_temperature": "25.000000",
+          "nom_process": "1.000000"
+        },
+        "direct_cell_count": 12,
+        "matching_fragments": 0
+      }
+    ],
+    "assembly_recipes": [],
+    "validation_scope": "All selected readable views parsed; GDS/OAS loaded by KLayout. Cell/pin comparisons are observations, not foundry qualification."
+  },
+  "schema_version": "cell.source.v1",
+  "files": [
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/cdl/ICSIOA_N55_3P3.cdl",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/cdl/ICSIOA_N55_3P3.cdl",
+      "view": "cdl",
+      "sha256": "be4c1af755d58555b4aca9a8977c601be2f35aa8f080ff8035fbc4371c9d1e44",
+      "size": 24460,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/gds/ICSIOA_N55_3P3_1P6M1TM.gds",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/gds/ICSIOA_N55_3P3_1P6M1TM.gds",
+      "view": "gds",
+      "sha256": "3c1ce2ca6d1d37ef268ab6ef116d3eb7ed5067440326b54ef69a10061c455cc6",
+      "size": 51208192,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/lef/ICSIOA_N55_3P3_1P6M1TM.lef",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/lef/ICSIOA_N55_3P3_1P6M1TM.lef",
+      "view": "lef",
+      "sha256": "6d90b042a7b82719213b4986691be5fc7218b96c7e8e2f03c656abdfb27370f3",
+      "size": 2460512,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+      "view": "liberty",
+      "sha256": "2e5ed68d9dc5c6a4290613397abb514270fa8aa3cc7fa025333aaaba5848ccec",
+      "size": 51079,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+      "view": "liberty",
+      "sha256": "8a179d155a4d5fb3079da0882f4ff5a8f2b13a814ae927ea3a919e509f1333d8",
+      "size": 50884,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+      "view": "liberty",
+      "sha256": "b3c48027c933571c89de47314413b7ef47f62a0a7ac85a548853677b7fd9b9e3",
+      "size": 50919,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
+      "view": "liberty",
+      "sha256": "379120d27e7aa4bbf6e25434309c536867140a4f940304e27ee6ed288b091566",
+      "size": 50915,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "LICENSE",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/source_notices/58889a0f774b_LICENSE",
+      "view": "license",
+      "sha256": "58889a0f774b72326e301ab389ee64f55f00829b01839f917efc3cd5ce2b50c7",
+      "size": 11367,
+      "mode": "0644"
+    },
+    {
+      "source_key": "ICS55",
+      "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/verilog/icsIOA_N55_3P3.v",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/verilog/icsIOA_N55_3P3.v",
+      "view": "verilog",
+      "sha256": "ad0e68c1167d669324789b88e19e808610dd0d0d125e49b363f0a12e1b147a34",
+      "size": 4153,
+      "mode": "0644"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "GF180-IO": "/absolute/path/to/original-gf180-io",
+  "ICS55": "/absolute/path/to/original-ics55",
+  "IHP-OPEN": "/absolute/path/to/original-ihp-open"
+}

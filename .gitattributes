@@ -1,0 +1,3 @@
+# Native vendor bytes and line endings are immutable.
+**/snapshot_*/** -text -diff
+**/snapshot_*/SOURCE.json text eol=lf diff
