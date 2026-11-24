@@ -25,3 +25,7 @@ All selected files are SHA-256 checked, all selected readable views are summariz
 Representative tool checks cover IHP SG13G2 nominal 1.20 V/25 C combinational-plus-DFF mapping in Yosys and design/library linking in OpenSTA, plus external GF180 standard/IO Liberty assembly and OpenSTA reads. These are finite software/data smoke cases, not foundry signoff, cell characterization or a timing-performance claim. Refer to validation.json for exact inputs and results.
 
 Repeated import adds no files and refuses differing existing content, source changes, boundary escapes and public sources without a notice record. Runtime outputs belong outside the repository. Private parents must pin an already published public child; initialization follows that fixed commit, never an implicit latest-remote update.
+
+## Classification contract
+
+See [STANDARDIZATION.md](../STANDARDIZATION.md) for the current directory and permission contract. License-pending status is metadata only.

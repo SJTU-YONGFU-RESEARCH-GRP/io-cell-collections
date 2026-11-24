@@ -28,7 +28,7 @@ class AssemblyTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup)
         self.root=Path(self.temp.name)/'repo';self.root.mkdir();self.output=Path(self.temp.name)/'run'/ 'X.lib'
-        self.header='pdk/family/snapshot_1/liberty/family__tt.lib';self.fragment='pdk/family/snapshot_1/cells/inv/inv__tt.lib'
+        self.header='pdk/family/platform_000000000001/liberty/family__tt.lib';self.fragment='pdk/family/platform_000000000001/cells/inv/inv__tt.lib'
         self.files=[]
         for path,view,text in [(self.header,'liberty','library(X) {time_unit:"1ns";}\n'),(self.fragment,'liberty_fragment','cell(INV){pin(A){direction:input;}pin(Y){direction:output;function:"!A";}}')]:
             p=self.root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text);data=p.read_bytes();self.files.append({'library_id':'X','path':path,'view':view,'sha256':hashlib.sha256(data).hexdigest(),'size':len(data)})

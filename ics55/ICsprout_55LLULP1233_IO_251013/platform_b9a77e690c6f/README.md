@@ -26,7 +26,7 @@ Original bytes, internal relative filenames, native PVT and source notices are r
 Use the selected original timing entry directly, with its native units/PVT:
 
 ```tcl
-read_liberty "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib"
+read_liberty "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib"
 ```
 
 This path is relative to the repository root. Tool-specific support for native compressed Liberty must be checked on the actual tool build; do not rewrite or rename corner sections.
@@ -51,3 +51,10 @@ Cell-set differences and per-cell pin differences are retained in `SOURCE.json`.
 
 Apache-2.0.
 - [58889a0f774b_LICENSE](source_notices/58889a0f774b_LICENSE)
+
+## PDK type and library permission
+
+- PDK type: `open_source`.
+- Library-license status: `redistributable_with_notices`.
+- License status is an annotation; it does not add a directory level or determine the PDK category.
+- Original source terms govern use and redistribution independently of GitHub visibility.

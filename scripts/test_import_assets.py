@@ -22,10 +22,10 @@ class ImportTests(unittest.TestCase):
         self.content = b"* synthetic\n.model tiny nmos level=1\n"
         (self.source / "tiny.lib").write_bytes(self.content)
         self.item = {"library_id": "tiny/v1", "source_key": "fixture", "upstream_path": "tiny.lib",
-                     "path": "test/tiny/snapshot_v1/tiny.lib", "sha256": models.digest(self.content),
+                     "path": "test/tiny/platform_000000000001/tiny.lib", "sha256": models.digest(self.content),
                      "size": len(self.content), "mode": "0644"}
-        self.data = {"schema_version": "cell.assets.v1", "repo_kind": "public",
-                     "libraries": [{"id": "tiny/v1", "source_notice_paths": ["LICENSE"]}],
+        self.data = {"schema_version": "cell.assets.v1", "repository_visibility": "public", "layout": "cell-platform-v1", "layout_role": "collection",
+                     "libraries": [{"id": "tiny/v1", "process": "test", "pdk_type": "open_source", "library_license_status": "redistributable_with_notices", "directory": "test/tiny/platform_000000000001", "source_notice_paths": ["LICENSE"]}],
                      "files": [self.item]}
         self.mapping = {"fixture": str(self.source)}
 
@@ -43,7 +43,7 @@ class ImportTests(unittest.TestCase):
 
     def test_preflight_all_sources_before_any_copy(self):
         bad = copy.deepcopy(self.item)
-        bad.update(upstream_path="missing.lib", path="test/tiny/snapshot_v1/missing.lib")
+        bad.update(upstream_path="missing.lib", path="test/tiny/platform_000000000001/missing.lib")
         self.data["files"].append(bad)
         with self.assertRaisesRegex(ValueError, "Missing regular file"):
             models.apply(self.data, self.repo, self.mapping)
@@ -63,7 +63,7 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(target.read_text(), "user changes")
 
     def test_manifest_path_and_scope_guards(self):
-        for value in ("../escape", "/absolute", "test/tiny/snapshot_v1/../escape", "private-models/test/tiny/snapshot_v1/tiny.lib", "test/tiny/snapshot_v1/pex/rules", "test/tiny/snapshot_v1/layout.dspf"):
+        for value in ("../escape", "/absolute", "test/tiny/platform_000000000001/../escape", "private-models/test/tiny/platform_000000000001/tiny.lib", "test/tiny/platform_000000000001/pex/rules", "test/tiny/platform_000000000001/layout.dspf"):
             with self.subTest(value=value):
                 data = copy.deepcopy(self.data)
                 data["files"][0]["path"] = value

@@ -10,6 +10,7 @@ import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
+import re
 import tempfile
 
 
@@ -50,14 +51,56 @@ def load_manifest(path):
     data = json.loads(path.read_text())
     if data["schema_version"] != "cell.assets.v1":
         raise ValueError("Unsupported cell-library manifest")
-    if data["repo_kind"] not in {"public", "private"}:
-        raise ValueError("Unknown repository kind")
+    visibility = data.get("repository_visibility", data.get("repo_kind"))
+    if visibility not in {"public", "private"}:
+        raise ValueError("Unknown repository visibility")
+    layout = data.get("layout")
+    classified = layout in {"pdk-type-v1", "cell-platform-v1"}
+    if data.get("layout") and not classified:
+        raise ValueError("Unsupported directory layout")
     bundles = {b["id"]: b for b in data["libraries"]}
     paths = set()
     for item in data["files"]:
         parts = relative(item["path"]).parts
         relative(item["upstream_path"])
-        if data["repo_kind"] == "private":
+        bundle = bundles[item["library_id"]]
+        if classified:
+            pdk_type = bundle.get("pdk_type")
+            status = bundle.get("library_license_status")
+            if pdk_type not in {"commercial", "open_source"}:
+                raise ValueError("Missing or invalid PDK type")
+            if status not in {"vendor_terms_apply", "redistributable_with_notices", "pending_review"}:
+                raise ValueError("Missing or invalid independent library-license status")
+            directory = relative(bundle["directory"])
+            if layout == "cell-platform-v1":
+                role = data.get("layout_role")
+                process = bundle.get("process", "")
+                if role not in {"aggregate", "collection"}:
+                    raise ValueError("Unknown cell-platform layout role")
+                category = "private-libraries" if pdk_type == "commercial" else "public-libraries"
+                prefix = (category, process) if role == "aggregate" else (process,)
+                # Permission is metadata only: pending libraries use the same path shape.
+                safe = (bool(re.fullmatch(r"[a-z0-9_]+", process))
+                        and process not in {"collections", "docs", "scripts", "license_pending"}
+                        and len(directory.parts) == len(prefix) + 2
+                        and directory.parts[:len(prefix)] == prefix
+                        and bool(re.fullmatch(r"platform_[0-9a-f]{12}", directory.name))
+                        and item["path"].startswith(str(directory) + "/")
+                        and parts[:2] != ("public-libraries", "collections"))
+            else:
+                # Read earlier manifests without changing their recorded layout.
+                category = "commercial-pdks" if pdk_type == "commercial" else "open-source-pdks"
+                pending = status == "pending_review"
+                required = (category, "license-pending") if pending else (category,)
+                category_ok = directory.parts[:len(required)] == required
+                if not pending and len(directory.parts) > 1 and directory.parts[1] == "license-pending":
+                    category_ok = False
+                safe = (category_ok and directory.parts[-1].startswith("snapshot_")
+                        and item["path"].startswith(str(directory) + "/")
+                        and parts[:2] != ("open-source-pdks", "collections"))
+            if visibility == "public" and status != "redistributable_with_notices":
+                raise ValueError("Library permission is unresolved/restricted for public redistribution")
+        elif visibility == "private":
             safe = len(parts) >= 5 and parts[0] == "private-libraries" and parts[3].startswith("snapshot_")
         else:
             safe = (len(parts) >= 4 and parts[0] not in {"private-libraries", "public-libraries", "docs", "scripts", ".github"}
@@ -68,7 +111,7 @@ def load_manifest(path):
             raise ValueError("Duplicate destination: " + item["path"])
         paths.add(item["path"])
         bundle = bundles[item["library_id"]]
-        if data["repo_kind"] == "public" and not bundle.get("source_notice_paths"):
+        if visibility == "public" and not bundle.get("source_notice_paths"):
             raise ValueError("Public redistribution review missing: " + bundle["id"])
         if len(item["sha256"]) != 64 or any(c not in "0123456789abcdef" for c in item["sha256"]):
             raise ValueError("Invalid SHA-256: " + item["path"])

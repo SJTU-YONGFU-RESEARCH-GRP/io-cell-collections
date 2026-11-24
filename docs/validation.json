@@ -1,7 +1,7 @@
 {
   "schema_version": "cell.validation.v1",
   "recorded_at": "2026-11-23T16:49:27.567769+00:00",
-  "manifest_sha256": "d1ad6a308821a857903c6323463ece0fe4b18b6a350b4d18376b2fa21a4770e4",
+  "manifest_sha256": "6080550f39b39907078c099163c819745e55caf85352d3413e57d5153314b357",
   "summary": {
     "libraries": 3,
     "files": 270,
@@ -26,12 +26,12 @@
   },
   "import_and_view_safety_tests": {
     "status": "passed",
-    "cases": 19,
-    "command": "python3 -m unittest discover -s scripts -p 'test_*.py' -v"
+    "cases": 28,
+    "command": "python3 -m unittest discover -s scripts -p 'test_*.py'"
   },
   "documentation_links": {
     "status": "passed",
-    "checked": 31
+    "checked": 35
   },
   "structural_scope": "Original selected cells/ports/native attributes summarized; selected GDS/OAS files loaded by KLayout. Exact-name differences retained, no normalization or electrical equivalence claimed.",
   "skipped_large_files": 0,
@@ -48,18 +48,20 @@
     "scope": "GF180 native header/fragments assembled in external workspace and parsed by OpenSTA",
     "assemblies": [
       {
-        "header": "gf180mcu/gf180mcu_fd_sc_mcu7t5v0/snapshot_b0d8d89e0578/liberty/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib",
+        "header": "gf180/gf180mcu_fd_sc_mcu7t5v0/platform_b0d8d89e0578/liberty/gf180mcu_fd_sc_mcu7t5v0__tt_025C_5v00.lib",
         "condition": "tt_025C_5v00",
         "cells": 229,
         "sha256": "a4853f7ff847f46322a1ed2b873eaf0faa0466465de875e8864e56e0f238535d",
-        "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification"
+        "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification",
+        "source_repository": "SJTU-YONGFU-RESEARCH-GRP/standard-cell-collections"
       },
       {
-        "header": "gf180mcu/gf180mcu_fd_io/snapshot_7c52384549cd/liberty/gf180mcu_fd_io__tt_025C_3v30.lib",
+        "header": "gf180/gf180mcu_fd_io/platform_7c52384549cd/liberty/gf180mcu_fd_io__tt_025C_3v30.lib",
         "condition": "tt_025C_3v30",
         "cells": 14,
         "sha256": "97515db3a62f5b971d7b8745a029345dae730bb2dbceed0274ad95ec0122c966",
-        "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification"
+        "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification",
+        "source_repository": "SJTU-YONGFU-RESEARCH-GRP/io-cell-collections"
       }
     ]
   },
@@ -68,5 +70,34 @@
     "library": "ihp-sg13g2/sg13g2_io/2935954230d6",
     "cells_paired": 22,
     "scope": "Exact named cells and port sets across Liberty/LEF/Verilog/CDL; GDS contains all selected IO cells. No ESD or electrical qualification."
+  },
+  "layout_alignment": {
+    "recorded_at": "2026-11-24T05:47:12.726080+00:00",
+    "status": "passed",
+    "layout": "cell-platform-v1",
+    "layout_role": "collection",
+    "counts": {
+      "open_source": 3,
+      "license_pending": 0
+    },
+    "baseline_commit": "01dc46e5141efc970cbede1dca2eb6f4841c1e73",
+    "previous_manifest_sha256": "d1ad6a308821a857903c6323463ece0fe4b18b6a350b4d18376b2fa21a4770e4",
+    "original_files_hashed": 270,
+    "original_git_blobs_and_modes_unchanged": true,
+    "source_paths_hashes_and_ids_unchanged": true,
+    "permission_pending_is_annotation_only": true,
+    "source_and_manifest_and_catalog_links": "passed",
+    "unit_tests": 28,
+    "markdown_links": 35,
+    "repository_visibility_changed": false,
+    "electrical_evidence": "Prior bounded checks retained for identical raw bytes; no new characterization or signoff claimed.",
+    "path_sensitive_liberty_assembly": {
+      "header": "gf180/gf180mcu_fd_io/platform_7c52384549cd/liberty/gf180mcu_fd_io__tt_025C_3v30.lib",
+      "condition": "tt_025C_3v30",
+      "cells": 14,
+      "sha256": "97515db3a62f5b971d7b8745a029345dae730bb2dbceed0274ad95ec0122c966",
+      "scope": "Derived original-header/original-cell-fragment assembly, not foundry qualification",
+      "matches_prior_derived_sha256": true
+    }
   }
 }

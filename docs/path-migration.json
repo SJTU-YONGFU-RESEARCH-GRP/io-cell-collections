@@ -1,0 +1,10 @@
+{
+  "schema_version": "cell.path-migration.v1",
+  "layout": "cell-platform-v1",
+  "vendor_bytes_changed": false,
+  "old_to_new": {
+    "gf180mcu/gf180mcu_fd_io/snapshot_7c52384549cd": "gf180/gf180mcu_fd_io/platform_7c52384549cd",
+    "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6": "ihp_sg13g2/sg13g2_io/platform_2935954230d6",
+    "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f"
+  }
+}

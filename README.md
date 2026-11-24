@@ -10,9 +10,9 @@ Reviewed redistributable original cell-library views with per-source licenses an
 
 | Family | Process/source grouping | Selected Liberty cells | Availability |
 | --- | --- | ---: | --- |
-| [gf180mcu_fd_io](gf180mcu/gf180mcu_fd_io/snapshot_7c52384549cd/README.md) | gf180mcu | 14 | Original Liberty header/fragments; external assembly required |
-| [sg13g2_io](ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/README.md) | ihp-sg13g2 | 22 | Readable views; native pairing observations |
-| [ICsprout_55LLULP1233_IO_251013](ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/README.md) | ics55 | 12 | Readable views; native pairing observations |
+| [gf180mcu_fd_io](gf180/gf180mcu_fd_io/platform_7c52384549cd/README.md) | gf180 | 14 | Original Liberty header/fragments; external assembly required |
+| [sg13g2_io](ihp_sg13g2/sg13g2_io/platform_2935954230d6/README.md) | ihp_sg13g2 | 22 | Readable views; native pairing observations |
+| [ICsprout_55LLULP1233_IO_251013](ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/README.md) | ics55 | 12 | Readable views; native pairing observations |
 
 ## Setup and verification
 
@@ -35,6 +35,10 @@ The initial selection keeps one traced source version per family and does not du
 
 ## Source and license handling
 
-SOURCE.json and the repository manifest record source identifiers, relative upstream paths, file SHA-256 values, editions and structural observations. Original headers and source-specific licenses remain authoritative; no repository-wide license replaces them. Public classification is based on source permission, not a foundry or academic label. Only the reviewed GF180/IHP/ICS55 sources enter this public first batch.
+SOURCE.json and the repository manifest record source identifiers, relative upstream paths, file SHA-256 values, editions and structural observations. Original headers and source-specific licenses remain authoritative; no repository-wide license replaces them. PDK category and publishing permission are separate metadata. Publication requires the original library-specific permission and notices. Only the reviewed GF180/IHP/ICS55 sources enter this public first batch.
 
 For a source-pinned repeat import, use an **external** JSON source map (see [example](docs/source-map.example.json)), then `plan`, `apply`, and `verify --check-source`. The importer preflights source hashes and destination conflicts and does not execute vendor scripts or rewrite source files.
+
+## Directory alignment
+
+See [STANDARDIZATION.md](STANDARDIZATION.md) and the [path migration map](docs/path-migration.json). Process names use `gf180`, `ihp_sg13g2` and `ics55`; version directories use `platform_<hash>`. Original bytes and stable source IDs are preserved.

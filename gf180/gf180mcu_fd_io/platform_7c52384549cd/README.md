@@ -33,7 +33,7 @@ These original Liberty entries are **headers/templates**, not complete timing li
 
 ```sh
 python3 scripts/assemble_liberty.py \
-  --header "gf180mcu/gf180mcu_fd_io/snapshot_7c52384549cd/liberty/gf180mcu_fd_io__tt_025C_2v50.lib" \
+  --header "gf180/gf180mcu_fd_io/platform_7c52384549cd/liberty/gf180mcu_fd_io__tt_025C_2v50.lib" \
   --output /absolute/path/to/run/assembled.lib
 ```
 
@@ -59,3 +59,10 @@ Cell-set differences and per-cell pin differences are retained in `SOURCE.json`.
 
 Apache-2.0.
 - [cfc7749b96f6_LICENSE](source_notices/cfc7749b96f6_LICENSE)
+
+## PDK type and library permission
+
+- PDK type: `open_source`.
+- Library-license status: `redistributable_with_notices`.
+- License status is an annotation; it does not add a directory level or determine the PDK category.
+- Original source terms govern use and redistribution independently of GitHub visibility.

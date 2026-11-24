@@ -1,5 +1,5 @@
 {
-  "process": "ihp-sg13g2",
+  "process": "ihp_sg13g2",
   "family": "sg13g2_io",
   "edition": "git-e73adb404573",
   "source_key": "IHP-OPEN",
@@ -12,33 +12,33 @@
   "tree_sha256": "2935954230d6928b1f98ddcec5e18ee07bba6d9ee3c5b0b860ac0814785a408b",
   "views": {
     "cdl": [
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/cdl/sg13g2_io.cdl",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/spice/sg13g2_io.spice"
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/cdl/sg13g2_io.cdl",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/spice/sg13g2_io.spice"
     ],
     "gds": [
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/gds/sg13g2_io.gds"
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/gds/sg13g2_io.gds"
     ],
     "lef": [
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lef/sg13g2_io.lef",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lef/sg13g2_io_notracks.lef"
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lef/sg13g2_io.lef",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lef/sg13g2_io_notracks.lef"
     ],
     "liberty": [
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib"
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib"
     ],
     "verilog": [
-      "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/verilog/sg13g2_io.v"
+      "ihp_sg13g2/sg13g2_io/platform_2935954230d6/verilog/sg13g2_io.v"
     ]
   },
   "skipped_large_files": [],
   "deferred_views": [],
   "validation": "readable_views_with_pairing_observations",
   "source_notice_paths": [
-    "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/source_notices/c71d239df917_LICENSE"
+    "ihp_sg13g2/sg13g2_io/platform_2935954230d6/source_notices/c71d239df917_LICENSE"
   ],
   "missing_views": [],
   "structural_summary": {
@@ -137,7 +137,7 @@
     "physical_abstract_only": false,
     "liberty_conditions": [
       {
-        "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
+        "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
         "native_library_names": [
           "sg13g2_io_fast_1p32V_3p6V_m40C"
         ],
@@ -154,7 +154,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
+        "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
         "native_library_names": [
           "sg13g2_io_fast_1p65V_3p6V_m40C"
         ],
@@ -171,7 +171,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
+        "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
         "native_library_names": [
           "sg13g2_io_slow_1p08V_3p0V_125C"
         ],
@@ -188,7 +188,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
+        "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
         "native_library_names": [
           "sg13g2_io_slow_1p35V_3p0V_125C"
         ],
@@ -205,7 +205,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
+        "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
         "native_library_names": [
           "sg13g2_io_typ_1p2V_3p3V_25C"
         ],
@@ -222,7 +222,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib",
+        "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib",
         "native_library_names": [
           "sg13g2_io_typ_1p5V_3p3V_25C"
         ],
@@ -247,7 +247,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/cdl/sg13g2_io.cdl",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/cdl/sg13g2_io.cdl",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/cdl/sg13g2_io.cdl",
       "view": "cdl",
       "sha256": "d0175a0b07234af9f2c9c30e7a725ed38d213c94eb03535de7af9b9936ba7d1e",
       "size": 38750,
@@ -256,7 +256,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/gds/sg13g2_io.gds",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/gds/sg13g2_io.gds",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/gds/sg13g2_io.gds",
       "view": "gds",
       "sha256": "25ecbd87d8286d273fbdd3d24cf819d480fb479d6636bcd8cea721de75a57815",
       "size": 71426048,
@@ -265,7 +265,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lef/sg13g2_io.lef",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lef/sg13g2_io.lef",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lef/sg13g2_io.lef",
       "view": "lef",
       "sha256": "1100f050cd477b0db6072e1b2b53ee1e13d7e5473e7b5d20f27534cc27806320",
       "size": 96886,
@@ -274,7 +274,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lef/sg13g2_io_notracks.lef",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lef/sg13g2_io_notracks.lef",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lef/sg13g2_io_notracks.lef",
       "view": "lef",
       "sha256": "308ca83f5143c1280d32ade6a31fdc1d857bdb499142fe9712f4d3bf4412e9e5",
       "size": 33968,
@@ -283,7 +283,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib",
       "view": "liberty",
       "sha256": "3a960b8338343f631d7f154988ac4d6a09216dcc5b19de91f1844b7965138181",
       "size": 195462,
@@ -292,7 +292,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_fast_1p65V_3p6V_m40C.lib",
       "view": "liberty",
       "sha256": "988ea607649e86c882cb27b651bdff5b99cbe5ebff975333629fc7e0af60f5ab",
       "size": 195179,
@@ -301,7 +301,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib",
       "view": "liberty",
       "sha256": "fefb19df14f6a440ce8bb7f396531638b6ea00bab6747d8a604d9cbb7ff3c8e7",
       "size": 194153,
@@ -310,7 +310,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_slow_1p35V_3p0V_125C.lib",
       "view": "liberty",
       "sha256": "daeb39c34012cd64612311e2ceaa423665651745d476713f06d2b5a5497d5eee",
       "size": 193806,
@@ -319,7 +319,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib",
       "view": "liberty",
       "sha256": "85d56d20c9295dcd62ad8f90fdeb699e96d34174835c71cf157ad5171624eb09",
       "size": 194122,
@@ -328,7 +328,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/lib/sg13g2_io_typ_1p5V_3p3V_25C.lib",
       "view": "liberty",
       "sha256": "78d4da701a1a4209f56c184d30026d9649f8832bde4cfd1777903026f3e7c283",
       "size": 193807,
@@ -337,7 +337,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "LICENSE",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/source_notices/c71d239df917_LICENSE",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/source_notices/c71d239df917_LICENSE",
       "view": "license",
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "size": 11357,
@@ -346,7 +346,7 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/spice/sg13g2_io.spice",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/spice/sg13g2_io.spice",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/spice/sg13g2_io.spice",
       "view": "cdl",
       "sha256": "1d53ab7df431b717ef5aff43e1117c0224681d5cc84886da37a319280ee958d6",
       "size": 41078,
@@ -355,11 +355,18 @@
     {
       "source_key": "IHP-OPEN",
       "upstream_path": "ihp-sg13g2/libs.ref/sg13g2_io/verilog/sg13g2_io.v",
-      "path": "ihp-sg13g2/sg13g2_io/snapshot_2935954230d6/verilog/sg13g2_io.v",
+      "path": "ihp_sg13g2/sg13g2_io/platform_2935954230d6/verilog/sg13g2_io.v",
       "view": "verilog",
       "sha256": "94a4573f6b79187753ba74e9ee8babe0a64eaf0d5b4a4e40df162639e144f3ae",
       "size": 14131,
       "mode": "0644"
     }
-  ]
+  ],
+  "process_aliases": [
+    "ihp-sg13g2",
+    "ihp_sg13g2"
+  ],
+  "pdk_type": "open_source",
+  "library_license_status": "redistributable_with_notices",
+  "classification_basis": "Open-PDK source lineage; this selected library retains its reviewed original license and notices."
 }

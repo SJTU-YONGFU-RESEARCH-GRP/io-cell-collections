@@ -12,22 +12,22 @@
   "tree_sha256": "b9a77e690c6f38280fa207a65380c6ac63c0fa91edd1445b31bb8eb4734b87e8",
   "views": {
     "cdl": [
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/cdl/ICSIOA_N55_3P3.cdl"
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/cdl/ICSIOA_N55_3P3.cdl"
     ],
     "gds": [
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/gds/ICSIOA_N55_3P3_1P6M1TM.gds"
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/gds/ICSIOA_N55_3P3_1P6M1TM.gds"
     ],
     "lef": [
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/lef/ICSIOA_N55_3P3_1P6M1TM.lef"
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/lef/ICSIOA_N55_3P3_1P6M1TM.lef"
     ],
     "liberty": [
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib"
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib"
     ],
     "verilog": [
-      "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/verilog/icsIOA_N55_3P3.v"
+      "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/verilog/icsIOA_N55_3P3.v"
     ]
   },
   "skipped_large_files": [],
@@ -45,7 +45,7 @@
   ],
   "validation": "readable_views_with_pairing_observations",
   "source_notice_paths": [
-    "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/source_notices/58889a0f774b_LICENSE"
+    "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/source_notices/58889a0f774b_LICENSE"
   ],
   "missing_views": [],
   "structural_summary": {
@@ -513,7 +513,7 @@
     "physical_abstract_only": false,
     "liberty_conditions": [
       {
-        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
         "native_library_names": [
           "ICSIOA_N55_3P3_ff_1p32_3p63_m40c"
         ],
@@ -530,7 +530,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
         "native_library_names": [
           "ICSIOA_N55_3P3_ff_1p32_3p63v_0c"
         ],
@@ -547,7 +547,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
         "native_library_names": [
           "ICSIOA_N55_3P3_ss_1p08_2p97_125c"
         ],
@@ -564,7 +564,7 @@
         "matching_fragments": 0
       },
       {
-        "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
+        "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
         "native_library_names": [
           "ICSIOA_N55_3P3_tt_1p2_3p3_25c"
         ],
@@ -589,7 +589,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/cdl/ICSIOA_N55_3P3.cdl",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/cdl/ICSIOA_N55_3P3.cdl",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/cdl/ICSIOA_N55_3P3.cdl",
       "view": "cdl",
       "sha256": "be4c1af755d58555b4aca9a8977c601be2f35aa8f080ff8035fbc4371c9d1e44",
       "size": 24460,
@@ -598,7 +598,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/gds/ICSIOA_N55_3P3_1P6M1TM.gds",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/gds/ICSIOA_N55_3P3_1P6M1TM.gds",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/gds/ICSIOA_N55_3P3_1P6M1TM.gds",
       "view": "gds",
       "sha256": "3c1ce2ca6d1d37ef268ab6ef116d3eb7ed5067440326b54ef69a10061c455cc6",
       "size": 51208192,
@@ -607,7 +607,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/lef/ICSIOA_N55_3P3_1P6M1TM.lef",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/lef/ICSIOA_N55_3P3_1P6M1TM.lef",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/lef/ICSIOA_N55_3P3_1P6M1TM.lef",
       "view": "lef",
       "sha256": "6d90b042a7b82719213b4986691be5fc7218b96c7e8e2f03c656abdfb27370f3",
       "size": 2460512,
@@ -616,7 +616,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63_m40c.lib",
       "view": "liberty",
       "sha256": "2e5ed68d9dc5c6a4290613397abb514270fa8aa3cc7fa025333aaaba5848ccec",
       "size": 51079,
@@ -625,7 +625,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ff_1p32_3p63v_0c.lib",
       "view": "liberty",
       "sha256": "8a179d155a4d5fb3079da0882f4ff5a8f2b13a814ae927ea3a919e509f1333d8",
       "size": 50884,
@@ -634,7 +634,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_ss_1p08_2p97_125c.lib",
       "view": "liberty",
       "sha256": "b3c48027c933571c89de47314413b7ef47f62a0a7ac85a548853677b7fd9b9e3",
       "size": 50919,
@@ -643,7 +643,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/liberty/ICSIOA_N55_3P3_tt_1p2_3p3_25c.lib",
       "view": "liberty",
       "sha256": "379120d27e7aa4bbf6e25434309c536867140a4f940304e27ee6ed288b091566",
       "size": 50915,
@@ -652,7 +652,7 @@
     {
       "source_key": "ICS55",
       "upstream_path": "LICENSE",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/source_notices/58889a0f774b_LICENSE",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/source_notices/58889a0f774b_LICENSE",
       "view": "license",
       "sha256": "58889a0f774b72326e301ab389ee64f55f00829b01839f917efc3cd5ce2b50c7",
       "size": 11367,
@@ -661,11 +661,17 @@
     {
       "source_key": "ICS55",
       "upstream_path": "IP/IO/ICsprout_55LLULP1233_IO_251013/verilog/icsIOA_N55_3P3.v",
-      "path": "ics55/ICsprout_55LLULP1233_IO_251013/snapshot_b9a77e690c6f/verilog/icsIOA_N55_3P3.v",
+      "path": "ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/verilog/icsIOA_N55_3P3.v",
       "view": "verilog",
       "sha256": "ad0e68c1167d669324789b88e19e808610dd0d0d125e49b363f0a12e1b147a34",
       "size": 4153,
       "mode": "0644"
     }
-  ]
+  ],
+  "process_aliases": [
+    "ics55"
+  ],
+  "pdk_type": "open_source",
+  "library_license_status": "redistributable_with_notices",
+  "classification_basis": "Open-PDK source lineage; this selected library retains its reviewed original license and notices."
 }
