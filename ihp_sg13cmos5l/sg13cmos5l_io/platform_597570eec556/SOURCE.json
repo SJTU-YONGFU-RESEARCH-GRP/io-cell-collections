@@ -1,0 +1,142 @@
+{
+  "id": "sg13cmos5l_io",
+  "process": "ihp_sg13cmos5l",
+  "pdk_type": "open_source",
+  "library_license_status": "redistributable_with_notices",
+  "upstream_repo": "https://github.com/IHP-GmbH/ihp-sg13cmos5l",
+  "upstream_subpath": "libs.ref/sg13cmos5l_io",
+  "source_edition": "git-597570eec556-original",
+  "source_notice_paths": [
+    "source_notices/c71d239df917_LICENSE"
+  ],
+  "cell_count": 45,
+  "cells": [
+    "sg13cmos5l_IOPadIn",
+    "sg13cmos5l_IOPadOut4mA",
+    "sg13cmos5l_IOPadOut16mA",
+    "sg13cmos5l_IOPadOut30mA",
+    "sg13cmos5l_IOPadTriOut4mA",
+    "sg13cmos5l_IOPadTriOut16mA",
+    "sg13cmos5l_IOPadTriOut30mA",
+    "sg13cmos5l_IOPadInOut4mA",
+    "sg13cmos5l_IOPadInOut16mA",
+    "sg13cmos5l_IOPadInOut30mA",
+    "sg13cmos5l_IOPadAnalog",
+    "sg13cmos5l_IOPadVss",
+    "sg13cmos5l_IOPadVdd",
+    "sg13cmos5l_IOPadIOVss",
+    "sg13cmos5l_IOPadIOVdd",
+    "sg13cmos5l_Corner",
+    "sg13cmos5l_Filler200",
+    "sg13cmos5l_Filler400",
+    "sg13cmos5l_Filler1000",
+    "sg13cmos5l_Filler2000",
+    "sg13cmos5l_Filler4000",
+    "sg13cmos5l_Filler10000",
+    "sg13cmos5l_Clamp_N2N2D",
+    "sg13cmos5l_Clamp_P2N2D",
+    "sg13cmos5l_Clamp_N8N8D",
+    "sg13cmos5l_Clamp_P8N8D",
+    "sg13cmos5l_Clamp_N15N15D",
+    "sg13cmos5l_Clamp_P15N15D",
+    "sg13cmos5l_Clamp_N20N0D",
+    "sg13cmos5l_Clamp_P20N0D",
+    "sg13cmos5l_Clamp_N43N43D4R",
+    "sg13cmos5l_DCNDiode",
+    "sg13cmos5l_DCPDiode",
+    "sg13cmos5l_RCClampResistor",
+    "sg13cmos5l_RCClampInverter",
+    "sg13cmos5l_SecondaryProtection",
+    "sg13cmos5l_LevelUp",
+    "sg13cmos5l_GateDecode",
+    "sg13cmos5l_LevelDown",
+    "sg13cmos5l_LevelUpInv",
+    "sg13cmos5l_GateLevelUpInv",
+    "sg13cmos5l_io_inv_x1",
+    "sg13cmos5l_io_nor2_x1",
+    "sg13cmos5l_io_nand2_x1",
+    "sg13cmos5l_io_tie"
+  ],
+  "extension_counts": {
+    "cdl": 1,
+    "celllist": 1,
+    "gds": 1,
+    "lef": 2,
+    "lib": 7,
+    "spi": 1,
+    "v": 1
+  },
+  "file_count": 14,
+  "files": [
+    {
+      "path": "cdl/sg13cmos5l_io.cdl",
+      "sha256": "55368473d268802e83b7c2e4dca0420048c2f2e0dfd20572019f448e0c8f7938",
+      "size": 43897
+    },
+    {
+      "path": "doc/sg13cmos5l_io.celllist",
+      "sha256": "96dbfab34df29ace8223277364007f0ead3e4f8d0cc81400718bc63d9dc9d476",
+      "size": 1039
+    },
+    {
+      "path": "gds/sg13cmos5l_io.gds",
+      "sha256": "711e22c0e86239fde11973e6c965b57742b04c94fee33b4b17bb60f1b190f6b3",
+      "size": 67485696
+    },
+    {
+      "path": "lef/sg13cmos5l_io.lef",
+      "sha256": "89e551d9cca33e0b467d3bd1817c4c48dfc268ea3517858f21bbd72ed06bcc6a",
+      "size": 64905
+    },
+    {
+      "path": "lef/sg13cmos5l_io_notracks.lef",
+      "sha256": "01636b7ffced4f6afdb43bcf514d90954f9152788b41a6ac7f8d877edeca4d1f",
+      "size": 29803
+    },
+    {
+      "path": "lib/sg13cmos5l_io_dummy.lib",
+      "sha256": "a74d2900e9ea2a1885c1fc3136e93ceeacb02245e6c078122fd71a5fefeb575f",
+      "size": 49986
+    },
+    {
+      "path": "lib/sg13cmos5l_io_fast_1p32V_3p6V_m40C.lib",
+      "sha256": "f25da27e4cc0c94ffbce99e0654814a3af48d00c4ec571c9db5915208a7bbe07",
+      "size": 192484
+    },
+    {
+      "path": "lib/sg13cmos5l_io_fast_1p65V_3p6V_m40C.lib",
+      "sha256": "08d665bf753228466f092e8bc7a61caa212328bf2ff86470d7c1e3c251743002",
+      "size": 191990
+    },
+    {
+      "path": "lib/sg13cmos5l_io_slow_1p08V_3p0V_125C.lib",
+      "sha256": "0dbb628168f9855eb88aee0d557da25c4cefb8c6b727a496fa2a02fd40da5cdb",
+      "size": 190584
+    },
+    {
+      "path": "lib/sg13cmos5l_io_slow_1p35V_3p0V_125C.lib",
+      "sha256": "0c22043c4da0587b55a85351e133af9c2b67a473dbe88f04bbfa1688c60ef7ea",
+      "size": 190295
+    },
+    {
+      "path": "lib/sg13cmos5l_io_typ_1p2V_3p3V_25C.lib",
+      "sha256": "e6b5adf1ce31db3a0c15e5ca069c62e7d9efb604a710b8f6582700f1721d2d98",
+      "size": 191103
+    },
+    {
+      "path": "lib/sg13cmos5l_io_typ_1p5V_3p3V_25C.lib",
+      "sha256": "7d20ab620cecca1ce3fb4f7d8f531ac714010f63b3770acb3e7e6b19001a0e9b",
+      "size": 190687
+    },
+    {
+      "path": "spice/sg13cmos5l_io.spi",
+      "sha256": "0422e01fc85b1f4c44a155f54387c4d354d733bdb10aadbeab84894da5af9d91",
+      "size": 43573
+    },
+    {
+      "path": "verilog/sg13cmos5l_io.v",
+      "sha256": "204e15c480c16215bbf3eec9edba94104924a28fb81075ed63041f907c514ff9",
+      "size": 6610
+    }
+  ]
+}

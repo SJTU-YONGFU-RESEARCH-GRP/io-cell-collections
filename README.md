@@ -13,6 +13,8 @@ Reviewed redistributable original cell-library views with per-source licenses an
 | [gf180mcu_fd_io](gf180/gf180mcu_fd_io/platform_7c52384549cd/README.md) | gf180 | 14 | Original Liberty header/fragments; external assembly required |
 | [sg13g2_io](ihp_sg13g2/sg13g2_io/platform_2935954230d6/README.md) | ihp_sg13g2 | 22 | Readable views; native pairing observations |
 | [ICsprout_55LLULP1233_IO_251013](ics55/ICsprout_55LLULP1233_IO_251013/platform_b9a77e690c6f/README.md) | ics55 | 12 | Readable views; native pairing observations |
+| [sky130_fd_io](sky130/sky130_fd_io/platform_63752cd96d07/README.md) | sky130 | 0 | GDS, LEF, Verilog, JSON, SVG (Apache-2.0; no `.lib` in upstream repo) |
+| [sg13cmos5l_io](ihp_sg13cmos5l/sg13cmos5l_io/platform_597570eec556/README.md) | ihp_sg13cmos5l | 45 | CDL, GDS, LEF, 7 Liberty `.lib` corners, SPICE, Verilog (Apache-2.0) |
 
 ## Setup and verification
 

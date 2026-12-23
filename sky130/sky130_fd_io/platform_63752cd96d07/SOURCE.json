@@ -1,0 +1,1190 @@
+{
+  "id": "sky130_fd_io",
+  "process": "sky130",
+  "pdk_type": "open_source",
+  "library_license_status": "redistributable_with_notices",
+  "upstream_repo": "https://github.com/google/skywater-pdk-libs-sky130_fd_io",
+  "source_edition": "git-63752cd96d07-original",
+  "source_notice_paths": [
+    "source_notices/cfc7749b96f6_LICENSE"
+  ],
+  "cell_count": 26,
+  "cells": [
+    "corner_bus_overlay",
+    "overlay_gpiov2",
+    "overlay_vccd_hvc",
+    "overlay_vccd_lvc",
+    "overlay_vdda_hvc",
+    "overlay_vdda_lvc",
+    "overlay_vddio_hvc",
+    "overlay_vddio_lvc",
+    "overlay_vssa_hvc",
+    "overlay_vssa_lvc",
+    "overlay_vssd_hvc",
+    "overlay_vssd_lvc",
+    "overlay_vssio_hvc",
+    "overlay_vssio_lvc",
+    "top_gpio_ovtv2",
+    "top_gpiov2",
+    "top_ground_hvc_wpad",
+    "top_ground_lvc_wpad",
+    "top_power_hvc_wpad",
+    "top_power_hvc_wpadv2",
+    "top_power_lvc_wpad",
+    "top_refgen",
+    "top_refgen_new",
+    "top_sio",
+    "top_sio_macro",
+    "top_xres4v2"
+  ],
+  "extension_counts": {
+    "gds": 21,
+    "lef": 42,
+    "svg": 45,
+    "json": 12,
+    "v": 108
+  },
+  "file_count": 228,
+  "files": [
+    {
+      "path": "cells/corner_bus_overlay/sky130_fd_io__corner_bus_overlay.gds",
+      "sha256": "37e463aa31f85e4553988ad5e496eb802a828368a83311a96839a2efc50f08d7",
+      "size": 265214
+    },
+    {
+      "path": "cells/corner_bus_overlay/sky130_fd_io__corner_bus_overlay.lef",
+      "sha256": "1684e919a0765ad677cc8360664819ea438963e510044db095c9b715f8e24c36",
+      "size": 5955
+    },
+    {
+      "path": "cells/corner_bus_overlay/sky130_fd_io__corner_bus_overlay.magic.lef",
+      "sha256": "41a44abd274823e8827769cc91c674098618c4d5cfa4e6846adee5bcc3da765c",
+      "size": 11624
+    },
+    {
+      "path": "cells/corner_bus_overlay/sky130_fd_io__corner_bus_overlay.svg",
+      "sha256": "f797ee9465859223b060af2bcb66ce6196e612a76e8903f3722b19235dcc9976",
+      "size": 1625043
+    },
+    {
+      "path": "cells/overlay_gpiov2/sky130_fd_io__overlay_gpiov2.gds",
+      "sha256": "6a2d26387d4b2a3d2713f76e5dd96805251c738e5a429b29af9002ddd0b3f146",
+      "size": 192136
+    },
+    {
+      "path": "cells/overlay_gpiov2/sky130_fd_io__overlay_gpiov2.lef",
+      "sha256": "ac351aacd5333a19d81b39841ef7b40849857b25e6f8b75ddbf913a02fe90ccb",
+      "size": 147602
+    },
+    {
+      "path": "cells/overlay_gpiov2/sky130_fd_io__overlay_gpiov2.magic.lef",
+      "sha256": "13c30b7006b57ff2f62a6765b2890fa83b4938605a6c1654773e6e3564f46112",
+      "size": 3402
+    },
+    {
+      "path": "cells/overlay_gpiov2/sky130_fd_io__overlay_gpiov2.svg",
+      "sha256": "86d82d32e31693f8a09a32444d58d358072f489b4c47a27f6f5ee8a6655eb8c9",
+      "size": 285983
+    },
+    {
+      "path": "cells/overlay_vccd_hvc/sky130_fd_io__overlay_vccd_hvc.gds",
+      "sha256": "932ffb626f9a82015a98872b12bb164f56cd47fb760446c91929da775b86bd9d",
+      "size": 254198
+    },
+    {
+      "path": "cells/overlay_vccd_hvc/sky130_fd_io__overlay_vccd_hvc.lef",
+      "sha256": "2edf10e8c17a73763378b673bd321f7c706856bfff2b3d2bdc5762c47ded3a33",
+      "size": 78745
+    },
+    {
+      "path": "cells/overlay_vccd_hvc/sky130_fd_io__overlay_vccd_hvc.magic.lef",
+      "sha256": "acfc5417bff0e5bf169ca80b07cda5859ae511f50154bdf2d7c2263f64a87c34",
+      "size": 215360
+    },
+    {
+      "path": "cells/overlay_vccd_hvc/sky130_fd_io__overlay_vccd_hvc.svg",
+      "sha256": "4847e14b0ab5006ca49a4401c0cb593d862f37a237cf5f5e27b34d471184a635",
+      "size": 243164
+    },
+    {
+      "path": "cells/overlay_vccd_lvc/sky130_fd_io__overlay_vccd_lvc.gds",
+      "sha256": "022398db58be95f01ae4bd4a131d602c89cfa37af605d450007d3c4468037df2",
+      "size": 254470
+    },
+    {
+      "path": "cells/overlay_vccd_lvc/sky130_fd_io__overlay_vccd_lvc.lef",
+      "sha256": "ee4be120ae31320080d3f0b0d36b6f709933802c28a4725c279f8cf35df64a27",
+      "size": 78745
+    },
+    {
+      "path": "cells/overlay_vccd_lvc/sky130_fd_io__overlay_vccd_lvc.magic.lef",
+      "sha256": "981f3ef2de4809f47215b8eee033a4c4f6ed6a07c157f1c19fdb37e2f048e0bf",
+      "size": 213000
+    },
+    {
+      "path": "cells/overlay_vccd_lvc/sky130_fd_io__overlay_vccd_lvc.svg",
+      "sha256": "ff2dd3a82bc679832f891434736b1f1b87bc62493b6f7fc5162ad0a1ba1d0333",
+      "size": 243467
+    },
+    {
+      "path": "cells/overlay_vdda_hvc/sky130_fd_io__overlay_vdda_hvc.gds",
+      "sha256": "5131e18bc76379c38ad400406d466126907966debd828b94b33aac2055b92070",
+      "size": 231542
+    },
+    {
+      "path": "cells/overlay_vdda_hvc/sky130_fd_io__overlay_vdda_hvc.lef",
+      "sha256": "521cf09881cc7badcfa6624e722297d4e9cd188fd7dcb8316e77427e9abac7c6",
+      "size": 61532
+    },
+    {
+      "path": "cells/overlay_vdda_hvc/sky130_fd_io__overlay_vdda_hvc.magic.lef",
+      "sha256": "81a5171c8949e9c2acd54ac8ea40bb0762f974f6f6c67b85599357a645169130",
+      "size": 158306
+    },
+    {
+      "path": "cells/overlay_vdda_hvc/sky130_fd_io__overlay_vdda_hvc.svg",
+      "sha256": "59e412527f969e9fbbde8cf7cfef72752f374f8aa286032e18265d4b81ee5b39",
+      "size": 239767
+    },
+    {
+      "path": "cells/overlay_vdda_lvc/sky130_fd_io__overlay_vdda_lvc.gds",
+      "sha256": "89e1acb216610cf491d1ef7e1e5338b7e2303358b2be9081ccb280ba49e1e238",
+      "size": 231542
+    },
+    {
+      "path": "cells/overlay_vdda_lvc/sky130_fd_io__overlay_vdda_lvc.lef",
+      "sha256": "baddfe6a7aff8c93fdba3dab46d7e7d12f32275b26860a1ecb24365dacb3f76e",
+      "size": 61314
+    },
+    {
+      "path": "cells/overlay_vdda_lvc/sky130_fd_io__overlay_vdda_lvc.magic.lef",
+      "sha256": "7c8325b91d186e77046e5d9a51fa5ad287e435a1f96a922fe5b9f2cb63c80339",
+      "size": 158306
+    },
+    {
+      "path": "cells/overlay_vdda_lvc/sky130_fd_io__overlay_vdda_lvc.svg",
+      "sha256": "d4c6fe3168e28ab8ea8018eadf91c71fcd65984aef7fc108c58962fc23294834",
+      "size": 239610
+    },
+    {
+      "path": "cells/overlay_vddio_hvc/sky130_fd_io__overlay_vddio_hvc.gds",
+      "sha256": "5f9f69db42e5791053e59b290df726740b954097d46be648823b7a3062b41e92",
+      "size": 787354
+    },
+    {
+      "path": "cells/overlay_vddio_hvc/sky130_fd_io__overlay_vddio_hvc.lef",
+      "sha256": "6e01b452a6f308804c09c4f56665596f4c30e4969632fb6455dc16b51d0e3fd5",
+      "size": 10678
+    },
+    {
+      "path": "cells/overlay_vddio_hvc/sky130_fd_io__overlay_vddio_hvc.magic.lef",
+      "sha256": "b8dadeb85d8c256a51289f9a23be31f76698f473324641bd957bcfb308960dd1",
+      "size": 3187
+    },
+    {
+      "path": "cells/overlay_vddio_hvc/sky130_fd_io__overlay_vddio_hvc.svg",
+      "sha256": "f0a8ca29f9ede333e447de6f02ce3570889874f832cc0b33d60374b66802b76c",
+      "size": 285916
+    },
+    {
+      "path": "cells/overlay_vddio_lvc/sky130_fd_io__overlay_vddio_lvc.gds",
+      "sha256": "7ee08b533b5c6181581d9a2aa3bfc4e0d2a2888649cd6ee415bf3f86b7d4445b",
+      "size": 746250
+    },
+    {
+      "path": "cells/overlay_vddio_lvc/sky130_fd_io__overlay_vddio_lvc.lef",
+      "sha256": "1032a39c7d0e3ded62be23ecb47528d56a02f5d8a6d7374c0a3c799189467f76",
+      "size": 527230
+    },
+    {
+      "path": "cells/overlay_vddio_lvc/sky130_fd_io__overlay_vddio_lvc.magic.lef",
+      "sha256": "964dc9eb00c6c80ffdd241cd5e15d8453690631ccaa062658511ec61cd8135f4",
+      "size": 1471321
+    },
+    {
+      "path": "cells/overlay_vddio_lvc/sky130_fd_io__overlay_vddio_lvc.svg",
+      "sha256": "4ef9db5cf4bc3e56610d5e41c5846046a52002dbaa3a2991957f356519a2ae37",
+      "size": 458891
+    },
+    {
+      "path": "cells/overlay_vssa_hvc/sky130_fd_io__overlay_vssa_hvc.gds",
+      "sha256": "f188b1096c0fb3d50b1a5aa39be3f928ac20faa094f1f2666eeb775cc89e624a",
+      "size": 269558
+    },
+    {
+      "path": "cells/overlay_vssa_hvc/sky130_fd_io__overlay_vssa_hvc.lef",
+      "sha256": "b6a528e06ea0ae3fcb76738d1836685677a86643331f30a1aae5b18fd8e3f933",
+      "size": 95068
+    },
+    {
+      "path": "cells/overlay_vssa_hvc/sky130_fd_io__overlay_vssa_hvc.magic.lef",
+      "sha256": "54558160755e44090e595da9d1094bc1cb60b958c41e4b29b1c04fc1c7e4c917",
+      "size": 254057
+    },
+    {
+      "path": "cells/overlay_vssa_hvc/sky130_fd_io__overlay_vssa_hvc.svg",
+      "sha256": "e6ce858d8927418a08fb9a4c89295daf2c48562576db5a3a05c4c243a16ae5dc",
+      "size": 244985
+    },
+    {
+      "path": "cells/overlay_vssa_lvc/sky130_fd_io__overlay_vssa_lvc.gds",
+      "sha256": "15639423e232b7fe1303db260668f68eebb824b8d0ba64bd13de7c113eb598a6",
+      "size": 254454
+    },
+    {
+      "path": "cells/overlay_vssa_lvc/sky130_fd_io__overlay_vssa_lvc.lef",
+      "sha256": "698c080f08404b8b6227e273a363ab51dcafa9ed6100397a78886a5f932fcc7f",
+      "size": 82227
+    },
+    {
+      "path": "cells/overlay_vssa_lvc/sky130_fd_io__overlay_vssa_lvc.magic.lef",
+      "sha256": "ee4743fcb80e44f3c182f43b5b08e7fd383580a76d23c152f6dea9c1002a1cef",
+      "size": 216593
+    },
+    {
+      "path": "cells/overlay_vssa_lvc/sky130_fd_io__overlay_vssa_lvc.svg",
+      "sha256": "6bc69506e9cc907223787c54d330ec578a89c0a0aff19f331c2171deab921d44",
+      "size": 243064
+    },
+    {
+      "path": "cells/overlay_vssd_hvc/sky130_fd_io__overlay_vssd_hvc.gds",
+      "sha256": "bdb750f48a6332b1c5e4ac42f93cf9a695c1b33d90cd8c27ed36151a41ee812f",
+      "size": 253494
+    },
+    {
+      "path": "cells/overlay_vssd_hvc/sky130_fd_io__overlay_vssd_hvc.lef",
+      "sha256": "bb5ffd0bdf48854b17a97ddbf9f7cf1489bf4ceb17dd201d8a32cb79287be4ad",
+      "size": 80561
+    },
+    {
+      "path": "cells/overlay_vssd_hvc/sky130_fd_io__overlay_vssd_hvc.magic.lef",
+      "sha256": "455e1623e2710e7c19c7bc5fa18e911d770c2f9c2c78c55ac806daad36c17ffe",
+      "size": 214716
+    },
+    {
+      "path": "cells/overlay_vssd_hvc/sky130_fd_io__overlay_vssd_hvc.svg",
+      "sha256": "c03f6fd89a3ef45170792f59fdb6cefe03b25bba938d82947415e81c0b930c13",
+      "size": 242885
+    },
+    {
+      "path": "cells/overlay_vssd_lvc/sky130_fd_io__overlay_vssd_lvc.gds",
+      "sha256": "20a46a92fd80bfa807a7e7d568f2461ca01104debb0cac9253286850aeb053aa",
+      "size": 255174
+    },
+    {
+      "path": "cells/overlay_vssd_lvc/sky130_fd_io__overlay_vssd_lvc.lef",
+      "sha256": "9ae4ea5192a0f33393142f3272a8a9fb85cb62e5c3e12b21448081d0fb038d49",
+      "size": 81499
+    },
+    {
+      "path": "cells/overlay_vssd_lvc/sky130_fd_io__overlay_vssd_lvc.magic.lef",
+      "sha256": "10f37a786c52cbeb853ee4e5d3753a9b6b76ccf088be57c2318c58b0906c1b58",
+      "size": 218302
+    },
+    {
+      "path": "cells/overlay_vssd_lvc/sky130_fd_io__overlay_vssd_lvc.svg",
+      "sha256": "bff1b39be3062e8863fbe85f84fa24061a802221d8a91e12a3d934f3f83b3e65",
+      "size": 243379
+    },
+    {
+      "path": "cells/overlay_vssio_hvc/sky130_fd_io__overlay_vssio_hvc.gds",
+      "sha256": "0bc815532503aa7b3acfeb26800c8f1b2353c68d17b78ab0ef219d9565690c9e",
+      "size": 637836
+    },
+    {
+      "path": "cells/overlay_vssio_hvc/sky130_fd_io__overlay_vssio_hvc.lef",
+      "sha256": "0bffed7ced8c6a492851778124325e0cc1d4b90f0870183ec161ac1b9839d5ba",
+      "size": 427131
+    },
+    {
+      "path": "cells/overlay_vssio_hvc/sky130_fd_io__overlay_vssio_hvc.magic.lef",
+      "sha256": "2f2a3996f8b617e330e6b9e6b4519288a73096335a772dd72fc3bd1a81cb14f2",
+      "size": 937749
+    },
+    {
+      "path": "cells/overlay_vssio_hvc/sky130_fd_io__overlay_vssio_hvc.svg",
+      "sha256": "e79809ca29e3ddbd9f367915cd95f2b5da0b8e7e8e90347207cd791c8ea854db",
+      "size": 271459
+    },
+    {
+      "path": "cells/overlay_vssio_lvc/sky130_fd_io__overlay_vssio_lvc.gds",
+      "sha256": "c3c56a426506c2a59bd5932d6f788e469ef9f0e0cf48e03363e0380d3c3f03bd",
+      "size": 574586
+    },
+    {
+      "path": "cells/overlay_vssio_lvc/sky130_fd_io__overlay_vssio_lvc.lef",
+      "sha256": "921d7e166045c34129e72cab7502e994b6b911dd1519f223ab7322569fd2d89f",
+      "size": 367533
+    },
+    {
+      "path": "cells/overlay_vssio_lvc/sky130_fd_io__overlay_vssio_lvc.magic.lef",
+      "sha256": "2987adc55b3a47c16957d474b3f477d82c335fb9166a454212505da4c8ae0fae",
+      "size": 1005255
+    },
+    {
+      "path": "cells/overlay_vssio_lvc/sky130_fd_io__overlay_vssio_lvc.svg",
+      "sha256": "f323f4cf600638b69c9861288c1323a1ee8aa8367d3ae20db0ae85b8bd3a7e32",
+      "size": 319234
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/definition.json",
+      "sha256": "602b9e648f75cea0310e729eba71cc0105b3d76cfa97eaa314b8fbd6c5d752bc",
+      "size": 2965
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.behavioral.pp.v",
+      "sha256": "552540167ea40f4763337cf4c1296f7444eebe654a34a8aa30485f25289d6c7f",
+      "size": 50218
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.behavioral.v",
+      "sha256": "bbfe2cff5a59252d2e1fc7f77caa1b069823a2b61ae730ee99314cc374ea82ed",
+      "size": 49416
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.blackbox.v",
+      "sha256": "8d83b14763986593240b5390ff7430775861a4c340168f7f679509c2d559ca56",
+      "size": 3111
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.functional.pp.v",
+      "sha256": "28768e005809fa94e4ce387e52c4690efa2c35e244b6b29f380c32aa362280a1",
+      "size": 34077
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.functional.v",
+      "sha256": "80d7a1e71d08e11c49c7f21283e1bd038a29d68d2630b5329bc45a088000f1be",
+      "size": 33275
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.gds",
+      "sha256": "bd7187959ded2c96c7494bae886e857bd63c6a9f7ec9080e84c91e720f14fbdb",
+      "size": 15819982
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.lef",
+      "sha256": "044b7bd756c959858c51f6a1b7d8f0b0b7e5f635e160c3459ab610a9e4a06be2",
+      "size": 57274
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.magic.lef",
+      "sha256": "9cd1ff928d6d114f43f95f46d90327ca08424559d6a1af0d54ad284360d5334b",
+      "size": 11511
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.pp.blackbox.v",
+      "sha256": "b510baee3534d545cc5c3001962c0c908a64eade81cb7de40fb7a8c14b3e6b30",
+      "size": 3514
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.pp.symbol.svg",
+      "sha256": "a16dd1c1497bbead06b639b8240eca3f867132c80384595f2d3ac6423e667013",
+      "size": 12980
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.pp.symbol.v",
+      "sha256": "c85f0ef8fa422cb7e6ec415b3b0881796ce107b7a00d7e534157a30420b4f261",
+      "size": 2930
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.svg",
+      "sha256": "af731f66f7415d2fbba7a6b67616f285c4518f13a07dfb9d4f3ecd60b7740a13",
+      "size": 10702793
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.symbol.svg",
+      "sha256": "05b4a6be5ce03aa0ed104fc8f90eceee9bb0328f84257401fe7ff56d32c42c16",
+      "size": 9938
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.symbol.v",
+      "sha256": "86a99d4096c2e18f181e75350178fc99c8b2a58d3397b66c9ed3e67fe3973dd5",
+      "size": 2702
+    },
+    {
+      "path": "cells/top_gpio_ovtv2/sky130_fd_io__top_gpio_ovtv2.v",
+      "sha256": "bb48ec17bb12c8916da411a7aa8320b9897c37b6ea95df923bc7c9a77a69d100",
+      "size": 1397
+    },
+    {
+      "path": "cells/top_gpiov2/definition.json",
+      "sha256": "5e522d749fbe1b8f001574d71a704738beda5d62dd0f7fb15fd92a9b00265929",
+      "size": 2500
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.behavioral.pp.v",
+      "sha256": "00eb7839c2e6315d4f54e37c52c737aaff3873f68e69183af456d1b545a69e83",
+      "size": 42205
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.behavioral.v",
+      "sha256": "b47c38ad8c25cba400a01cdcd0419479563482f5a48072a200110ff2ed8c369b",
+      "size": 41380
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.blackbox.v",
+      "sha256": "00dd4d91799a4dbf930a5283761bfd6978a7793741ac563a70b69c8661cbd082",
+      "size": 2911
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.functional.pp.v",
+      "sha256": "17474c8ed1dac1bb5a0c1d866c57fb7cdcf56c5f69b19f2824992aebaa62bdb8",
+      "size": 30865
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.functional.v",
+      "sha256": "2cffdf57c5624784dd7f19f184510e32f09cb0ce186e020d866461f6c96c976f",
+      "size": 30040
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.gds",
+      "sha256": "ff9d10176a7b65c3aaf453b4954faeaabe07b1ab2ae0d19f60bc78a39db1b39e",
+      "size": 8058744
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.lef",
+      "sha256": "17758ffb831ba1339c5a97f2deb11a51ce45a2e4e1e50757a24253fbc84b4dac",
+      "size": 272726
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.magic.lef",
+      "sha256": "ae9b2dc5935e74777d47d320a89196e9d47a826195c83b3fa718fcaff59eb435",
+      "size": 14733
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.pp.blackbox.v",
+      "sha256": "8800fd9536d69533b4369a91d909d42c95fd649fe4b69a0185b9f33122886c22",
+      "size": 3314
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.pp.symbol.svg",
+      "sha256": "d1ac36e445001ee3bae51f5fb73181d3d23b6b9894d22bcfed0fd4486c3d4941",
+      "size": 12129
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.pp.symbol.v",
+      "sha256": "dff1fc973c0684fb3d5c18148bdd9c5f9d0d843f55fd27b27e65cf667ec49906",
+      "size": 2784
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.svg",
+      "sha256": "efb0a936fbf6e90b540c8f2c1c738f4600f0a14f8632abb15f48de57c1055235",
+      "size": 7612187
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.symbol.svg",
+      "sha256": "e413b8740f767929f89f98c598c9ae498f7ccf1199498ecd1d55a9c4611b57a2",
+      "size": 9087
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.symbol.v",
+      "sha256": "28ee26cdf9b9bacedb8377d31a597d7e15047a908ccdd3a31d46173ea2d2d09e",
+      "size": 2556
+    },
+    {
+      "path": "cells/top_gpiov2/sky130_fd_io__top_gpiov2.v",
+      "sha256": "8be278ce241fce0bfcdf19c300003172f0f4b1f229366511db89c0703a8188a6",
+      "size": 1365
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/definition.json",
+      "sha256": "3fd80fe4a5cb6f76bc342bc7bfffff6c1f250b9214b7f149e31d2b5d8b005958",
+      "size": 1241
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.behavioral.pp.v",
+      "sha256": "e02f9981de86afabafddf5983c5cdae85657753766c1a759fd62e4b47005a5cd",
+      "size": 1162
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.behavioral.v",
+      "sha256": "1a18560933bdab31ed12000d4609fea4e6954773efd11cb49a131a330e1a5281",
+      "size": 1099
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.blackbox.v",
+      "sha256": "5f2cbf5c847aba0c3825f3c1bf1209876d33c171586162f271b002573cfa7eeb",
+      "size": 1574
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.functional.pp.v",
+      "sha256": "e02f9981de86afabafddf5983c5cdae85657753766c1a759fd62e4b47005a5cd",
+      "size": 1162
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.functional.v",
+      "sha256": "1a18560933bdab31ed12000d4609fea4e6954773efd11cb49a131a330e1a5281",
+      "size": 1099
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.gds",
+      "sha256": "28b5a1311799ce563208d4840690cbb6031c5e44ccfc51c69c6019c955b7f840",
+      "size": 4343892
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.lef",
+      "sha256": "ccdd457a60b23fc3cc57b54198f4d58f22abe76393f272edccb09be1fd676ea0",
+      "size": 342653
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.magic.lef",
+      "sha256": "52dd00b6e2d4fbdd86274c976987e91250ba5c0cc4fa0a1e2625ad7c78bb5f7d",
+      "size": 54774
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.pp.blackbox.v",
+      "sha256": "3e70025a15dc1f6d2ac47926d0fddef979f86cb4594ea26ee21b3162e300d60f",
+      "size": 1866
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.pp.symbol.svg",
+      "sha256": "f4d33f6fcdf36b722740f18d695b3a49b7acef71bb370d30fb55521b079ed72b",
+      "size": 7921
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.pp.symbol.v",
+      "sha256": "dc30d692b8470d4bb0dd39186e4036c5bf08990a32b0432aa25685832e427f79",
+      "size": 1778
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.svg",
+      "sha256": "f58dabbffbfd12fee2321211dfcd756fba3b1a24ec0d4195915d88681791acf5",
+      "size": 2437368
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.symbol.svg",
+      "sha256": "748e716757254ef882bd8b51df29f9fc31e622faf1a1621fbd0132d5dfcb3c2d",
+      "size": 3435
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.symbol.v",
+      "sha256": "eacbbeb95fbc5be66ef1d2bd25e348119cec67127840a9442aac37ebd1edd68c",
+      "size": 1640
+    },
+    {
+      "path": "cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.v",
+      "sha256": "f72c5a2367424626cfbc6367059a15a4d23799198f63b244b1983af04ab2f709",
+      "size": 1428
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/definition.json",
+      "sha256": "9ee58b32d179c7ba9a9deaab5319fb1de2919e605b5e615486d43f916bb673e5",
+      "size": 1462
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.behavioral.pp.v",
+      "sha256": "ea6904c54485ee91386764e23658f1f3b9da554229577ebd1e0e9f9ca481ae0c",
+      "size": 1253
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.behavioral.v",
+      "sha256": "7845cbb242d8632f0d4d2ea92891c600637442e62a2eda3c9b0133477910037b",
+      "size": 1159
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.blackbox.v",
+      "sha256": "1b0aeb4db46203ad9d9c92a5993b374e4478f6cc0f648cd8b2c0f547b8eee90a",
+      "size": 1686
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.functional.pp.v",
+      "sha256": "ea6904c54485ee91386764e23658f1f3b9da554229577ebd1e0e9f9ca481ae0c",
+      "size": 1253
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.functional.v",
+      "sha256": "7845cbb242d8632f0d4d2ea92891c600637442e62a2eda3c9b0133477910037b",
+      "size": 1159
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.gds",
+      "sha256": "5ccffe2e58984977f663328ce91a9932cf59b3da9827524902b08b3ab485a70b",
+      "size": 3966960
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.lef",
+      "sha256": "09523037b9a9dd3a98cfa369e09478468c343d90ae8faf4260083a0dcb78e5b4",
+      "size": 236045
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.magic.lef",
+      "sha256": "81a87ea64c26e71a237967dafa24a47709d2cbbfddc7b877e6de39d2a0bc604a",
+      "size": 12931
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.pp.blackbox.v",
+      "sha256": "7c449d8f91b7d184a57edffaf18953586e69d8ae95a75619210d2940584a6d46",
+      "size": 2066
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.pp.symbol.svg",
+      "sha256": "38e637fe5a84326ae9bc3f24a8632d1bab6eb9c9e0ac886ad3c05576160deb00",
+      "size": 8848
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.pp.symbol.v",
+      "sha256": "7c6e3369487ebd5727b152fe7ea7f5b43f37ede970c224d2063e29b001857f21",
+      "size": 1919
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.svg",
+      "sha256": "24529b6a303d219c83343f0977321a63a30efd5512babee4126e7996701e5646",
+      "size": 2748302
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.symbol.svg",
+      "sha256": "34d45a9bbe32506f886d3140c31efcbb14b3befa503e6dc8c619d47a7500d07e",
+      "size": 3435
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.symbol.v",
+      "sha256": "291194360909f9f83251bb9c4ffd9b15d8151cba6fd813392271f295a8dd06c4",
+      "size": 1752
+    },
+    {
+      "path": "cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.v",
+      "sha256": "e60d68b47a0bf4ed7f18f29fa555bf9d3664e0134c6519e7d013a37ffead9128",
+      "size": 1460
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/definition.json",
+      "sha256": "497850e811f91745e74c443203d9eb3d14a324f4cd84e23bdbae132da9798b16",
+      "size": 1270
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.behavioral.pp.v",
+      "sha256": "7e3357f0406af4a7d4db2168d75908aa1281c4ace460f08d07030311ed9a714f",
+      "size": 1160
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.behavioral.v",
+      "sha256": "b10ca9a80bca363a20f81accccdc0b2ce9787c2511a15eb17029a41d44bb40a8",
+      "size": 1097
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.blackbox.v",
+      "sha256": "57fd600187a9048276079eb388bb0fb5cfe4e4a8d3356fa7adad54ece982a01f",
+      "size": 1601
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.functional.pp.v",
+      "sha256": "7e3357f0406af4a7d4db2168d75908aa1281c4ace460f08d07030311ed9a714f",
+      "size": 1160
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.functional.v",
+      "sha256": "b10ca9a80bca363a20f81accccdc0b2ce9787c2511a15eb17029a41d44bb40a8",
+      "size": 1097
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.lef",
+      "sha256": "ced78a132650861b32aa1c2100ee6be53d026e6e19314679ff74dc9e761313ba",
+      "size": 405203
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.pp.blackbox.v",
+      "sha256": "fab678e3975a96a29fe1d5c6e34781f201baeeeaceb201d324d2201d229e1b16",
+      "size": 1893
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.pp.symbol.svg",
+      "sha256": "10172c3c232b353f4a7490bc66bddab6041d5830271d7571476b1e5ac1cfa06e",
+      "size": 7920
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.pp.symbol.v",
+      "sha256": "14801d460355fd74d892446e2965fbfae1468a00294c5fbaed6c14bb6a99d3f2",
+      "size": 1805
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.symbol.svg",
+      "sha256": "9ec02becbedee9fce4da5e38315d38e4b8c5ca8323d6c767f741d5b88bbcb0ea",
+      "size": 3434
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.symbol.v",
+      "sha256": "80647634ecb195d02a09e2ffe5133a237c309bd13fd1dd869b4b982e2870ea4d",
+      "size": 1667
+    },
+    {
+      "path": "cells/top_power_hvc_wpad/sky130_fd_io__top_power_hvc_wpad.v",
+      "sha256": "970f97ef453507e545893d76c7d6c3436576bd004f27eb8d92ef31ee082b1659",
+      "size": 1452
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/definition.json",
+      "sha256": "0a2b6627f6ab7ef3c8c0579264fdb203b735c31561584adeab36365f5db44417",
+      "size": 1276
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.behavioral.pp.v",
+      "sha256": "23049aef24cad84bafdaf3c1248b45e1206b047de4760d6f421f39db58dfd0bc",
+      "size": 1166
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.behavioral.v",
+      "sha256": "fb5f399af7e45ac24d73786b34194ad92789e1226345a5b9d0cf1ede533240a8",
+      "size": 1103
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.blackbox.v",
+      "sha256": "1e3bf8a7911c43583ccb3bd7ebbad1232f8eb28267d0efa091c095ac9b5915c5",
+      "size": 1611
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.functional.pp.v",
+      "sha256": "23049aef24cad84bafdaf3c1248b45e1206b047de4760d6f421f39db58dfd0bc",
+      "size": 1166
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.functional.v",
+      "sha256": "fb5f399af7e45ac24d73786b34194ad92789e1226345a5b9d0cf1ede533240a8",
+      "size": 1103
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.gds",
+      "sha256": "fe5f0d96fb34ad4484d2d0f04eb7df1aa5c30a28a99999f475415b1e1f3e5936",
+      "size": 5317876
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.magic.lef",
+      "sha256": "66e56bc8e27487c05175c613346c33ac61b936ec9c810a8dfe3d931a0f089bbb",
+      "size": 10605
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.pp.blackbox.v",
+      "sha256": "d8c5742fa8feadb4286f3c01cb0a08b96c151b99eef0507b5aebef29871c9622",
+      "size": 1903
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.pp.symbol.svg",
+      "sha256": "c18c62b6653eaf2cef9e63a9b0d2cc6957a101b1b201da7862b2a4029ee8c2dc",
+      "size": 7922
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.pp.symbol.v",
+      "sha256": "5c16d5835460fe38de18643b83457b59ab60f9c2de9011057a46366fd02ebf1c",
+      "size": 1815
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.svg",
+      "sha256": "e89e9b738fdc3f872e0e2d6db3c258845ac378b8eced73db24b4e85000c4da7a",
+      "size": 3173547
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.symbol.svg",
+      "sha256": "ff2259e3a1e12e1b51490db9767123ea5718c3d35629752a73654eb3a02e891a",
+      "size": 3436
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.symbol.v",
+      "sha256": "38f4b858d632c0b478c86aec8783c0a1076809f9fc99ba6ed624fa6307e52f14",
+      "size": 1677
+    },
+    {
+      "path": "cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.v",
+      "sha256": "42bc6e4c9444bddd42e95e3a30f8d19efa5cf9876d5bb5a94eb96d73348f7b68",
+      "size": 1468
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/definition.json",
+      "sha256": "78c31f328e506652cd32e73c793a8bb7f5506b24d4edef269207bc95ae2883b9",
+      "size": 1458
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.behavioral.pp.v",
+      "sha256": "b712ea28dbf8ae06c8d99e8e2b19af2e5728f63fb49a37f96a47829016c9dcfd",
+      "size": 1251
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.behavioral.v",
+      "sha256": "8ac1b7deed5c92d04cf9fad2739e4cc8b11e2023fec6cfa169d377a4cd13445c",
+      "size": 1157
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.blackbox.v",
+      "sha256": "809d5e9cb98c852a83b0ab7d6b1d9f7a17855cc157c714839b14cb6bdb54b9ea",
+      "size": 1680
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.functional.pp.v",
+      "sha256": "b712ea28dbf8ae06c8d99e8e2b19af2e5728f63fb49a37f96a47829016c9dcfd",
+      "size": 1251
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.functional.v",
+      "sha256": "8ac1b7deed5c92d04cf9fad2739e4cc8b11e2023fec6cfa169d377a4cd13445c",
+      "size": 1157
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.gds",
+      "sha256": "172a4c69b6f9fc5a93dd980b48a4c9967fcc10143554d00ee0f42cbd37915cee",
+      "size": 3947404
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.lef",
+      "sha256": "24a2167f56d05f324da9629d2f5f83e4226f5e0ce56e000dcf1d76e6cdf891ad",
+      "size": 230229
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.magic.lef",
+      "sha256": "d5d2d1ac62fc0ae5f525ddca794c2d931b69ec70f6f80952230b43eeb8135445",
+      "size": 12927
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.pp.blackbox.v",
+      "sha256": "89e32b8ed3fa53844d91bf5e6e6967de77b89d519c161040738928e86c4c89ec",
+      "size": 2060
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.pp.symbol.svg",
+      "sha256": "9378401fa4187553642e962201f2e6c99a9fe3a93f635db7ae72355fba90f5fb",
+      "size": 8847
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.pp.symbol.v",
+      "sha256": "6f82b147aec4f563a30364b44487f1e639a5e1750c62b5fb999972ac82121899",
+      "size": 1913
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.svg",
+      "sha256": "6adefd6d1e561925259d991b0a8af8cf9b5f52228a432e413e812d85fc2dfa10",
+      "size": 2776978
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.symbol.svg",
+      "sha256": "726bc62dfb08ac90a713387a5605c85a50e470548d80ee76f311ce35364ddffa",
+      "size": 3434
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.symbol.v",
+      "sha256": "8411be5a5a13310867aed256dadefcd165fb715a7e58171e64eeec7fa81ee7ba",
+      "size": 1746
+    },
+    {
+      "path": "cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.v",
+      "sha256": "52c11f41288526e5e8430496aa5c93c2ad4846e694fa63ca7db2c47d178045c7",
+      "size": 1451
+    },
+    {
+      "path": "cells/top_refgen/definition.json",
+      "sha256": "5898e38b9d01ee8b3b11d625a8cd22ecc88e3ac6ff2f84f3ab53213e3d09450f",
+      "size": 1477
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.behavioral.pp.v",
+      "sha256": "cb083b791e951e3c52dbf8c7cfffcc23b08cabe75a67a2f7730b78671c0df913",
+      "size": 2849
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.behavioral.v",
+      "sha256": "d78dbb088be73c9895be2553405c4f0099685aece7c0e76d9e4b8437cb26a60f",
+      "size": 2668
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.blackbox.v",
+      "sha256": "684aa6b804debdab5628000a32fa5a04eb63be81c2118816acd4c8c1ec8faf2f",
+      "size": 2021
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.functional.pp.v",
+      "sha256": "cb083b791e951e3c52dbf8c7cfffcc23b08cabe75a67a2f7730b78671c0df913",
+      "size": 2849
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.functional.v",
+      "sha256": "d78dbb088be73c9895be2553405c4f0099685aece7c0e76d9e4b8437cb26a60f",
+      "size": 2668
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.pp.blackbox.v",
+      "sha256": "a702d404feb8570b08734f95043af7e72f5851f08683369a2a5db807c6837d1c",
+      "size": 2253
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.pp.symbol.svg",
+      "sha256": "33ce7dc6720746f5bec32f6bd47ae5c16374f85d8b9f8d0c4e79693fd974ec78",
+      "size": 7032
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.pp.symbol.v",
+      "sha256": "c08a5f9412e38ac0c358ed76e2fe652a28d95993e832e6a267d8a524e15d7511",
+      "size": 2094
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.symbol.svg",
+      "sha256": "fd34cb4bebfd633d3743b098c7fa22200fa7ad1a1e6b24ede59dda3c45539010",
+      "size": 4599
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.symbol.v",
+      "sha256": "4b4a70c5c6ea8a3f069efc50511c8d05cecb50c9fa6abd4a6124a587b9020796",
+      "size": 1972
+    },
+    {
+      "path": "cells/top_refgen/sky130_fd_io__top_refgen.v",
+      "sha256": "c13a92048fbf67670c5d76bc4c1c329182a60dcbe07af9ab1c9ea2237ebc5d97",
+      "size": 1690
+    },
+    {
+      "path": "cells/top_refgen_new/definition.json",
+      "sha256": "76f58fd552bb34f2e7c317c35a86c646374a505cb1adaa0510993ec673211db5",
+      "size": 2127
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.behavioral.pp.v",
+      "sha256": "9b744c271f38cc64d878a569b1030849c01a21916c9435c4e59233b501c026e3",
+      "size": 7501
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.behavioral.v",
+      "sha256": "981deb000e67d780b6d06b95b14f1229abfa68a34a82b6ca88370cb2b8ca149e",
+      "size": 7124
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.blackbox.v",
+      "sha256": "893e3f8c7ddefe9592347dda837645f8defe28f520445db64203a8ea6904988f",
+      "size": 2463
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.functional.pp.v",
+      "sha256": "9b744c271f38cc64d878a569b1030849c01a21916c9435c4e59233b501c026e3",
+      "size": 7501
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.functional.v",
+      "sha256": "981deb000e67d780b6d06b95b14f1229abfa68a34a82b6ca88370cb2b8ca149e",
+      "size": 7124
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.pp.blackbox.v",
+      "sha256": "27af889019e77fcf229bdfbefbde4c53e83656d3708e6c888934fd33a8edb04a",
+      "size": 2805
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.pp.symbol.svg",
+      "sha256": "8fb7714214ea6993f8f0d60206954de4143af531ece829f9225b6aba8d99e448",
+      "size": 10056
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.pp.symbol.v",
+      "sha256": "c57aa7a7f27b8b445e031553407f43ed197fa6df4d44bfaaf55a9c83ad8f03e8",
+      "size": 2534
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.symbol.svg",
+      "sha256": "4f92d48a6e4512eb89b78345220fd6e6b571f8791d2d467589d73444979905d6",
+      "size": 7013
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.symbol.v",
+      "sha256": "28d731edbda289515fdfe43aee4c1566bfae3c6f8c026f7a4324266c397012f5",
+      "size": 2340
+    },
+    {
+      "path": "cells/top_refgen_new/sky130_fd_io__top_refgen_new.v",
+      "sha256": "38145a989351088ff881164a1978cca42d932de00a8b0ab711b5b2ec7e5d2b3c",
+      "size": 1628
+    },
+    {
+      "path": "cells/top_sio/definition.json",
+      "sha256": "62f7184d622d380ac1ff1127415d1c63d8b334a4c4cd99b97e3a559fc21a0a2e",
+      "size": 2054
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.behavioral.pp.v",
+      "sha256": "6e3fbd5eae67f106fa1f1130c7f6dec2a0ccd680f01299ef213236ceee0eef1b",
+      "size": 9475
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.behavioral.v",
+      "sha256": "d32c91aca85b14ba9f89a5278376d2f3e5b5b24df89c46a78a9cd4e0d9f8000b",
+      "size": 9054
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.blackbox.v",
+      "sha256": "0e863dd8e8aff5b28f472d6ee4759970ebc9165053372da4f5b0c2a1fda437bc",
+      "size": 2529
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.functional.pp.v",
+      "sha256": "6e3fbd5eae67f106fa1f1130c7f6dec2a0ccd680f01299ef213236ceee0eef1b",
+      "size": 9475
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.functional.v",
+      "sha256": "d32c91aca85b14ba9f89a5278376d2f3e5b5b24df89c46a78a9cd4e0d9f8000b",
+      "size": 9054
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.pp.blackbox.v",
+      "sha256": "5c26021a0d7973eea989d3155fa3c8e94cf160ef620d6d3d5f31cb394f60e2f7",
+      "size": 2760
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.pp.symbol.svg",
+      "sha256": "aaefba1ec3c39b9d880cc149ce8af534cf3880fab6195bc76b3705f000a46963",
+      "size": 9673
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.pp.symbol.v",
+      "sha256": "a47c6aff7820b28dcdf948915675467d68d81e587dd1c54ac5ded9ae25ecfbc9",
+      "size": 2474
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.symbol.svg",
+      "sha256": "29fdfd9642020aaec1d0cd385793243741ce77accba63f0574cf495c0d98bf8e",
+      "size": 7545
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.symbol.v",
+      "sha256": "0b4675b22de147bde2dafcd4d4af9140dbd17514619fd5a6d564e8f917c2b64b",
+      "size": 2342
+    },
+    {
+      "path": "cells/top_sio/sky130_fd_io__top_sio.v",
+      "sha256": "34d2717d15884fe6299fd21d6e20b5ab84bf25061b6c9b01e05bbc76e7a2dac3",
+      "size": 1505
+    },
+    {
+      "path": "cells/top_sio_macro/definition.json",
+      "sha256": "1b3c5425391b6f2d3dd294c158ff21aaa8bcd37d28a04014bddc6d24387c6cb2",
+      "size": 2763
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.behavioral.pp.v",
+      "sha256": "5348c4241499a6a9f66d0f2f84017e8b0b3d7e87bb8c0dcabb1e0116b4241d0a",
+      "size": 40947
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.behavioral.v",
+      "sha256": "fac2d9e3759bd93cc62645249a016be79e240a30486e2c006bc6a051b3fda3eb",
+      "size": 38795
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.blackbox.v",
+      "sha256": "0d979c61aba12ba5b63fca4c9573eaea720b3599c57a99768317b04316587cb8",
+      "size": 3298
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.functional.pp.v",
+      "sha256": "f83702eace6342d954e2c4f26f8d0062432c362a7ba1829f8d1e632680c247f8",
+      "size": 10516
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.functional.v",
+      "sha256": "81daec9283b8665d7dc491f501ab0fad1f59ce145fb60053dee7a1b2a910a0b5",
+      "size": 8364
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.pp.blackbox.v",
+      "sha256": "e2212abc471d9c74d227149a20a3e484b0f44d2257dd512168c8eb1cf431352f",
+      "size": 3707
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.pp.symbol.svg",
+      "sha256": "5cc40e7e9f35bfc0607e15ff5be6fb3d01a26902f9fec1a245adca379c048ca9",
+      "size": 15732
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.pp.symbol.v",
+      "sha256": "adb9cdd8a081abbf75d51c6f31dcdbd1e86c0a587acc60b8653034866890210d",
+      "size": 3088
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.symbol.svg",
+      "sha256": "d1fea88f336464bb05225bf2f2232f9eec108d1c8398f29dc6b2f4f1f93a2189",
+      "size": 12690
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.symbol.v",
+      "sha256": "75865c30a26c47f757e163155b98c482fc2ec981c65246f9289675675016466f",
+      "size": 2860
+    },
+    {
+      "path": "cells/top_sio_macro/sky130_fd_io__top_sio_macro.v",
+      "sha256": "993eeebdd60be24f2d6736e1813cb00c7e8148b97fd9269de95dbfd541aaf625",
+      "size": 1468
+    },
+    {
+      "path": "cells/top_xres4v2/definition.json",
+      "sha256": "345ecb2721927f75f33e120f42ddd8f0cfb820db63f4893f9c60cc2bd03508c3",
+      "size": 1961
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.behavioral.pp.v",
+      "sha256": "ad7718a18cc7e9f1137a10f03238572347c434be98bdd7b321762c86e5bb2906",
+      "size": 7858
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.behavioral.v",
+      "sha256": "6f2fa1e24168ae09d29dcf8e19ea9c0a501b92c73f324d7f1ebf68dbdc727f4e",
+      "size": 7606
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.blackbox.v",
+      "sha256": "2d5611fcba19c79644a629d59044212d3c1f56e774f1fc70da662d7e18961ce7",
+      "size": 2128
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.functional.pp.v",
+      "sha256": "33c69f958a6811ba7145cc0419bb6e0345bda422693fde7a3d45e0aec24c6d23",
+      "size": 7666
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.functional.v",
+      "sha256": "4f9edcb5e9496efaa68fa54030a265a9b731a60af3bdb20f8adab80706f8528c",
+      "size": 7414
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.gds",
+      "sha256": "a4860a6180ab36a853b3ecdb2f05f49e27fd2de6831f8003af305b7c3449b6e6",
+      "size": 8019208
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.lef",
+      "sha256": "796daa30ea00d37ca9a4b72ff927e6efa4ff3c10af5abe6c83bece4b551deb1a",
+      "size": 246706
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.magic.lef",
+      "sha256": "10ef76c13babc28ad392228aeaff9518041ff5525f40a98ffb5e55f61aac50ca",
+      "size": 35406
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.pp.blackbox.v",
+      "sha256": "00b0ac99f58b2fce050ee20557b78867efe54085a3ef1dd5798a81680b0fae0e",
+      "size": 2470
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.pp.symbol.svg",
+      "sha256": "264773e58017ffbddbff1670107857fad9126eca5f7742f0dfd837d56ebbbacf",
+      "size": 8452
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.pp.symbol.v",
+      "sha256": "20acf94c5db93af0a33df56e58176a5619d2a974c2d778678f9978ca3a844e71",
+      "size": 2154
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.svg",
+      "sha256": "92a32ef5d91479edc1475edb23f692f688979f9b031958712f384e57faa25bba",
+      "size": 5160636
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.symbol.svg",
+      "sha256": "f3c93d50bf05413f8b2b0cb2cc4c65e96023cfadc6c4c504dff0a38202350afc",
+      "size": 6483
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.symbol.v",
+      "sha256": "b5ad589a9690b543b339f2bea8f13ae3bf5ae302aef0f9a590655b6e2b2a2a06",
+      "size": 1986
+    },
+    {
+      "path": "cells/top_xres4v2/sky130_fd_io__top_xres4v2.v",
+      "sha256": "4952b700d540b83baa61351600424b89f9129e2adf5915b7dbc2cf17a0ce17fb",
+      "size": 1392
+    }
+  ]
+}
