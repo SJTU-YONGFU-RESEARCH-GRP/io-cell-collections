@@ -1,0 +1,88 @@
+{
+  "schema_version": "io-lab.enhanced.v1",
+  "generated_at": "2026-12-23T08:36:55.526069+00:00",
+  "io_lab_commit": "448e59b62c08f5591acbd2166ae8d30f520c2951",
+  "producer": "ios/io-spice-extraction",
+  "tool": "Magic 8.3.664 + open_pdks sky130A.tech",
+  "note": "Derived views kept outside platform_<hash>/ so original upstream bytes stay intact.",
+  "cells": [
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "status": "extracted_only",
+      "engine": "magic",
+      "source_gds": "libs/io/public-io/sky130/sky130_fd_io/platform_63752cd96d07/cells/top_gpiov2/sky130_fd_io__top_gpiov2.gds",
+      "cdl": "cdl/sky130_fd_io__top_gpiov2.cdl",
+      "cdl_sha256": "358070beebb1dca722c95c65a31698e6aaf39e8dd66b9e748a5866b888151b7f",
+      "spice": "spice/sky130_fd_io__top_gpiov2.spice",
+      "spice_sha256": "358070beebb1dca722c95c65a31698e6aaf39e8dd66b9e748a5866b888151b7f",
+      "instance_count": 1449,
+      "subckts": 343,
+      "top_pins": 38
+    },
+    {
+      "cell": "sky130_fd_io__top_ground_hvc_wpad",
+      "status": "extracted_only",
+      "engine": "magic",
+      "source_gds": "libs/io/public-io/sky130/sky130_fd_io/platform_63752cd96d07/cells/top_ground_hvc_wpad/sky130_fd_io__top_ground_hvc_wpad.gds",
+      "cdl": "cdl/sky130_fd_io__top_ground_hvc_wpad.cdl",
+      "cdl_sha256": "fa321490bd84a2e9fb974bdcd612ef84c69fdf56f95f378d46f9ec9cf114732d",
+      "spice": "spice/sky130_fd_io__top_ground_hvc_wpad.spice",
+      "spice_sha256": "fa321490bd84a2e9fb974bdcd612ef84c69fdf56f95f378d46f9ec9cf114732d",
+      "instance_count": 106,
+      "subckts": 14,
+      "top_pins": 20
+    },
+    {
+      "cell": "sky130_fd_io__top_ground_lvc_wpad",
+      "status": "extracted_only",
+      "engine": "magic",
+      "source_gds": "libs/io/public-io/sky130/sky130_fd_io/platform_63752cd96d07/cells/top_ground_lvc_wpad/sky130_fd_io__top_ground_lvc_wpad.gds",
+      "cdl": "cdl/sky130_fd_io__top_ground_lvc_wpad.cdl",
+      "cdl_sha256": "eb27aa0e992032970cf0a009a08b5fc2fc073c247c9354945433e889b661155b",
+      "spice": "spice/sky130_fd_io__top_ground_lvc_wpad.spice",
+      "spice_sha256": "eb27aa0e992032970cf0a009a08b5fc2fc073c247c9354945433e889b661155b",
+      "instance_count": 226,
+      "subckts": 20,
+      "top_pins": 22
+    },
+    {
+      "cell": "sky130_fd_io__top_power_hvc_wpadv2",
+      "status": "extracted_only",
+      "engine": "magic",
+      "source_gds": "libs/io/public-io/sky130/sky130_fd_io/platform_63752cd96d07/cells/top_power_hvc_wpadv2/sky130_fd_io__top_power_hvc_wpadv2.gds",
+      "cdl": "cdl/sky130_fd_io__top_power_hvc_wpadv2.cdl",
+      "cdl_sha256": "b203b74fce0eb1709a0fb879b91812e3f9e236e6f1998c20f329f38f76a8c33e",
+      "spice": "spice/sky130_fd_io__top_power_hvc_wpadv2.spice",
+      "spice_sha256": "b203b74fce0eb1709a0fb879b91812e3f9e236e6f1998c20f329f38f76a8c33e",
+      "instance_count": 107,
+      "subckts": 15,
+      "top_pins": 20
+    },
+    {
+      "cell": "sky130_fd_io__top_power_lvc_wpad",
+      "status": "extracted_only",
+      "engine": "magic",
+      "source_gds": "libs/io/public-io/sky130/sky130_fd_io/platform_63752cd96d07/cells/top_power_lvc_wpad/sky130_fd_io__top_power_lvc_wpad.gds",
+      "cdl": "cdl/sky130_fd_io__top_power_lvc_wpad.cdl",
+      "cdl_sha256": "094430ee5afe723b94c18be317d30abbbdc2a5b780c7675b25f5d6be7274688f",
+      "spice": "spice/sky130_fd_io__top_power_lvc_wpad.spice",
+      "spice_sha256": "094430ee5afe723b94c18be317d30abbbdc2a5b780c7675b25f5d6be7274688f",
+      "instance_count": 226,
+      "subckts": 20,
+      "top_pins": 22
+    },
+    {
+      "cell": "sky130_fd_io__top_xres4v2",
+      "status": "extracted_only",
+      "engine": "magic",
+      "source_gds": "libs/io/public-io/sky130/sky130_fd_io/platform_63752cd96d07/cells/top_xres4v2/sky130_fd_io__top_xres4v2.gds",
+      "cdl": "cdl/sky130_fd_io__top_xres4v2.cdl",
+      "cdl_sha256": "95dd247b59d55452ec1645228ce8364b5644bd7f6148795f8e9626c45a2e800f",
+      "spice": "spice/sky130_fd_io__top_xres4v2.spice",
+      "spice_sha256": "95dd247b59d55452ec1645228ce8364b5644bd7f6148795f8e9626c45a2e800f",
+      "instance_count": 497,
+      "subckts": 90,
+      "top_pins": 29
+    }
+  ]
+}

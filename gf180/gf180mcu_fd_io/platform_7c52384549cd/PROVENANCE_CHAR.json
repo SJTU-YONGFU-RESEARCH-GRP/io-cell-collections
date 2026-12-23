@@ -1,0 +1,65 @@
+{
+  "schema_version": "io-lab.enhanced.v1",
+  "generated_at": "2026-12-23T08:36:55.526069+00:00",
+  "io_lab_commit": "448e59b62c08f5591acbd2166ae8d30f520c2951",
+  "producer": "ios/io-liberty-characterization",
+  "tool": "ngspice + Spectre 24.1 (BSIM4), verified by Yosys 0.64+72 & OpenSTA 3.1.0",
+  "note": "Derived views kept outside platform_<hash>/ so original upstream bytes stay intact.",
+  "entries": [
+    {
+      "label": "gf180mcu_fd_io__bi_t",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "corner": "TT",
+      "liberty": "liberty/gf180mcu_fd_io__bi_t.lib",
+      "liberty_sha256": "495e892da5486980338309c665b89aa087c34cd57a74f510dcd604e64956c0b2",
+      "report_dir": "reports/gf180mcu_fd_io__bi_t",
+      "yosys_pass": true,
+      "opensta_pass": true,
+      "opensta_msg": "PASS (arrival=2.7093 ns @ CL=0.25pF)"
+    },
+    {
+      "label": "gf180mcu_fd_io__in_c",
+      "cell": "gf180mcu_fd_io__in_c",
+      "corner": "TT",
+      "liberty": "liberty/gf180mcu_fd_io__in_c.lib",
+      "liberty_sha256": "35baf621e6d5675752943732c1b15d95101a5b7487e93c970fcccd29c1a4800a",
+      "report_dir": "reports/gf180mcu_fd_io__in_c",
+      "yosys_pass": true,
+      "opensta_pass": true,
+      "opensta_msg": "PASS (arrival=1.4106 ns @ CL=0.25pF)"
+    },
+    {
+      "label": "gf180mcu_fd_io__in_s__FF",
+      "cell": "gf180mcu_fd_io__in_s",
+      "corner": "FF",
+      "liberty": "liberty/gf180mcu_fd_io__in_s__FF.lib",
+      "liberty_sha256": "41684dffe9604e92ce7d2cbda5a3e0e6e9f21d9121b02d4900f41e8b968742d8",
+      "report_dir": "reports/gf180mcu_fd_io__in_s__FF",
+      "yosys_pass": true,
+      "opensta_pass": true,
+      "opensta_msg": "PASS (arrival=1.0247 ns @ CL=0.25pF)"
+    },
+    {
+      "label": "gf180mcu_fd_io__in_s__SS",
+      "cell": "gf180mcu_fd_io__in_s",
+      "corner": "SS",
+      "liberty": "liberty/gf180mcu_fd_io__in_s__SS.lib",
+      "liberty_sha256": "ff47370cfd43fcef96e326f371e610928a123296a94c747b8fcbc82f267d135d",
+      "report_dir": "reports/gf180mcu_fd_io__in_s__SS",
+      "yosys_pass": true,
+      "opensta_pass": true,
+      "opensta_msg": "PASS (arrival=3.6513 ns @ CL=0.25pF)"
+    },
+    {
+      "label": "gf180mcu_fd_io__in_s",
+      "cell": "gf180mcu_fd_io__in_s",
+      "corner": "TT",
+      "liberty": "liberty/gf180mcu_fd_io__in_s.lib",
+      "liberty_sha256": "59179958172ebe52baaa5aee933de8d6f6f3a9fdafc9c38436ed844cdaad8acc",
+      "report_dir": "reports/gf180mcu_fd_io__in_s",
+      "yosys_pass": true,
+      "opensta_pass": true,
+      "opensta_msg": "PASS (arrival=1.8077 ns @ CL=0.25pF)"
+    }
+  ]
+}

@@ -1,0 +1,1108 @@
+* Extracted by ios/io-spice-extraction
+* Library: sky130 | Cell: sky130_fd_io__top_xres4v2
+* Source netlist: sky130_fd_io__top_xres4v2_extracted.cir
+* NGSPICE file created from sky130_fd_io__top_xres4v2.ext - technology: sky130A
+
+.subckt sky130_fd_pr__res_generic_po__example_5595914180864 a_n50_0# a_300_0#
+X0 a_n50_0# a_300_0# sky130_fd_pr__res_generic_po w=0.8 l=1.5
+.ends
+
+.subckt sky130_fd_pr__res_bent_po__example_5595914180862 a_n50_0# a_1200_0#
+X0 a_n50_0# a_1200_0# sky130_fd_pr__res_generic_po w=0.8 l=6
+.ends
+
+.subckt sky130_fd_io__tk_em1s_cdns_55959141808288 m1_92_0# m1_0_0#
+R0 m1_53_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.65 l=10m
+R1 m1_53_1# m1_92_0# sky130_fd_pr__res_generic_m1 w=0.65 l=10m
+.ends
+
+.subckt sky130_fd_io__tk_em1s_cdns_5595914180859 m1_356_0# m1_0_0#
+R0 m1_53_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.66 l=10m
+R1 m1_53_1# m1_356_0# sky130_fd_pr__res_generic_m1 w=0.66 l=10m
+.ends
+
+.subckt sky130_fd_pr__res_bent_po__example_55959141808715 a_n50_0# a_n50_n256#
+X0 a_n50_0# a_n50_n256# sky130_fd_pr__res_generic_po w=0.8 l=50
+.ends
+
+.subckt sky130_fd_io__tk_em1o_cdns_55959141808289 m1_92_0# m1_0_0#
+R0 m1_53_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.65 l=10m
+R1 m1_90_1# m1_92_0# sky130_fd_pr__res_generic_m1 w=0.65 l=10m
+.ends
+
+.subckt sky130_fd_pr__res_bent_po__example_5595914180863 a_n50_0# a_2400_0#
+X0 a_n50_0# a_2400_0# sky130_fd_pr__res_generic_po w=0.8 l=12
+.ends
+
+.subckt sky130_fd_io__com_res_weak_v2 li_n268_1243# sky130_fd_pr__res_bent_po__example_55959141808715_0/a_n50_n256#
+Xsky130_fd_pr__res_generic_po__example_5595914180864_0 li_0_1095# m1_n268_2859# sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_generic_po__example_5595914180864_1 m1_n268_2859# m1_n268_2278#
++ sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_generic_po__example_5595914180864_2 m1_n268_1674# li_n268_1243#
++ sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_generic_po__example_5595914180864_3 m1_n268_2278# m1_n268_1674#
++ sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_bent_po__example_5595914180862_0 li_0_2363# li_0_1095# sky130_fd_pr__res_bent_po__example_5595914180862
+Xsky130_fd_pr__res_bent_po__example_5595914180862_1 li_0_3705# li_0_2363# sky130_fd_pr__res_bent_po__example_5595914180862
+Xsky130_fd_io__tk_em1s_cdns_55959141808288_0 li_0_1095# li_0_2363# sky130_fd_io__tk_em1s_cdns_55959141808288
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_0 m1_n268_2859# li_0_1095# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_1 m1_n268_2278# m1_n268_2859# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_2 li_n268_1243# m1_n268_1674# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_pr__res_bent_po__example_55959141808715_0 li_n1_5670# sky130_fd_pr__res_bent_po__example_55959141808715_0/a_n50_n256#
++ sky130_fd_pr__res_bent_po__example_55959141808715
+Xsky130_fd_io__tk_em1o_cdns_55959141808289_0 li_0_2363# li_0_3705# sky130_fd_io__tk_em1o_cdns_55959141808289
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_3 m1_n268_1674# m1_n268_2278# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_pr__res_bent_po__example_5595914180863_0 li_0_3705# li_n1_5670# sky130_fd_pr__res_bent_po__example_5595914180863
+.ends
+
+.subckt sky130_fd_pr__res_bent_po__example_5595914180861 a_n50_0# a_n50_n256#
+X0 a_n50_0# a_n50_n256# sky130_fd_pr__res_generic_po w=0.8 l=50
+.ends
+
+.subckt sky130_fd_io__com_res_weak_bentbigres sky130_fd_pr__res_bent_po__example_5595914180863_0/a_n50_0#
++ sky130_fd_pr__res_bent_po__example_5595914180862_1/a_n50_0# sky130_fd_pr__res_bent_po__example_5595914180861_0/a_n50_n256#
++ sky130_fd_pr__res_bent_po__example_5595914180862_0/a_1200_0# m1_n241_6086# sky130_fd_pr__res_bent_po__example_5595914180862_1/a_1200_0#
++ sky130_fd_pr__res_bent_po__example_5595914180862_0/a_n50_0#
+Xsky130_fd_pr__res_bent_po__example_5595914180861_0 m1_n241_6086# sky130_fd_pr__res_bent_po__example_5595914180861_0/a_n50_n256#
++ sky130_fd_pr__res_bent_po__example_5595914180861
+Xsky130_fd_pr__res_bent_po__example_5595914180862_0 sky130_fd_pr__res_bent_po__example_5595914180862_0/a_n50_0#
++ sky130_fd_pr__res_bent_po__example_5595914180862_0/a_1200_0# sky130_fd_pr__res_bent_po__example_5595914180862
+Xsky130_fd_pr__res_bent_po__example_5595914180862_1 sky130_fd_pr__res_bent_po__example_5595914180862_1/a_n50_0#
++ sky130_fd_pr__res_bent_po__example_5595914180862_1/a_1200_0# sky130_fd_pr__res_bent_po__example_5595914180862
+Xsky130_fd_pr__res_bent_po__example_5595914180863_0 sky130_fd_pr__res_bent_po__example_5595914180863_0/a_n50_0#
++ m1_n241_6086# sky130_fd_pr__res_bent_po__example_5595914180863
+.ends
+
+.subckt sky130_fd_io__tk_em1o_cdns_5595914180860 m1_356_0# m1_0_0#
+R0 m1_53_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.66 l=10m
+R1 m1_354_1# m1_356_0# sky130_fd_pr__res_generic_m1 w=0.66 l=10m
+.ends
+
+.subckt sky130_fd_io__com_res_weak RA RB m1_n147_9128# m1_n147_7776# sky130_fd_io__com_res_weak_bentbigres_0/m1_n241_6086#
++ m1_n147_6779# li_530_10436#
+Xsky130_fd_pr__res_generic_po__example_5595914180864_0 m1_532_9880# RB sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_generic_po__example_5595914180864_1 li_530_10436# m1_532_9880#
++ sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_generic_po__example_5595914180864_2 m1_n147_9900# li_530_10436#
++ sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_pr__res_generic_po__example_5595914180864_3 m1_n147_9128# m1_n147_9900#
++ sky130_fd_pr__res_generic_po__example_5595914180864
+Xsky130_fd_io__com_res_weak_bentbigres_0 m1_n147_6779# m1_n147_7776# RA m1_n147_7776#
++ sky130_fd_io__com_res_weak_bentbigres_0/m1_n241_6086# m1_n147_6779# m1_n147_9128#
++ sky130_fd_io__com_res_weak_bentbigres
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_0 m1_n147_9128# m1_n147_7776# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_1 RB m1_532_9880# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_2 m1_532_9880# li_530_10436# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_3 li_530_10436# m1_n147_9900# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1s_cdns_5595914180859_4 m1_n147_9900# m1_n147_9128# sky130_fd_io__tk_em1s_cdns_5595914180859
+Xsky130_fd_io__tk_em1o_cdns_5595914180860_0 m1_n147_7776# m1_n147_6779# sky130_fd_io__tk_em1o_cdns_5595914180860
+.ends
+
+.subckt sky130_fd_pr__model__pfet_highvoltage__example_55959141808616 a_n50_0# a_352_n26#
++ li_131_n4# a_0_n26# a_528_n26# a_648_0# a_176_n26# li_307_n4# w_n119_n66# li_483_n4#
+X0 a_n50_0# a_0_n26# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=25u ps=5m w=1 l=0.1
+X1 a_648_0# a_528_n26# a_648_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=25u ps=5m w=1 l=0.1
+.ends
+
+.subckt sky130_fd_pr__model__nfet_highvoltage__example_55959141808615 li_483_n4# a_352_n26#
++ a_0_n26# li_307_n4# a_528_n26# a_n50_0# SUB a_648_0# a_176_n26# li_131_n4#
+X0 a_n50_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=25u ps=5m w=0.7 l=0.25
+X1 a_648_0# a_528_n26# a_648_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=25u ps=5m w=0.7 l=0.25
+.ends
+
+.subckt sky130_fd_io__hvsbt_inv_x4 IN OUT w_n42_416# m1_24_859# SUB m1_24_24#
+Xsky130_fd_pr__model__pfet_highvoltage__example_55959141808616_0 m1_24_859# IN OUT
++ IN IN m1_24_859# IN m1_24_859# w_n42_416# OUT sky130_fd_pr__model__pfet_highvoltage__example_55959141808616
+Xsky130_fd_pr__model__pfet_highvoltage__example_55959141808616_1 m1_24_859# IN OUT
++ IN IN m1_24_859# IN m1_24_859# w_n42_416# OUT sky130_fd_pr__model__pfet_highvoltage__example_55959141808616
+Xsky130_fd_pr__model__nfet_highvoltage__example_55959141808615_0 OUT IN IN m1_24_24#
++ IN m1_24_24# SUB m1_24_24# IN OUT sky130_fd_pr__model__nfet_highvoltage__example_55959141808615
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808777 SUB a_100_0# a_n50_0# a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=0.5
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808775 a_808_0# m1_597_n16# a_432_n32#
++ m1_381_n16# m1_165_n16# SUB a_n50_0# a_648_n32# a_216_n32# a_0_n32#
+X0 a_n50_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1.6
+X1 a_808_0# a_648_n32# a_808_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1.6
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808786 a_n50_0# a_100_0# w_n119_n66#
++ a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.25 ps=10.5 w=5 l=0.5
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808773 a_180_0# a_n50_0# SUB a_0_n32#
+X0 a_180_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_05v0_nvt ad=2.5 pd=20.5 as=2.5 ps=20.5 w=10 l=0.9
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808784 w_n122_n66# a_0_n32# a_n50_0#
++ a_160_0#
+X0 a_160_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=0.25 ps=2.5 w=1 l=0.8
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808771 a_n50_0# a_376_0# SUB m1_165_n16#
++ a_216_n32# a_0_n32#
+X0 a_n50_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1.6
+X1 a_376_0# a_216_n32# a_376_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1.6
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_559591418087 a_n50_0# a_120_0# a_0_n26# SUB
+X0 a_120_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=0.175 ps=1.9 w=0.7 l=0.6
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_559591418085 a_n50_0# a_120_0# a_0_n26# w_n119_n66#
+X0 a_120_0# a_0_n26# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=0.25 ps=2.5 w=1 l=0.6
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_559591418089 a_n50_0# a_120_0# a_0_n26# SUB
+X0 a_120_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=0.175 ps=1.9 w=0.7 l=0.6
+.ends
+
+.subckt sky130_fd_io__hvsbt_nand2 OUT IN1 IN0 VGND VPWR w_n42_415# SUB
+Xsky130_fd_pr__nfet_01v8__example_559591418087_0 sky130_fd_pr__nfet_01v8__example_559591418089_0/a_120_0#
++ OUT IN1 SUB sky130_fd_pr__nfet_01v8__example_559591418087
+Xsky130_fd_pr__pfet_01v8__example_559591418085_0 VPWR OUT IN0 w_n42_415# sky130_fd_pr__pfet_01v8__example_559591418085
+Xsky130_fd_pr__pfet_01v8__example_559591418085_1 OUT VPWR IN1 w_n42_415# sky130_fd_pr__pfet_01v8__example_559591418085
+Xsky130_fd_pr__pfet_01v8__example_559591418085_2 VPWR OUT IN0 w_n42_415# sky130_fd_pr__pfet_01v8__example_559591418085
+Xsky130_fd_pr__pfet_01v8__example_559591418085_3 OUT VPWR IN1 w_n42_415# sky130_fd_pr__pfet_01v8__example_559591418085
+Xsky130_fd_pr__nfet_01v8__example_559591418089_0 VGND sky130_fd_pr__nfet_01v8__example_559591418089_0/a_120_0#
++ IN0 SUB sky130_fd_pr__nfet_01v8__example_559591418089
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808780 w_n122_n66# a_100_0# a_0_n32#
++ a_n50_0#
+X0 a_100_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.25 ps=10.5 w=5 l=0.5
+.ends
+
+.subckt sky130_fd_io__inv_1 VNB VPB VPWR VGND Y A
+X0 Y A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.3304 pd=2.83 as=0.3864 ps=2.93 w=1.12 l=0.15
+X1 Y A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.2109 pd=2.05 as=0.2627 ps=2.19 w=0.74 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808778 a_256_0# a_156_n32# a_n50_0#
++ SUB m1_105_n16# a_0_n32#
+X0 a_n50_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1
+X1 a_256_0# a_156_n32# a_256_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808776 a_376_0# m1_165_n16# SUB a_n50_0#
++ a_216_n32# a_0_n32#
+X0 a_n50_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1.6
+X1 a_376_0# a_216_n32# a_376_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1.6
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808787 w_n122_n66# a_100_0# a_0_n32#
++ a_n50_0#
+X0 a_100_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.25 ps=10.5 w=5 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808785 a_156_n32# a_412_0# m1_261_n16#
++ a_312_n32# m1_105_n16# a_n50_0# w_n119_n66# a_0_n32#
+X0 a_n50_0# a_0_n32# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.75 pd=6.5 as=25u ps=5m w=3 l=1
+X1 a_412_0# a_312_n32# a_412_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.75 pd=6.5 as=25u ps=5m w=3 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808774 a_156_n32# a_n50_0# a_312_n32#
++ a_412_0# SUB m1_261_n16# a_0_n32# m1_105_n16#
+X0 a_n50_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.25 pd=2.5 as=25u ps=5m w=1 l=0
+X1 a_412_0# a_312_n32# a_412_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.25 pd=2.5 as=25u ps=5m w=1 l=0
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808772 a_180_0# a_n50_0# SUB a_0_n32#
+X0 a_180_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_05v0_nvt ad=2.5 pd=20.5 as=2.5 ps=20.5 w=10 l=0.9
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808783 a_n50_0# a_100_0# w_n119_n66#
++ a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.105 pd=1.34 as=0.105 ps=1.34 w=0.42 l=0.5
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808770 a_160_0# SUB a_n50_0# a_0_n32#
+X0 a_160_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.25 ps=10.5 w=5 l=0.8
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808781 a_n50_0# a_100_0# w_n119_n66#
++ a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=0.5
+.ends
+
+.subckt sky130_fd_pr__res_bent_po__example_55959141808768 a_n50_0# a_12869_n1760#
+X0 a_n50_0# a_12869_n1760# sky130_fd_pr__res_generic_po w=0.4 l=713.69501
+.ends
+
+.subckt sky130_fd_pr__model__pfet_highvoltage__example_55959141808371 a_n50_0# a_120_0#
++ a_0_n26# w_n119_n66#
+X0 a_120_0# a_0_n26# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=0.25 ps=2.5 w=1 l=0.6
+.ends
+
+.subckt sky130_fd_pr__model__nfet_highvoltage__example_55959141808369 a_n50_0# a_0_n26#
++ SUB a_120_0#
+X0 a_120_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=0.175 ps=1.9 w=0.7 l=0.6
+.ends
+
+.subckt sky130_fd_io__hvsbt_inv_x1 OUT VPWR VGND w_n46_415# SUB a_119_708#
+Xsky130_fd_pr__model__pfet_highvoltage__example_55959141808371_1 VPWR OUT a_119_708#
++ w_n46_415# sky130_fd_pr__model__pfet_highvoltage__example_55959141808371
+Xsky130_fd_pr__model__pfet_highvoltage__example_55959141808371_0 VPWR OUT a_119_708#
++ w_n46_415# sky130_fd_pr__model__pfet_highvoltage__example_55959141808371
+Xsky130_fd_pr__model__nfet_highvoltage__example_55959141808369_0 VGND a_119_708# SUB
++ OUT sky130_fd_pr__model__nfet_highvoltage__example_55959141808369
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808779 SUB a_180_0# a_0_n32# a_n50_0#
+X0 a_180_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_05v0_nvt ad=0.25 pd=2.5 as=0.25 ps=2.5 w=1 l=0.9
+.ends
+
+.subckt sky130_fd_pr__res_bent_nd__example_55959141808769 a_n42_0# a_n42_n2244# SUB
+X0 a_n42_0# a_n42_n2244# SUB sky130_fd_pr__res_generic_nd w=0.29 l=1.07719k
+.ends
+
+.subckt sky130_fd_io__xres4v2_in_buf VGND IN_H VDDIO VNORMAL VNORMAL_B PAD ENABLE_HV
++ IN_H_N VCCHIB ENABLE_VDDIO_LV m2_288_2575# w_4058_2188# a_n32352_n9635# m1_3879_1714#
+Xsky130_fd_pr__nfet_01v8__example_55959141808777_0 VGND IN_H_N VGND a_2512_3115# sky130_fd_pr__nfet_01v8__example_55959141808777
+Xsky130_fd_pr__nfet_01v8__example_55959141808777_1 VGND m1_1565_2117r# VGND ENABLE_HV
++ sky130_fd_pr__nfet_01v8__example_55959141808777
+Xsky130_fd_pr__nfet_01v8__example_55959141808777_2 VGND a_3054_1939# VGND a_n176_1933#
++ sky130_fd_pr__nfet_01v8__example_55959141808777
+Xsky130_fd_pr__nfet_01v8__example_55959141808775_0 m1_n230_1393r# m1_440_2040# a_n176_1933#
++ m1_n230_1393r# m1_440_2040# VGND m1_n230_1393r# a_n176_1933# a_n176_1933# a_n176_1933#
++ sky130_fd_pr__nfet_01v8__example_55959141808775
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_0 VCCHIB m1_3879_1714# VCCHIB sky130_fd_io__inv_1_0/Y
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_1 VCCHIB m1_n929_704r# VCCHIB sky130_fd_io__inv_1_0/Y
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_2 VDDIO m1_n11_885# VDDIO VNORMAL_B
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__nfet_01v8__example_55959141808773_0 w_5030_2188# m1_n929_704r# VGND
++ sky130_fd_io__hvsbt_inv_x1_0/OUT sky130_fd_pr__nfet_01v8__example_55959141808773
+Xsky130_fd_pr__pfet_01v8__example_55959141808784_0 w_5030_2188# w_5030_2188# w_5030_2188#
++ w_5030_2188# sky130_fd_pr__pfet_01v8__example_55959141808784
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_3 VDDIO li_n29284_n8697# VDDIO sky130_fd_io__hvsbt_inv_x1_0/OUT
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__pfet_01v8__example_55959141808784_1 w_5030_2188# PAD a_n176_1933# w_5030_2188#
++ sky130_fd_pr__pfet_01v8__example_55959141808784
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_5 VDDIO a_n11573_n8777# VDDIO sky130_fd_io__hvsbt_inv_x1_0/OUT
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_4 VDDIO m1_1565_2117r# VDDIO ENABLE_HV
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__pfet_01v8__example_55959141808786_6 VDDIO m1_162_2051# VDDIO VNORMAL
++ sky130_fd_pr__pfet_01v8__example_55959141808786
+Xsky130_fd_pr__nfet_01v8__example_55959141808771_0 m1_n230_1393r# m1_n230_1393r# VGND
++ VGND PAD PAD sky130_fd_pr__nfet_01v8__example_55959141808771
+Xsky130_fd_io__hvsbt_nand2_0 sky130_fd_io__hvsbt_nand2_0/OUT ENABLE_HV VNORMAL_B VGND
++ VDDIO VDDIO VGND sky130_fd_io__hvsbt_nand2
+Xsky130_fd_pr__pfet_01v8__example_55959141808780_0 VDDIO a_n176_1933# PAD li_n31528_n8685#
++ sky130_fd_pr__pfet_01v8__example_55959141808780
+Xsky130_fd_io__inv_1_0 VGND VCCHIB VCCHIB VGND sky130_fd_io__inv_1_0/Y ENABLE_VDDIO_LV
++ sky130_fd_io__inv_1
+Xsky130_fd_pr__nfet_01v8__example_55959141808778_0 VGND a_n176_1933# VGND VGND a_2512_3115#
++ a_n176_1933# sky130_fd_pr__nfet_01v8__example_55959141808778
+Xsky130_fd_pr__nfet_01v8__example_55959141808778_1 VGND a_3054_1939# VGND VGND a_2356_3115#
++ a_3054_1939# sky130_fd_pr__nfet_01v8__example_55959141808778
+Xsky130_fd_pr__nfet_01v8__example_55959141808776_0 m1_n230_1393r# a_n176_1933# VGND
++ m1_n230_1393r# PAD PAD sky130_fd_pr__nfet_01v8__example_55959141808776
+Xsky130_fd_pr__pfet_01v8__example_55959141808787_0 VDDIO a_n9813_4260# VNORMAL_B a_n11573_n8777#
++ sky130_fd_pr__pfet_01v8__example_55959141808787
+Xsky130_fd_pr__pfet_01v8__example_55959141808787_2 w_4058_2188# w_4058_2188# a_n176_1933#
++ a_3054_1939# sky130_fd_pr__pfet_01v8__example_55959141808787
+Xsky130_fd_pr__pfet_01v8__example_55959141808787_1 VDDIO li_n31528_n8685# VNORMAL_B
++ li_n29284_n8697# sky130_fd_pr__pfet_01v8__example_55959141808787
+Xsky130_fd_pr__pfet_01v8__example_55959141808785_0 IN_H_N IN_H VDDIO IN_H_N IN_H VDDIO
++ VDDIO IN_H_N sky130_fd_pr__pfet_01v8__example_55959141808785
+Xsky130_fd_pr__pfet_01v8__example_55959141808787_3 VDDIO a_3054_1939# a_n176_1933#
++ a_n9813_4260# sky130_fd_pr__pfet_01v8__example_55959141808787
+Xsky130_fd_pr__nfet_01v8__example_55959141808774_0 IN_H_N VGND IN_H_N IN_H VGND VGND
++ IN_H_N IN_H sky130_fd_pr__nfet_01v8__example_55959141808774
+Xsky130_fd_pr__nfet_01v8__example_55959141808772_0 VGND VGND VGND VGND sky130_fd_pr__nfet_01v8__example_55959141808772
+Xsky130_fd_pr__pfet_01v8__example_55959141808783_0 VDDIO a_2512_3115# VDDIO a_2356_3115#
++ sky130_fd_pr__pfet_01v8__example_55959141808783
+Xsky130_fd_pr__pfet_01v8__example_55959141808783_1 VDDIO a_2356_3115# VDDIO a_2512_3115#
++ sky130_fd_pr__pfet_01v8__example_55959141808783
+Xsky130_fd_pr__nfet_01v8__example_55959141808770_0 m1_n230_1393r# VGND m1_n11_885#
++ a_n176_1933# sky130_fd_pr__nfet_01v8__example_55959141808770
+Xsky130_fd_pr__pfet_01v8__example_55959141808781_0 VDDIO IN_H_N VDDIO a_2512_3115#
++ sky130_fd_pr__pfet_01v8__example_55959141808781
+Xsky130_fd_pr__res_bent_po__example_55959141808768_0 a_n9813_4260# a_n11573_n8777#
++ sky130_fd_pr__res_bent_po__example_55959141808768
+Xsky130_fd_io__hvsbt_inv_x1_0 sky130_fd_io__hvsbt_inv_x1_0/OUT VDDIO VGND VDDIO VGND
++ sky130_fd_io__hvsbt_nand2_0/OUT sky130_fd_io__hvsbt_inv_x1
+Xsky130_fd_pr__nfet_01v8__example_55959141808779_0 VGND m1_162_2051# PAD m1_440_2040#
++ sky130_fd_pr__nfet_01v8__example_55959141808779
+Xsky130_fd_pr__nfet_01v8__example_55959141808779_1 VGND w_4058_2188# sky130_fd_io__hvsbt_inv_x1_0/OUT
++ m1_3879_1714# sky130_fd_pr__nfet_01v8__example_55959141808779
+Xsky130_fd_pr__res_bent_nd__example_55959141808769_0 li_n29284_n8697# li_n31528_n8685#
++ VGND sky130_fd_pr__res_bent_nd__example_55959141808769
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808764 a_100_0# SUB a_n50_0# a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=0.5
+.ends
+
+.subckt sky130_fd_pr__model__pfet_highvoltage__example_55959141808421 a_n50_0# li_131_n4#
++ a_0_n26# a_176_n26# a_296_0# w_n119_n66#
+X0 a_296_0# a_176_n26# a_296_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=25u ps=5m w=1 l=0.1
+X1 a_n50_0# a_0_n26# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.25 pd=2.5 as=25u ps=5m w=1 l=0.1
+.ends
+
+.subckt sky130_fd_pr__model__nfet_highvoltage__example_55959141808422 a_n50_0# a_0_n26#
++ a_296_0# SUB a_176_n26# li_131_n4#
+X0 a_296_0# a_176_n26# a_296_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=25u ps=5m w=0.7 l=0.25
+X1 a_n50_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.175 pd=1.9 as=25u ps=5m w=0.7 l=0.25
+.ends
+
+.subckt sky130_fd_io__hvsbt_inv_x2 OUT IN VGND w_0_415# SUB VPWR
+Xsky130_fd_pr__model__pfet_highvoltage__example_55959141808421_0 VPWR OUT IN IN VPWR
++ w_0_415# sky130_fd_pr__model__pfet_highvoltage__example_55959141808421
+Xsky130_fd_pr__model__pfet_highvoltage__example_55959141808421_1 VPWR OUT IN IN VPWR
++ w_0_415# sky130_fd_pr__model__pfet_highvoltage__example_55959141808421
+Xsky130_fd_pr__model__nfet_highvoltage__example_55959141808422_0 VGND IN VGND SUB
++ IN OUT sky130_fd_pr__model__nfet_highvoltage__example_55959141808422
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808766 a_156_n32# a_568_0# a_468_n32#
++ a_312_n32# a_n50_0# m1_417_n16# m1_261_n16# w_n119_n66# a_0_n32# m1_105_n16#
+X0 a_n50_0# a_0_n32# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1
+X1 a_568_0# a_468_n32# a_568_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=25u ps=5m w=5 l=1
+.ends
+
+.subckt sky130_fd_io__com_busses sky130_fd_io__com_bus_hookup_0/VCCHIB sky130_fd_io__com_bus_hookup_0/VSSIO_Q
++ sky130_fd_io__com_bus_hookup_0/VSSIO_uq0 sky130_fd_io__com_bus_hookup_0/VSSD sky130_fd_io__com_bus_hookup_0/VDDA
++ sky130_fd_io__com_bus_hookup_0/VDDIO_uq0 sky130_fd_io__com_bus_hookup_0/VDDIO sky130_fd_io__com_bus_hookup_0/AMUXBUS_B
++ sky130_fd_io__com_bus_hookup_0/AMUXBUS_A sky130_fd_io__com_bus_hookup_0/VSSIO sky130_fd_io__com_bus_hookup_0/VSSA_uq7
++ sky130_fd_io__com_bus_hookup_0/VSSA sky130_fd_io__com_bus_hookup_0/VCCD sky130_fd_io__com_bus_hookup_0/VSWITCH
++ sky130_fd_io__top_gpio_pad_0/sky130_fd_pr__padplhp__example_559591418080_0/m4_n540_226r#
++ sky130_fd_io__com_bus_hookup_0/VSSA_uq3 sky130_fd_io__com_bus_hookup_0/VSSA_uq1
++ sky130_fd_io__com_bus_hookup_0/VDDIO_Q
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808722 SUB a_100_0# a_0_n32# a_n50_0#
+X0 a_100_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.25 pd=2.5 as=0.25 ps=2.5 w=1 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808720 a_n50_0# w_n122_n66# a_0_n32#
++ a_200_0#
+X0 a_200_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808723 SUB a_200_0# a_0_n32# a_n50_0#
+X0 a_200_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.25 pd=2.5 as=0.25 ps=2.5 w=1 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808721 a_n50_0# SUB a_0_n32# a_200_0#
+X0 a_200_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.105 pd=1.34 as=0.105 ps=1.34 w=0.42 l=1
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808718 a_n50_0# w_n122_n66# a_100_0#
++ a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808716 w_n122_n66# a_0_n32# a_n50_0#
++ a_200_0#
+X0 a_200_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.105 pd=1.34 as=0.105 ps=1.34 w=0.42 l=1
+.ends
+
+.subckt sky130_fd_io__xres_inv_hysv2 VCC_IO OUT_H a_122_376# m1_291_858r# m1_291_283r#
++ VSSD
+Xsky130_fd_pr__nfet_01v8__example_55959141808722_0 VSSD OUT_H a_697_376# VSSD sky130_fd_pr__nfet_01v8__example_55959141808722
+Xsky130_fd_pr__pfet_01v8__example_55959141808720_0 m1_291_858r# VCC_IO a_122_376#
++ a_697_376# sky130_fd_pr__pfet_01v8__example_55959141808720
+Xsky130_fd_pr__pfet_01v8__example_55959141808720_1 VCC_IO VCC_IO a_122_376# m1_291_858r#
++ sky130_fd_pr__pfet_01v8__example_55959141808720
+Xsky130_fd_pr__nfet_01v8__example_55959141808723_1 VSSD a_697_376# a_122_376# m1_291_283r#
++ sky130_fd_pr__nfet_01v8__example_55959141808723
+Xsky130_fd_pr__nfet_01v8__example_55959141808723_0 VSSD m1_291_283r# a_122_376# VSSD
++ sky130_fd_pr__nfet_01v8__example_55959141808723
+Xsky130_fd_pr__nfet_01v8__example_55959141808721_0 VSSD VSSD OUT_H m1_291_283r# sky130_fd_pr__nfet_01v8__example_55959141808721
+Xsky130_fd_pr__pfet_01v8__example_55959141808718_0 VCC_IO VCC_IO OUT_H a_697_376#
++ sky130_fd_pr__pfet_01v8__example_55959141808718
+Xsky130_fd_pr__pfet_01v8__example_55959141808716_0 VCC_IO OUT_H VCC_IO m1_291_858r#
++ sky130_fd_pr__pfet_01v8__example_55959141808716
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808555 a_n50_0# a_0_n26# SUB a_200_0#
+X0 a_200_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=1
+.ends
+
+.subckt sky130_fd_io__signal_5_sym_hv_local_5term GATE NWELLRING VGND NBODY IN m1_204_67#
+X0 IN GATE VGND NBODY sky130_fd_pr__esd_nfet_g5v0d10v5 ad=3.767 pd=11.97 as=3.767 ps=11.97 w=5.57 l=0.6
+R0 NBODY m1_534_67# sky130_fd_pr__res_generic_m1 w=0.02 l=5m
+R1 NWELLRING m1_204_67# sky130_fd_pr__res_generic_m1 w=0.02 l=5m
+.ends
+
+.subckt sky130_fd_io__res250_sub_small a_10_2# a_2142_2#
+X0 a_10_2# a_2142_2# sky130_fd_pr__res_generic_po w=2 l=10.07
+.ends
+
+.subckt sky130_fd_io__res250only_small PAD ROUT
+Xsky130_fd_io__res250_sub_small_0 PAD ROUT sky130_fd_io__res250_sub_small
+.ends
+
+.subckt sky130_fd_io__gpio_buf_localesdv2 VTRIP_SEL_H OUT_H OUT_VT sky130_fd_io__res250only_small_0/PAD
++ VGND VCC_IO
+Xsky130_fd_pr__nfet_01v8__example_55959141808555_0 OUT_VT VTRIP_SEL_H VGND OUT_H sky130_fd_pr__nfet_01v8__example_55959141808555
+Xsky130_fd_io__signal_5_sym_hv_local_5term_0 VGND VCC_IO OUT_VT VGND VCC_IO VCC_IO
++ sky130_fd_io__signal_5_sym_hv_local_5term
+Xsky130_fd_io__signal_5_sym_hv_local_5term_1 VGND VCC_IO VGND VGND OUT_VT VCC_IO sky130_fd_io__signal_5_sym_hv_local_5term
+Xsky130_fd_io__signal_5_sym_hv_local_5term_2 VGND VCC_IO OUT_H VGND VCC_IO VCC_IO
++ sky130_fd_io__signal_5_sym_hv_local_5term
+Xsky130_fd_io__signal_5_sym_hv_local_5term_3 VGND VCC_IO VGND VGND OUT_H VCC_IO sky130_fd_io__signal_5_sym_hv_local_5term
+Xsky130_fd_io__res250only_small_0 sky130_fd_io__res250only_small_0/PAD OUT_H sky130_fd_io__res250only_small
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808647 SUB a_0_n32#
+X0 a_120_0# a_0_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.925 ps=10.77 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808645 SUB a_0_n32#
+X0 a_120_0# a_0_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.925 ps=10.77 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808650 SUB a_0_n32#
+X0 a_120_0# a_0_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=2.275 ps=10.91 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808648 a_3968_n32# a_6382_n32# a_3406_n32#
++ a_8928_n32# a_2976_n32# a_11342_n32# a_5390_n32# a_2414_n32# a_120_0# a_7936_n32#
++ a_1984_n32# a_10350_n32# a_1422_n32# a_4398_n32# a_5080_0# a_6944_n32# a_6072_0#
++ a_992_n32# a_7064_0# a_9358_n32# a_430_n32# a_8056_0# a_11904_n32# a_5952_n32# a_9048_0#
++ a_3096_0# a_4088_0# a_8366_n32# a_10040_0# a_10912_n32# a_4960_n32# a_11032_0# a_1112_0#
++ a_0_n32# a_2104_0# a_9920_n32# a_7374_n32# SUB
+X0 a_5080_0# a_4960_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X1 a_120_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=1.25 ps=10.5 w=5 l=0.6
+X2 SUB a_8366_n32# a_8056_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X3 a_12024_0# a_11904_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=2.275 ps=10.91 w=5 l=0.6
+X4 a_6072_0# a_5952_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X5 SUB a_9358_n32# a_9048_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X6 a_7064_0# a_6944_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X7 SUB a_10350_n32# a_10040_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X8 SUB a_4398_n32# a_4088_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X9 SUB a_1422_n32# a_1112_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X10 a_2104_0# a_1984_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X11 a_8056_0# a_7936_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X12 SUB a_11342_n32# a_11032_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X13 SUB a_430_n32# a_120_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X14 SUB a_2414_n32# a_2104_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X15 SUB a_5390_n32# a_5080_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X16 a_1112_0# a_992_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X17 a_3096_0# a_2976_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X18 a_9048_0# a_8928_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X19 SUB a_3406_n32# a_3096_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X20 SUB a_6382_n32# a_6072_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X21 a_4088_0# a_3968_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X22 a_10040_0# a_9920_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X23 SUB a_7374_n32# a_7064_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X24 a_11032_0# a_10912_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808651 a_3968_n32# a_6382_n32# a_3406_n32#
++ a_8928_n32# a_2976_n32# a_11342_n32# a_5390_n32# a_2414_n32# a_120_0# a_7936_n32#
++ a_1984_n32# a_10350_n32# a_1422_n32# a_4398_n32# a_5080_0# a_6944_n32# a_6072_0#
++ a_992_n32# a_7064_0# a_9358_n32# a_430_n32# a_8056_0# a_11904_n32# a_5952_n32# a_9048_0#
++ a_3096_0# a_4088_0# a_8366_n32# a_10040_0# a_10912_n32# a_4960_n32# a_11032_0# a_1112_0#
++ a_0_n32# a_2104_0# a_9920_n32# a_7374_n32# SUB
+X0 a_5080_0# a_4960_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X1 a_120_0# a_0_n32# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=1.25 ps=10.5 w=5 l=0.6
+X2 SUB a_8366_n32# a_8056_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X3 a_12024_0# a_11904_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.25 pd=10.5 as=2.275 ps=10.91 w=5 l=0.6
+X4 a_6072_0# a_5952_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X5 SUB a_9358_n32# a_9048_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X6 a_7064_0# a_6944_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X7 SUB a_10350_n32# a_10040_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X8 SUB a_4398_n32# a_4088_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X9 SUB a_1422_n32# a_1112_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X10 a_2104_0# a_1984_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X11 a_8056_0# a_7936_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X12 SUB a_11342_n32# a_11032_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X13 SUB a_430_n32# a_120_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X14 SUB a_2414_n32# a_2104_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X15 SUB a_5390_n32# a_5080_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X16 a_1112_0# a_992_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X17 a_3096_0# a_2976_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X18 a_9048_0# a_8928_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X19 SUB a_3406_n32# a_3096_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X20 SUB a_6382_n32# a_6072_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X21 a_4088_0# a_3968_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X22 a_10040_0# a_9920_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X23 SUB a_7374_n32# a_7064_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X24 a_11032_0# a_10912_n32# SUB SUB sky130_fd_pr__nfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2 VCC_IO a_10282_1285# li_1109_1511#
++ a_12266_1285# a_7306_1285# a_924_1285# li_2101_1511# a_2346_1285# li_4085_1511#
++ a_11836_1285# li_14006_1491# a_2908_1285# li_7061_1511# li_6069_1511# a_5884_1285#
++ a_14178_1285# a_10844_1285# a_5322_1285# a_1354_1285# a_13258_1285# a_7868_1285#
++ li_12021_1511# li_11029_1511# li_9045_1511# a_6876_1285# a_12828_1285# a_8860_1285#
++ a_9290_1285# a_13820_1285# a_4330_1285# a_3338_1285# a_3900_1285# a_11274_1285#
++ a_6314_1285# sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB a_8298_1285#
++ li_3093_1511# a_1916_1285# li_5077_1511# a_4892_1285# li_10037_1511# li_8053_1511#
++ li_13013_1511# a_9852_1285#
+Xsky130_fd_pr__nfet_01v8__example_55959141808647_0 sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ a_924_1285# sky130_fd_pr__nfet_01v8__example_55959141808647
+Xsky130_fd_pr__nfet_01v8__example_55959141808647_1 sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ a_14178_1285# sky130_fd_pr__nfet_01v8__example_55959141808647
+Xsky130_fd_pr__nfet_01v8__example_55959141808647_2 sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ a_14178_1285# sky130_fd_pr__nfet_01v8__example_55959141808647
+Xsky130_fd_pr__nfet_01v8__example_55959141808645_0 sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ a_924_1285# sky130_fd_pr__nfet_01v8__example_55959141808645
+Xsky130_fd_pr__nfet_01v8__example_55959141808650_0 sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ a_1354_1285# sky130_fd_pr__nfet_01v8__example_55959141808650
+Xsky130_fd_pr__nfet_01v8__example_55959141808650_1 sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ a_1354_1285# sky130_fd_pr__nfet_01v8__example_55959141808650
+Xsky130_fd_pr__nfet_01v8__example_55959141808648_0 a_5884_1285# a_8298_1285# a_5322_1285#
++ a_10844_1285# a_4892_1285# a_13258_1285# a_7306_1285# a_4330_1285# li_2101_1511#
++ a_9852_1285# a_3900_1285# a_12266_1285# a_3338_1285# a_6314_1285# li_7061_1511#
++ a_8860_1285# li_8053_1511# a_2908_1285# li_9045_1511# a_11274_1285# a_2346_1285#
++ li_10037_1511# a_13820_1285# a_7868_1285# li_11029_1511# li_5077_1511# li_6069_1511#
++ a_10282_1285# li_12021_1511# a_12828_1285# a_6876_1285# li_13013_1511# li_3093_1511#
++ a_1916_1285# li_4085_1511# a_11836_1285# a_9290_1285# sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ sky130_fd_pr__nfet_01v8__example_55959141808648
+Xsky130_fd_pr__nfet_01v8__example_55959141808651_0 a_5884_1285# a_8298_1285# a_5322_1285#
++ a_10844_1285# a_4892_1285# a_13258_1285# a_7306_1285# a_4330_1285# li_2101_1511#
++ a_9852_1285# a_3900_1285# a_12266_1285# a_3338_1285# a_6314_1285# li_7061_1511#
++ a_8860_1285# li_8053_1511# a_2908_1285# li_9045_1511# a_11274_1285# a_2346_1285#
++ li_10037_1511# a_13820_1285# a_7868_1285# li_11029_1511# li_5077_1511# li_6069_1511#
++ a_10282_1285# li_12021_1511# a_12828_1285# a_6876_1285# li_13013_1511# li_3093_1511#
++ a_1916_1285# li_4085_1511# a_11836_1285# a_9290_1285# sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ sky130_fd_pr__nfet_01v8__example_55959141808651
+.ends
+
+.subckt sky130_fd_io__tk_em2s_cdns_55959141808652 m2_356_0# m2_0_0#
+R0 m2_53_1# m2_356_0# sky130_fd_pr__res_generic_m2 w=0.65 l=10m
+R1 m2_53_1# m2_0_0# sky130_fd_pr__res_generic_m2 w=0.65 l=10m
+.ends
+
+.subckt sky130_fd_io__tk_em2o_cdns_55959141808653 m2_356_0# m2_0_0#
+R0 m2_354_1# m2_356_0# sky130_fd_pr__res_generic_m2 w=0.65 l=10m
+R1 m2_53_1# m2_0_0# sky130_fd_pr__res_generic_m2 w=0.65 l=10m
+.ends
+
+.subckt sky130_fd_pr__res_generic_po__example_5595914180838 a_2040_0# a_n50_0#
+X0 a_n50_0# a_2040_0# sky130_fd_pr__res_generic_po w=0.5 l=10.2
+.ends
+
+.subckt sky130_fd_io__gpio_pddrvr_strong_xres4v2 PD_H[2] PD_H[3] TIE_LO_ESD VGND_IO
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_12021_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_11029_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_9045_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_3093_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_5077_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_10037_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_8053_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_13013_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_1109_1511# m1_785_3898# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_2101_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_4085_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_14006_1491#
++ VCC_IO sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_7061_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_6069_1511#
+Xsky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0 VCC_IO PD_H[3] sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_1109_1511#
++ m1_2697_3903# m1_7657_3903# m1_12747_3903# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_2101_1511#
++ m1_12747_3903# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_4085_1511# PD_H[3]
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_14006_1491# m1_11193_3903# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_7061_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_6069_1511# m1_8232_3903# m1_785_3898#
++ PD_H[3] m1_9769_3903# m1_12747_3903# m1_785_3898# PD_H[2] sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_12021_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_11029_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_9045_1511#
++ m1_8232_3903# m1_2135_3903# PD_H[2] PD_H[3] m1_785_3898# m1_9769_3903# m1_11193_3903#
++ m1_11193_3903# PD_H[3] m1_8232_3903# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/sky130_fd_pr__nfet_01v8__example_55959141808651_0/SUB
++ PD_H[2] sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_3093_1511# m1_12747_3903#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_5077_1511# m1_9769_3903# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_10037_1511#
++ sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_8053_1511# sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2_0/li_13013_1511#
++ PD_H[3] sky130_fd_io__nfet_con_diff_wo_abt_270_xres4v2
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_0 m1_2697_3903# PD_H[2] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_1 m1_11193_3903# PD_H[3] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_2 m1_7657_3903# PD_H[3] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_3 m1_9769_3903# PD_H[3] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_4 m1_8232_3903# PD_H[3] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_5 m1_12747_3903# TIE_LO_ESD sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_10 m1_7657_3903# TIE_LO_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_11 m1_2697_3903# TIE_LO_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_6 m1_2135_3903# PD_H[2] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_13 m1_2135_3903# PD_H[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_12 m1_2135_3903# TIE_LO_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_7 m1_785_3898# TIE_LO_ESD sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_0 m1_12747_3903# PD_H[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_14 m1_785_3898# PD_H[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_1 m1_11193_3903# PD_H[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_15 m1_785_3898# PD_H[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_2 m1_9769_3903# PD_H[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_3 m1_8232_3903# PD_H[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_4 m1_7657_3903# PD_H[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_5 m1_12747_3903# PD_H[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_6 m1_2697_3903# PD_H[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_7 m1_9769_3903# TIE_LO_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_8 m1_8232_3903# TIE_LO_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_9 m1_11193_3903# TIE_LO_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_pr__res_generic_po__example_5595914180838_0 VGND_IO TIE_LO_ESD sky130_fd_pr__res_generic_po__example_5595914180838
+.ends
+
+.subckt sky130_fd_io__tk_tie_r_out_esd A B
+Xsky130_fd_pr__res_generic_po__example_5595914180838_0 B A sky130_fd_pr__res_generic_po__example_5595914180838
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808767 a_100_0# a_n50_0# w_n122_n66#
++ a_0_n32#
+X0 a_100_0# a_0_n32# a_n50_0# w_n122_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=0.75 pd=6.5 as=0.75 ps=6.5 w=3 l=0.5
+.ends
+
+.subckt sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758 m1_58_0# m1_0_0#
+R0 m1_56_1# m1_58_0# sky130_fd_pr__res_generic_m1 w=0.65 l=10m
+R1 m1_27_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.65 l=10m
+.ends
+
+.subckt sky130_fd_io__xres_tk_p_em1c_cdns_55959141808760 m1_0_0#
+R0 m1_0_0# m1_33_129# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+R1 m1_0_0# m1_33_0# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+.ends
+
+.subckt sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757 m1_58_0# m1_0_0#
+R0 m1_56_1# m1_58_0# sky130_fd_pr__res_generic_m1 w=0.26 l=10m
+R1 m1_27_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.26 l=10m
+.ends
+
+.subckt sky130_fd_pr__res_generic_nd__example_55959141808754 a_n42_0# a_2800_0# SUB
+X0 a_n42_0# a_2800_0# SUB sky130_fd_pr__res_generic_nd w=0.5 l=14
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808763 a_n50_0# a_2568_n26# a_3424_n26#
++ a_8560_n26# li_5947_n4# a_9416_n26# li_8515_n4# li_4235_n4# a_5992_n26# a_1712_n26#
++ a_856_n26# a_0_n26# li_6803_n4# a_10216_0# a_6848_n26# li_2523_n4# a_7704_n26# li_5091_n4#
++ a_4280_n26# li_811_n4# w_n119_n66# li_3379_n4# li_9371_n4# a_5136_n26# li_1667_n4#
++ li_7659_n4#
+X0 a_n50_0# a_0_n26# a_n50_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.75 pd=14.5 as=25u ps=5m w=7 l=0.5
+X1 a_10216_0# a_9416_n26# a_10216_0# w_n119_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.75 pd=14.5 as=25u ps=5m w=7 l=0.5
+.ends
+
+.subckt sky130_fd_io__xres_tk_p_em1o_cdns_55959141808756 m1_58_0# m1_0_0#
+R0 m1_56_1# m1_58_0# sky130_fd_pr__res_generic_m1 w=0.29 l=10m
+R1 m1_27_1# m1_0_0# sky130_fd_pr__res_generic_m1 w=0.29 l=10m
+.ends
+
+.subckt sky130_fd_io__xres_p_em1c_cdns_55959141808753 m1_0_0#
+R0 m1_0_0# m1_33_0# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+R1 m1_0_0# m1_33_51# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+.ends
+
+.subckt sky130_fd_pr__res_generic_nd__example_55959141808755 a_n42_0# a_9400_0# SUB
+X0 a_n42_0# a_9400_0# SUB sky130_fd_pr__res_generic_nd w=0.5 l=47
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8__example_55959141808762 a_n50_0# li_1667_n4# a_2568_n26#
++ li_9371_n4# a_3424_n26# a_8560_n26# li_5947_n4# a_9416_n26# li_811_n4# li_5091_n4#
++ a_5992_n26# a_1712_n26# a_856_n26# a_0_n26# a_10216_0# a_6848_n26# li_4235_n4# a_7704_n26#
++ li_8515_n4# a_4280_n26# SUB li_3379_n4# li_7659_n4# a_5136_n26# li_2523_n4# li_6803_n4#
+X0 a_n50_0# a_0_n26# a_n50_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=14.5 as=25u ps=5m w=7 l=0.5
+X1 a_10216_0# a_9416_n26# a_10216_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=1.75 pd=14.5 as=25u ps=5m w=7 l=0.5
+.ends
+
+.subckt sky130_fd_io__xres_tk_p_em1c_cdns_55959141808761 m1_0_0#
+R0 m1_0_0# m1_33_0# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+R1 m1_0_0# m1_33_51# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+.ends
+
+.subckt sky130_fd_io__xres_tk_p_em1c_cdns_55959141808759 m1_0_0#
+R0 m1_0_0# m1_33_0# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+R1 m1_0_0# m1_33_57# sky130_fd_pr__res_generic_m1 w=-1148.67944k l=0.31
+.ends
+
+.subckt sky130_fd_io__xres2v2_rcfilter_lpfv2 IN VCC_IO a_472_1857# a_7393_3747# a_6517_4189#
++ a_472_471# a_472_1087# a_9961_3747# a_8249_3747# a_1381_4189# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ a_4805_4189# a_472_933# a_3093_4189# a_525_4189# a_9085_4189# a_6537_3747# a_5661_4189#
++ a_472_1395# a_336_2165# a_472_163# a_3949_4189# a_472_779# a_545_3747# a_2237_4189#
++ a_9105_3747# a_9941_4189# a_8229_4189#
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_1 a_8229_4189# a_9085_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808760_1 a_8229_4189# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808760
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_21 a_3424_779# a_472_779# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_10 a_12926_625# a_12926_471# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_38 a_14570_2455# a_14570_2609#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_27 a_472_6574# a_472_6574# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_16 a_3424_163# a_472_163# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_2 a_472_1395# a_472_933# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_22 a_12926_317# a_12926_163# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_11 a_14570_2147# a_14570_2301# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_39 a_545_3747# a_545_3747# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_28 a_3424_6574# a_472_6574#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_17 a_12926_163# a_12926_163#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_3 a_472_1087# a_472_933# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_pr__pfet_01v8__example_55959141808763_0 VCC_IO a_3093_4189# a_3949_4189#
++ a_9085_4189# VCC_IO a_9941_4189# VCC_IO VCC_IO a_6517_4189# a_2237_4189# a_1381_4189#
++ a_525_4189# VCC_IO VCC_IO a_8229_4189# VCC_IO a_8229_4189# VCC_IO a_4805_4189# VCC_IO
++ VCC_IO VCC_IO VCC_IO a_5661_4189# VCC_IO VCC_IO sky130_fd_pr__pfet_01v8__example_55959141808763
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808756_0 a_472_933# a_472_1857# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808756
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_23 a_14570_5821# a_5661_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_12 a_3424_1703# a_545_3747# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_0 IN sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_29 a_8229_4189# a_8229_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_18 a_3424_471# a_472_471# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_4 a_472_779# a_472_933# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808756_1 a_472_933# a_545_3747# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808756
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_24 a_472_1395# a_5661_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_13 a_14570_5513# a_6517_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_1 a_472_7806# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_19 a_12926_471# a_12926_471#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_5 a_472_471# a_472_933# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_25 a_472_1395# a_545_3747# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_14 a_3424_6574# a_472_6574# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_2 a_9085_4189# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_6 a_6517_4189# a_8229_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_26 a_472_1395# a_472_1087# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_15 a_14570_4589# a_9085_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_3 a_8229_4189# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_20 a_472_933# a_12926_933# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_7 a_5661_4189# a_6517_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_27 a_472_1395# a_472_779# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_16 a_3424_7498# a_472_7498# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_4 a_6517_4189# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_21 a_12926_779# a_3424_779#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_10 a_472_933# a_12926_625# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_28 a_472_1395# a_472_471# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_17 a_14570_5205# a_8229_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_5 a_472_933# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_22 a_472_933# a_12926_317# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_11 a_472_1857# a_14570_2147#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_20 a_472_933# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_29 a_472_1395# a_472_163# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_18 a_14570_4897# a_8229_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_6 a_14570_2609# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_23 a_472_6266# a_14570_5821#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_12 a_14570_2301# a_3424_1703#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_21 a_12926_779# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_10 a_472_933# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_19 a_14570_2455# a_14570_2609# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_7 a_14570_2917# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_13 a_472_6574# a_14570_5513#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_22 a_472_933# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_11 a_472_1857# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_0 a_3424_7806# a_472_7806# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_8 a_12926_163# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_14 a_8229_4189# a_3424_6574#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_23 a_472_6266# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_12 a_14570_2301# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_1 IN IN sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_9 a_12926_471# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_15 a_472_7498# a_14570_4589#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_13 a_472_6574# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_2 a_14570_4281# a_9941_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_16 a_9941_4189# a_3424_7498#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_14 a_8229_4189# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_3 a_472_7806# a_472_7806# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_17 a_472_6882# a_14570_5205#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_15 a_472_7498# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_4 a_3424_7190# a_472_7190# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__nfet_01v8__example_55959141808762_0 a_472_933# a_472_933# a_472_779#
++ a_472_933# a_472_471# a_9105_3747# a_472_933# a_9961_3747# a_472_933# a_472_933#
++ a_6537_3747# a_472_1087# a_472_1395# a_545_3747# a_472_933# a_7393_3747# a_472_933#
++ a_8249_3747# a_472_933# a_472_163# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ a_472_933# a_472_933# a_472_1857# a_472_933# a_472_933# sky130_fd_pr__nfet_01v8__example_55959141808762
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_18 a_472_7190# a_14570_4897#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_16 a_9941_4189# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_5 a_9085_4189# a_9085_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808761_0 a_472_1857# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808761
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_19 a_545_3747# a_14570_2455#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_17 a_472_6882# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_6 a_3424_6882# a_472_6882# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808761_1 a_472_1395# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808761
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_18 a_472_7190# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_7 a_8229_4189# a_8229_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_p_em1c_cdns_55959141808753_19 a_545_3747# sky130_fd_io__xres_p_em1c_cdns_55959141808753
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_8 a_3424_6266# a_472_6266# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_0 a_3424_7806# a_472_7806# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_9 a_6517_4189# a_6517_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_1 a_14570_4281# a_9941_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_2 a_3424_7190# a_472_7190# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_3 a_3424_6882# a_472_6882# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_4 a_3424_6266# a_472_6266# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_5 a_14570_2763# a_14570_2917# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_6 a_3424_1395# a_472_1395# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_7 a_3424_1087# a_472_1087# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_0 IN a_3424_7806# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808759_0 a_472_933# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808759
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_8 a_3424_163# a_472_163# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_1 a_472_7806# a_14570_4281#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_40 a_12926_933# a_12926_779#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808759_1 a_472_933# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808759
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_9 a_3424_471# a_472_471# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_2 a_9085_4189# a_3424_7190#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_41 a_472_933# a_472_933# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_30 a_14570_4589# a_9085_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808759_2 a_472_933# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808759
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_3 a_8229_4189# a_3424_6882#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_42 a_3424_779# a_472_779# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_31 a_472_7498# a_472_7498# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_20 a_12926_625# a_12926_471#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808759_3 a_472_933# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808759
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_4 a_6517_4189# a_3424_6266#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_43 a_12926_779# a_12926_779#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_32 a_3424_7498# a_472_7498#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_21 a_472_933# a_472_933# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_10 a_14570_2763# a_14570_2917#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_5 a_472_933# a_14570_2763# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_44 a_12926_317# a_12926_163#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_33 a_9941_4189# a_9941_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_22 a_14570_2147# a_14570_2301#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_11 a_472_933# a_472_933# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_6 a_14570_2609# a_3424_1395#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_45 a_472_933# a_472_933# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_34 a_14570_5205# a_8229_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_23 a_472_1857# a_472_1857# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_12 a_3424_1395# a_472_1395#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_7 a_14570_2917# a_3424_1087#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_46 a_14570_5821# a_5661_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_35 a_472_6882# a_472_6882# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_24 a_3424_1703# a_545_3747#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_13 a_14570_2609# a_14570_2609#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_8 a_12926_163# a_3424_163# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_47 a_472_6266# a_472_6266# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_36 a_14570_4897# a_8229_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_25 a_14570_2301# a_14570_2301#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_14 a_3424_1087# a_472_1087#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808758_0 a_9085_4189# a_9941_4189# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808758
+Xsky130_fd_io__xres_tk_p_em1c_cdns_55959141808760_0 a_545_3747# sky130_fd_io__xres_tk_p_em1c_cdns_55959141808760
+Xsky130_fd_io__xres_tk_p_em1o_cdns_55959141808757_20 a_12926_933# a_12926_779# sky130_fd_io__xres_tk_p_em1o_cdns_55959141808757
+Xsky130_fd_pr__res_generic_nd__example_55959141808755_9 a_12926_471# a_3424_471# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808755
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_37 a_472_7190# a_472_7190# sky130_fd_pr__dfl1__example_55959141808729_9/SUB
++ sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_26 a_14570_5513# a_6517_4189#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+Xsky130_fd_pr__res_generic_nd__example_55959141808754_15 a_14570_2917# a_14570_2917#
++ sky130_fd_pr__dfl1__example_55959141808729_9/SUB sky130_fd_pr__res_generic_nd__example_55959141808754
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808658 a_12896_n32# a_n50_0# a_3968_n32#
++ a_12334_n32# a_6382_n32# a_3406_n32# a_8928_n32# a_2976_n32# a_11342_n32# a_5390_n32#
++ a_2414_n32# a_120_0# a_7936_n32# a_1984_n32# a_10350_n32# a_1422_n32# a_4398_n32#
++ a_5080_0# a_6944_n32# a_6072_0# a_992_n32# a_7064_0# a_9358_n32# a_430_n32# a_8056_0#
++ a_11904_n32# a_5952_n32# a_9048_0# a_3096_0# a_4088_0# a_8366_n32# a_10040_0# a_10912_n32#
++ a_4960_n32# a_11032_0# a_1112_0# a_0_n32# w_n116_n66# SUB a_2104_0# a_12024_0# a_9920_n32#
++ a_7374_n32# a_13016_0#
+X0 a_5080_0# a_4960_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X1 a_120_0# a_0_n32# a_n50_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=1.25 ps=10.5 w=5 l=0.6
+X2 SUB a_8366_n32# a_8056_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X3 a_12024_0# a_11904_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X4 a_6072_0# a_5952_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X5 SUB a_9358_n32# a_9048_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X6 SUB a_4398_n32# a_4088_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X7 a_7064_0# a_6944_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X8 SUB a_10350_n32# a_10040_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X9 SUB a_1422_n32# a_1112_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X10 a_2104_0# a_1984_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X11 a_8056_0# a_7936_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X12 SUB a_11342_n32# a_11032_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X13 SUB a_430_n32# a_120_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X14 SUB a_2414_n32# a_2104_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X15 SUB a_5390_n32# a_5080_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X16 a_1112_0# a_992_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X17 a_3096_0# a_2976_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X18 a_9048_0# a_8928_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X19 SUB a_12334_n32# a_12024_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X20 SUB a_3406_n32# a_3096_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X21 SUB a_6382_n32# a_6072_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X22 a_13016_0# a_12896_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=2.275 ps=10.91 w=5 l=0.6
+X23 a_4088_0# a_3968_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X24 a_10040_0# a_9920_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+X25 SUB a_7374_n32# a_7064_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=2.275 pd=10.91 as=3.875 ps=6.55 w=5 l=0.6
+X26 a_11032_0# a_10912_n32# SUB w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=3.875 pd=6.55 as=2.275 ps=10.91 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8__example_55959141808657 a_n50_0# a_120_0# a_0_n32#
++ w_n116_n66#
+X0 a_120_0# a_0_n32# a_n50_0# w_n116_n66# sky130_fd_pr__pfet_g5v0d10v5 ad=1.25 pd=10.5 as=1.25 ps=10.5 w=5 l=0.6
+.ends
+
+.subckt sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2 li_10986_1548# li_3050_1548#
++ li_2058_1548# a_13777_1380# a_8817_1380# a_4287_1380# li_5034_1548# a_7263_1380#
++ a_12223_1380# li_7018_1548# li_8010_1548# a_9247_1380# a_2865_1380# a_2303_1380#
++ a_5841_1380# a_4849_1380# a_10801_1380# a_14135_1380# a_1311_1380# li_1066_1548#
++ a_12785_1380# a_7825_1380# a_3295_1380# li_11978_1548# li_12970_1548# li_9994_1548#
++ a_9809_1380# li_4042_1548# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ a_6271_1380# a_5279_1380# a_11231_1380# a_10239_1380# li_6026_1548# a_8255_1380#
++ a_1873_1380# a_13215_1380# li_9002_1548# a_13947_3152# a_3857_1380# a_11793_1380#
++ a_881_1380# a_6833_1380#
+Xsky130_fd_pr__pfet_01v8__example_55959141808658_0 a_13777_1380# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ a_4849_1380# a_13215_1380# a_7263_1380# a_4287_1380# a_9809_1380# a_3857_1380# a_12223_1380#
++ a_6271_1380# a_3295_1380# li_1066_1548# a_8817_1380# a_2865_1380# a_11231_1380#
++ a_2303_1380# a_5279_1380# li_6026_1548# a_7825_1380# li_7018_1548# a_1873_1380#
++ li_8010_1548# a_10239_1380# a_1311_1380# li_9002_1548# a_12785_1380# a_6833_1380#
++ li_9994_1548# li_4042_1548# li_5034_1548# a_9247_1380# li_10986_1548# a_11793_1380#
++ a_5841_1380# li_11978_1548# li_2058_1548# a_881_1380# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB li_3050_1548# li_12970_1548#
++ a_10801_1380# a_8255_1380# a_13947_3152# sky130_fd_pr__pfet_01v8__example_55959141808658
+Xsky130_fd_pr__pfet_01v8__example_55959141808658_1 a_13777_1380# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ a_4849_1380# a_13215_1380# a_7263_1380# a_4287_1380# a_9809_1380# a_3857_1380# a_12223_1380#
++ a_6271_1380# a_3295_1380# li_1066_1548# a_8817_1380# a_2865_1380# a_11231_1380#
++ a_2303_1380# a_5279_1380# li_6026_1548# a_7825_1380# li_7018_1548# a_1873_1380#
++ li_8010_1548# a_10239_1380# a_1311_1380# li_9002_1548# a_12785_1380# a_6833_1380#
++ li_9994_1548# li_4042_1548# li_5034_1548# a_9247_1380# li_10986_1548# a_11793_1380#
++ a_5841_1380# li_11978_1548# li_2058_1548# a_881_1380# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB li_3050_1548# li_12970_1548#
++ a_10801_1380# a_8255_1380# a_13947_3152# sky130_fd_pr__pfet_01v8__example_55959141808658
+Xsky130_fd_pr__pfet_01v8__example_55959141808657_0 a_13947_3152# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ a_14135_1380# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB sky130_fd_pr__pfet_01v8__example_55959141808657
+Xsky130_fd_pr__pfet_01v8__example_55959141808657_1 a_13947_3152# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB
++ a_14135_1380# sky130_fd_pr__pfet_01v8__example_55959141808658_1/SUB sky130_fd_pr__pfet_01v8__example_55959141808657
+.ends
+
+.subckt sky130_fd_io__gpio_pudrvr_strong_axres4v2 PU_H_N[3] PU_H_N[2] sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_6026_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_10986_1548# a_14625_48# TIE_HI_ESD
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_9002_1548# a_14404_3498# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_2058_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_3050_1548# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_5034_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_7018_1548# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_8010_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_11978_1548# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_12970_1548#
++ li_11868_461# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_1066_1548# VNB
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_9994_1548# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_4042_1548#
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_0 m1_14229_1478# TIE_HI_ESD sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_1 m1_13667_1478# PU_H_N[3] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_2 m1_8837_1478# PU_H_N[2] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_4 m1_11745_1478# TIE_HI_ESD sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2s_cdns_55959141808652_3 m1_10391_1478# PU_H_N[3] sky130_fd_io__tk_em2s_cdns_55959141808652
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_0 m1_13667_1478# PU_H_N[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_1 m1_14229_1478# PU_H_N[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_2 m1_13667_1478# TIE_HI_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_3 m1_8837_1478# TIE_HI_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_4 m1_8837_1478# PU_H_N[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_5 m1_10391_1478# PU_H_N[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_6 m1_10391_1478# TIE_HI_ESD sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0 sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_10986_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_3050_1548# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_2058_1548#
++ m1_14229_1478# m1_8837_1478# PU_H_N[3] sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_5034_1548#
++ PU_H_N[3] m1_11745_1478# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_7018_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_8010_1548# m1_8837_1478# PU_H_N[2]
++ PU_H_N[2] PU_H_N[3] PU_H_N[3] m1_10391_1478# m1_14229_1478# PU_H_N[2] sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_1066_1548#
++ PU_H_N[2] PU_H_N[3] PU_H_N[2] sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_11978_1548#
++ sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_12970_1548# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_9994_1548#
++ m1_10391_1478# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_4042_1548# VNB
++ PU_H_N[3] PU_H_N[3] m1_11745_1478# m1_10391_1478# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_6026_1548#
++ m1_8837_1478# PU_H_N[2] m1_13667_1478# sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2_0/li_9002_1548#
++ a_14404_3498# PU_H_N[3] m1_11745_1478# PU_H_N[2] PU_H_N[3] sky130_fd_io__pfet_con_diff_wo_abt_270_xres4v2
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_7 m1_11745_1478# PU_H_N[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_8 m1_14229_1478# PU_H_N[2] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_io__tk_em2o_cdns_55959141808653_9 m1_11745_1478# PU_H_N[3] sky130_fd_io__tk_em2o_cdns_55959141808653
+Xsky130_fd_pr__res_generic_po__example_5595914180838_0 a_14625_48# TIE_HI_ESD sky130_fd_pr__res_generic_po__example_5595914180838
+.ends
+
+.subckt sky130_fd_io__top_xres4v2 PAD_A_ESD_H XRES_H_N FILT_IN_H ENABLE_VDDIO TIE_WEAK_HI_H
++ ENABLE_H PULLUP_H EN_VDDIO_SIG_H TIE_LO_ESD TIE_HI_ESD DISABLE_PULLUP_H INP_SEL_H
++ VSSIO VSSA VSSD VDDA VCCHIB VSSIO_Q PAD VCCD VDDIO VSSIO_uq6 VSWITCH VSSA_uq8 VSSA_uq6
++ VSSA_uq9 VDDIO_Q AMUXBUS_B AMUXBUS_A
+Xsky130_fd_io__com_res_weak_v2_0 PULLUP_H li_6192_9350# sky130_fd_io__com_res_weak_v2
+Xsky130_fd_io__com_res_weak_0 VSSD sky130_fd_io__com_res_weak_0/RB li_11000_25954#
++ li_9658_25954# li_7794_26629# li_8568_25954# m1_12250_25952# sky130_fd_io__com_res_weak
+Xsky130_fd_io__hvsbt_inv_x4_0 sky130_fd_io__hvsbt_inv_x4_1/IN XRES_H_N VDDIO_Q VDDIO_Q
++ VSSD VSSD sky130_fd_io__hvsbt_inv_x4
+Xsky130_fd_io__hvsbt_inv_x4_1 sky130_fd_io__hvsbt_inv_x4_1/IN XRES_H_N VDDIO_Q VDDIO_Q
++ VSSD VSSD sky130_fd_io__hvsbt_inv_x4
+Xsky130_fd_io__xres4v2_in_buf_0 VSSD sky130_fd_io__xres4v2_in_buf_0/IN_H VDDIO_Q EN_VDDIO_SIG_H
++ sky130_fd_io__hvsbt_inv_x2_0/OUT sky130_fd_io__xres4v2_in_buf_0/PAD ENABLE_H sky130_fd_io__xres4v2_in_buf_0/IN_H_N
++ VCCHIB ENABLE_VDDIO EN_VDDIO_SIG_H m1_1351_2970# VSSD m1_3250_3609# sky130_fd_io__xres4v2_in_buf
+Xsky130_fd_pr__nfet_01v8__example_55959141808764_0 sky130_fd_io__xres2v2_rcfilter_lpfv2_0/IN
++ VSSD sky130_fd_io__xres4v2_in_buf_0/IN_H sky130_fd_io__hvsbt_inv_x2_3/OUT sky130_fd_pr__nfet_01v8__example_55959141808764
+Xsky130_fd_io__hvsbt_inv_x2_0 sky130_fd_io__hvsbt_inv_x2_0/OUT EN_VDDIO_SIG_H VSSD
++ VDDIO_Q VSSD VDDIO_Q sky130_fd_io__hvsbt_inv_x2
+Xsky130_fd_pr__nfet_01v8__example_55959141808764_1 FILT_IN_H VSSD sky130_fd_io__xres2v2_rcfilter_lpfv2_0/IN
++ INP_SEL_H sky130_fd_pr__nfet_01v8__example_55959141808764
+Xsky130_fd_io__hvsbt_inv_x2_1 sky130_fd_io__hvsbt_inv_x2_1/OUT sky130_fd_io__hvsbt_inv_x2_1/IN
++ VSSD VSSD VSSD VSSD sky130_fd_io__hvsbt_inv_x2
+Xsky130_fd_pr__pfet_01v8__example_55959141808766_0 sky130_fd_io__hvsbt_inv_x2_1/OUT
++ VSSD sky130_fd_io__hvsbt_inv_x2_1/OUT sky130_fd_io__hvsbt_inv_x2_1/OUT VSSD li_6192_9350#
++ VSSD VSSD sky130_fd_io__hvsbt_inv_x2_1/OUT li_6192_9350# sky130_fd_pr__pfet_01v8__example_55959141808766
+Xsky130_fd_io__hvsbt_inv_x2_2 sky130_fd_io__hvsbt_inv_x2_1/IN DISABLE_PULLUP_H VSSD
++ VSSD VSSD VSSD sky130_fd_io__hvsbt_inv_x2
+Xsky130_fd_io__hvsbt_inv_x2_3 sky130_fd_io__hvsbt_inv_x2_3/OUT INP_SEL_H VSSD VDDIO_Q
++ VSSD VDDIO_Q sky130_fd_io__hvsbt_inv_x2
+Xsky130_fd_io__com_busses_0 VCCHIB VSSIO_Q VSSIO VSSD VDDA VDDIO VSSD AMUXBUS_B AMUXBUS_A
++ VSSIO_uq6 VSSA_uq9 VSSA_uq8 VCCD VSWITCH PAD VSSA_uq6 VSSA VDDIO_Q sky130_fd_io__com_busses
+Xsky130_fd_io__xres_inv_hysv2_0 VDDIO_Q sky130_fd_io__xres_inv_hysv2_0/OUT_H m1_6377_8979#
++ li_5552_2976# li_6043_2944# VSSD sky130_fd_io__xres_inv_hysv2
+Xsky130_fd_io__gpio_buf_localesdv2_0 VSSD sky130_fd_io__xres4v2_in_buf_0/PAD sky130_fd_io__gpio_buf_localesdv2_0/OUT_VT
++ PAD VSSD VSSD sky130_fd_io__gpio_buf_localesdv2
+Xsky130_fd_io__gpio_pddrvr_strong_xres4v2_0 sky130_fd_io__gpio_pddrvr_strong_xres4v2_0/PD_H[3]
++ sky130_fd_io__gpio_pddrvr_strong_xres4v2_0/PD_H[3] sky130_fd_io__gpio_pddrvr_strong_xres4v2_0/PD_H[3]
++ VSSIO_uq6 PAD PAD PAD PAD PAD PAD PAD PAD VSSIO_uq6 PAD m1_915_33059# PAD PAD PAD
++ VSSD PAD PAD sky130_fd_io__gpio_pddrvr_strong_xres4v2
+Xsky130_fd_io__tk_tie_r_out_esd_1 VSSIO TIE_LO_ESD sky130_fd_io__tk_tie_r_out_esd
+Xsky130_fd_io__tk_tie_r_out_esd_0 VDDIO TIE_HI_ESD sky130_fd_io__tk_tie_r_out_esd
+Xsky130_fd_pr__pfet_01v8__example_55959141808767_0 sky130_fd_io__xres2v2_rcfilter_lpfv2_0/IN
++ sky130_fd_io__xres4v2_in_buf_0/IN_H VDDIO_Q INP_SEL_H sky130_fd_pr__pfet_01v8__example_55959141808767
+Xsky130_fd_io__res250only_small_0 TIE_WEAK_HI_H sky130_fd_io__com_res_weak_0/RB sky130_fd_io__res250only_small
+Xsky130_fd_io__hvsbt_inv_x1_0 sky130_fd_io__hvsbt_inv_x4_1/IN VDDIO_Q VSSD VDDIO_Q
++ VSSD sky130_fd_io__xres_inv_hysv2_0/OUT_H sky130_fd_io__hvsbt_inv_x1
+Xsky130_fd_pr__pfet_01v8__example_55959141808767_1 FILT_IN_H sky130_fd_io__xres2v2_rcfilter_lpfv2_0/IN
++ VDDIO_Q sky130_fd_io__hvsbt_inv_x2_3/OUT sky130_fd_pr__pfet_01v8__example_55959141808767
+Xsky130_fd_io__res250only_small_1 PAD PAD_A_ESD_H sky130_fd_io__res250only_small
+Xsky130_fd_io__xres2v2_rcfilter_lpfv2_0 sky130_fd_io__xres2v2_rcfilter_lpfv2_0/IN
++ VDDIO_Q m1_10468_6648# m1_10468_9216# m1_10468_7504# m1_10468_4936# m1_10468_3224#
++ m1_10468_10928# m1_10468_9216# m1_6377_8979# VSSD m1_10468_5792# VSSD m1_10468_4080#
++ m1_10468_1512# m1_10468_10072# m1_10468_7504# m1_10468_6648# m1_6377_8979# VSSD
++ m1_10468_5792# m1_10468_4936# m1_10468_4080# m1_10468_1512# m1_10468_3224# m1_10468_10072#
++ m1_10468_10928# m1_10468_9216# sky130_fd_io__xres2v2_rcfilter_lpfv2
+Xsky130_fd_io__gpio_pudrvr_strong_axres4v2_0 sky130_fd_io__gpio_pudrvr_strong_axres4v2_0/PU_H_N[3]
++ sky130_fd_io__gpio_pudrvr_strong_axres4v2_0/PU_H_N[3] PAD PAD VSSD sky130_fd_io__gpio_pudrvr_strong_axres4v2_0/PU_H_N[3]
++ PAD PAD PAD PAD PAD PAD PAD PAD PAD VSSD PAD VSSD PAD PAD sky130_fd_io__gpio_pudrvr_strong_axres4v2
+.ends
+
