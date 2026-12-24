@@ -79,6 +79,14 @@ Original upstream files under `cdl/`, `gds/`, `lef/`, `lib/`, `spice/`, and `ver
 
 > `kpex 2.5D --mode C` delivers the closest match to IHP's vendor Liberty across all 3 corners (`TT`: `+2.35%` @ `0.240 pF`, `FF`: `+2.27%`), because `CC` slightly overestimates 2.5D lateral coupling on densely packed internal nodes.
 
+## Generated Verilog Stubs (Added by `io-lab`)
+
+Pin-accurate Yosys/OpenSTA `(* blackbox *)` stub generated from `kpex_c` extracted SPICE by `ios/io-spice-extraction/scripts/spice_to_verilog.py`:
+
+| Cell | Stub | Mode | Ports | Audit vs. Vendor `.v` | Yosys |
+| :--- | :--- | :---: | :---: | :--- | :---: |
+| `sg13g2_IOPadIn` | [`verilog_stubs/sg13g2_IOPadIn.pg.v`](verilog_stubs/sg13g2_IOPadIn.pg.v) | `pg` | 8 | Caught 2 extra extracted substrate pins (`iovss$1`, `sub!`) | PASS |
+
 ## Source terms
 
 Apache-2.0; per-file notices apply.

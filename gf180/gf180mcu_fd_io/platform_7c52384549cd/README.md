@@ -78,6 +78,14 @@ Original upstream files under `cells/` and `liberty/` are untouched. The followi
 
 > `kpex 2.5D --mode C` reduces `cell_rise` error at `0.5 pF` from `-14.1%` to **`-2.06%`** (`-2.41%` average across `CL = [0.001..0.500] pF`). `ngspice` hit `timestep too small` at `t = 1.65 ns` on `nmoscap_6p0` / `vvddio#branch`, so the `kpex_c` view was simulated with `Spectre 24.1` (0 errors, 14 s).
 
+## Generated Verilog Stubs (Added by `io-lab`)
+
+Pin-accurate Yosys/OpenSTA `(* blackbox *)` stub generated from CDL by `ios/io-spice-extraction/scripts/spice_to_verilog.py`:
+
+| Cell | Stub | Mode | Ports | Audit vs. Vendor `.v` | Yosys |
+| :--- | :--- | :---: | :---: | :--- | :---: |
+| `gf180mcu_fd_io__in_c` | [`verilog_stubs/gf180mcu_fd_io__in_c.pg.v`](verilog_stubs/gf180mcu_fd_io__in_c.pg.v) | `pg` | 8 | Exact match (`8 / 8`) | PASS |
+
 ## Source terms
 
 Apache-2.0.

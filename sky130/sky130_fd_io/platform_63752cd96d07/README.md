@@ -30,6 +30,15 @@ Original upstream files under `cells/` are untouched. The following **6 layout-e
 | `sky130_fd_io__top_power_hvc_wpadv2` | [`cdl/sky130_fd_io__top_power_hvc_wpadv2.cdl`](cdl/sky130_fd_io__top_power_hvc_wpadv2.cdl) | [`spice/sky130_fd_io__top_power_hvc_wpadv2.spice`](spice/sky130_fd_io__top_power_hvc_wpadv2.spice) | 107 | — | 20 | `extracted_only` |
 | `sky130_fd_io__top_power_lvc_wpad` | [`cdl/sky130_fd_io__top_power_lvc_wpad.cdl`](cdl/sky130_fd_io__top_power_lvc_wpad.cdl) | [`spice/sky130_fd_io__top_power_lvc_wpad.spice`](spice/sky130_fd_io__top_power_lvc_wpad.spice) | 226 | — | 22 | `extracted_only` |
 
+## Generated Verilog Stubs (Added by `io-lab`)
+
+Pin-accurate Yosys/OpenSTA `(* blackbox *)` stubs generated directly from extracted SPICE netlists by `ios/io-spice-extraction/scripts/spice_to_verilog.py`:
+
+| Cell | Stub | Mode | Ports | Audit vs. Vendor `.v` | Yosys |
+| :--- | :--- | :---: | :---: | :--- | :---: |
+| `sky130_fd_io__top_gpiov2` | [`verilog_stubs/sky130_fd_io__top_gpiov2.pg.v`](verilog_stubs/sky130_fd_io__top_gpiov2.pg.v) | `pg` | 38 | `DM[0..2]` vs `DM`, 9 PG rails, `VSSA_uq6`/`VSSIO_uq2` | PASS |
+| `sky130_fd_io__top_gpiov2` | [`verilog_stubs/sky130_fd_io__top_gpiov2.blackbox.v`](verilog_stubs/sky130_fd_io__top_gpiov2.blackbox.v) | `blackbox` | 27 | Signal-only blackbox (PG rails stripped) | PASS |
+
 ## Source terms
 
 Apache-2.0.
