@@ -1,0 +1,3 @@
+.subckt gf180_esd_ggnmos_8kv PAD VSS
+M1 PAD VSS VSS VSS nmos_6p0_sab L=1.15U W=684U
+.ends

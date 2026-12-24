@@ -1,0 +1,11 @@
+
+* cell gf180_esd_ggnmos_8kv
+* pin VSS
+* pin PAD
+.SUBCKT gf180_esd_ggnmos_8kv 1 2
+* net 1 VSS
+* net 2 PAD
+* device instance $1 r0 *1 5.755,74.4 nmos_6p0_sab
+M$1 2 1 1 1 nmos_6p0_sab L=1.15U W=684U AS=2106.72P AD=2106.72P PS=870.88U
++ PD=870.88U
+.ENDS gf180_esd_ggnmos_8kv

@@ -52,6 +52,12 @@
         "c_esd_0v_fF": 290.0,
         "c_esd_3v3_fF": 171.3,
         "c_esd_5v0_fF": 154.7
+      },
+      "kpex_25d_mode_c_fF": {
+        "pad_vss": 17.357,
+        "pad_vsubs": 18.444,
+        "vss_vsubs": 77.464,
+        "total_pad_parasitic": 35.801
       }
     },
     {
@@ -88,6 +94,98 @@
         "gf180_esd_esd_diode__all.svg": "2d3d86cc1bb73a47b580f3d450b916754db8bfeeff98b410fd60d32d0c4443d1",
         "gf180_esd_esd_diode.cdl": "66915830ff204a8984f788a369d357d91eb105a805b9be0c4a5adc0d4acabb6a",
         "gf180_esd_esd_diode.extracted.cir": "df69228cbaacc5e4ff16eabc1ed321b090dd9083e5182060e7feaecd48852ba9"
+      }
+    },
+    {
+      "cell": "gf180_esd_ggnmos_2kv_opt",
+      "kind": "ggnmos_sab",
+      "width_um": 48.56,
+      "height_um": 51.0,
+      "fits_io_box": true,
+      "meta": {
+        "fingers": 6,
+        "finger_w_um": 30.0,
+        "l_um": 0.7,
+        "cols": 6,
+        "rows": 1,
+        "s_sab_um": 0.28,
+        "d_sab_um": 3.78,
+        "contacts": 2220,
+        "via1": 594,
+        "via2": 594,
+        "via3": 594,
+        "via4": 594,
+        "total_vias": 2376,
+        "cuts_per_um2": 1.86
+      },
+      "drc": {
+        "status": "drc_clean",
+        "total_violations": 0,
+        "deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc"
+      },
+      "lvs": {
+        "status": "lvs_matched",
+        "deck": "libs/pv/public-pv/gf180/lvs/klayout/platform_8098479fd61d/lvs/gf180mcu.lvs",
+        "lvs_sub": "VSS",
+        "extracted_summary": "M$1 2 1 1 1 nmos_6p0_sab L=0.7U W=180U AS=554.4P AD=554.4P PS=246.96U PD=246.96U"
+      },
+      "kpex_25d_mode_c_fF": {
+        "pad_vss": 12.25,
+        "pad_vsubs": 13.328,
+        "vss_vsubs": 42.518,
+        "total_pad_parasitic": 25.578
+      },
+      "files": {
+        "gf180_esd_ggnmos_2kv_opt.gds": "5b3d6dbeab8bf316315649518a8e6dce7e77163c9cdf5e15a646d0ae12e255e0",
+        "gf180_esd_ggnmos_2kv_opt__all.svg": "17ee6ff3b04cd526f2bd1172b598fb21cb79ebd80136105503447674076a1c27",
+        "gf180_esd_ggnmos_2kv_opt.cdl": "9fc313f63e8bc9b60d3427cae0579e64dd6597640ae90aa03f1d0d45a5b08a9e",
+        "gf180_esd_ggnmos_2kv_opt.extracted.cir": "999910a9631fcbca8412e9098882b08060ef0a8defad848419a1e4ff7e1dc053"
+      }
+    },
+    {
+      "cell": "gf180_esd_ggnmos_8kv",
+      "kind": "ggnmos_sab",
+      "width_um": 97.72,
+      "height_um": 106.8,
+      "fits_io_box": true,
+      "meta": {
+        "fingers": 18,
+        "finger_w_um": 38.0,
+        "l_um": 1.15,
+        "cols": 12,
+        "rows": 2,
+        "s_sab_um": 0.28,
+        "d_sab_um": 3.78,
+        "contacts": 6480,
+        "via1": 2325,
+        "via2": 2532,
+        "via3": 2532,
+        "via4": 2532,
+        "total_vias": 9921,
+        "cuts_per_um2": 1.57
+      },
+      "drc": {
+        "status": "drc_clean",
+        "total_violations": 0,
+        "deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc"
+      },
+      "lvs": {
+        "status": "lvs_matched",
+        "deck": "libs/pv/public-pv/gf180/lvs/klayout/platform_8098479fd61d/lvs/gf180mcu.lvs",
+        "lvs_sub": "VSS",
+        "extracted_summary": "M$1 2 1 1 1 nmos_6p0_sab L=1.15U W=684U AS=2106.72P AD=2106.72P PS=870.88U"
+      },
+      "kpex_25d_mode_c_fF": {
+        "pad_vss": 44.664,
+        "pad_vsubs": 70.475,
+        "vss_vsubs": 162.535,
+        "total_pad_parasitic": 115.139
+      },
+      "files": {
+        "gf180_esd_ggnmos_8kv.gds": "3670e56d0f9ea863bb18ba4b89a9ceaa192ad3d9ba6d407f739091ee55a9f82a",
+        "gf180_esd_ggnmos_8kv__all.svg": "1eb303ac2341801ed2dac61d0ace14140639a1b44631c38632cb5aa4739d9e34",
+        "gf180_esd_ggnmos_8kv.cdl": "f3949302e35c144e832bee4ed9a76e48b2fe4f0fc7f122071fd9d5c30cef1e1c",
+        "gf180_esd_ggnmos_8kv.extracted.cir": "49f2e04c90e6891005b4c74d28da87134d8dff6ccae084c3eda80a659836e63a"
       }
     }
   ]
