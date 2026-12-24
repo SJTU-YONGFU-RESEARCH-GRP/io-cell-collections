@@ -1,0 +1,120 @@
+{
+  "schema_version": "io-lab.pad_cells.v1",
+  "generated_at": "2026-12-24T07:10:27.405258+00:00",
+  "producer": "ios/io-pad-generation/scripts/gen_bondpad.py",
+  "drc_tool": "KLayout 0.30.7 (ihp-sg13g2.drc + sg13g2_tech_default.json)",
+  "entries": [
+    {
+      "cell": "sg13g2_pad_wirebond_cup",
+      "kind": "wirebond_cup",
+      "width_um": 70.0,
+      "height_um": 70.0,
+      "gds": "pad_cells/sg13g2_pad_wirebond_cup.gds",
+      "gds_sha256": "f178a11a79cd6e8eb06efebe2de6b2f13bdad0e671b9c526240cd6b868dcedd8",
+      "svg": "pad_cells/sg13g2_pad_wirebond_cup__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "TopMetal1": 1,
+        "TopMetal2": 1,
+        "TopVia2": 961
+      }
+    },
+    {
+      "cell": "sg13g2_pad_wirebond_fullstack",
+      "kind": "wirebond_fullstack",
+      "width_um": 70.0,
+      "height_um": 70.0,
+      "gds": "pad_cells/sg13g2_pad_wirebond_fullstack.gds",
+      "gds_sha256": "1425303cccd2614b26984a35641ed199d5fa1d5479ac5b2c5935175f41b006d0",
+      "svg": "pad_cells/sg13g2_pad_wirebond_fullstack__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "Metal1": 1,
+        "Metal2": 1,
+        "Metal3": 1,
+        "Metal4": 1,
+        "Metal5": 1,
+        "TopMetal1": 1,
+        "TopMetal2": 1,
+        "Via1": 19881,
+        "Via2": 19881,
+        "Via3": 19881,
+        "Via4": 19881,
+        "TopVia1": 4900,
+        "TopVia2": 961
+      }
+    },
+    {
+      "cell": "sg13g2_pad_wirebond_staggered",
+      "kind": "wirebond_staggered",
+      "width_um": 115.5,
+      "height_um": 155.0,
+      "gds": "pad_cells/sg13g2_pad_wirebond_staggered.gds",
+      "gds_sha256": "12b67a2aebd26585e658bbf608fcf2d6c79cd29a1eefeee3c36279f9bf6a1a1b",
+      "svg": "pad_cells/sg13g2_pad_wirebond_staggered__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "TopMetal1": 2,
+        "TopVia2": 1922,
+        "TopMetal2": 2
+      }
+    },
+    {
+      "cell": "sg13g2_pad_flip_chip_ubm",
+      "kind": "flip_chip_ubm",
+      "width_um": 84.0,
+      "height_um": 84.0,
+      "gds": "pad_cells/sg13g2_pad_flip_chip_ubm.gds",
+      "gds_sha256": "3d5c671f69b8d28d61d5c5d8db4ce5bbdf480f673665e3bde505d22443867a3a",
+      "svg": "pad_cells/sg13g2_pad_flip_chip_ubm__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "TopMetal1": 1,
+        "TopMetal2": 1,
+        "TopVia2": 1177
+      }
+    },
+    {
+      "cell": "sg13g2_pad_flip_chip_rdl",
+      "kind": "flip_chip_rdl",
+      "width_um": 142.0,
+      "height_um": 84.0,
+      "gds": "pad_cells/sg13g2_pad_flip_chip_rdl.gds",
+      "gds_sha256": "1c9d2c75f5b3729e85846cea61e4b2da3c6376106b7aaa6096a88d510c302f4d",
+      "svg": "pad_cells/sg13g2_pad_flip_chip_rdl__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "TopMetal1": 1,
+        "TopMetal2": 1,
+        "TopVia2": 1177
+      }
+    },
+    {
+      "cell": "sg13g2_pad_rf_bondpad",
+      "kind": "rf_bondpad",
+      "width_um": 70.0,
+      "height_um": 70.0,
+      "gds": "pad_cells/sg13g2_pad_rf_bondpad.gds",
+      "gds_sha256": "b0fa4afd34a04a6e7567d0112c2f33f09528254dca270219188a5fa2f23a3dc1",
+      "svg": "pad_cells/sg13g2_pad_rf_bondpad__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "TopMetal1": 1,
+        "TopMetal2": 1,
+        "TopVia2": 880
+      }
+    }
+  ]
+}

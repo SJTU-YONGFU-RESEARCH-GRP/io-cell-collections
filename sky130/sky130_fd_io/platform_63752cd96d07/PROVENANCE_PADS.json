@@ -1,0 +1,93 @@
+{
+  "schema_version": "io-lab.pad_cells.v1",
+  "generated_at": "2026-12-24T07:10:27.411058+00:00",
+  "producer": "ios/io-pad-generation/scripts/gen_bondpad.py",
+  "drc_tool": "KLayout 0.30.7 (drc_sky130.lydrc, report-path patch)",
+  "entries": [
+    {
+      "cell": "sky130_pad_wirebond_cup",
+      "kind": "wirebond_cup",
+      "width_um": 65.4,
+      "height_um": 75.4,
+      "gds": "pad_cells/sky130_pad_wirebond_cup.gds",
+      "gds_sha256": "605aa3ed7cdb6f23c47085ba1bc7dbbab186c6bb4927423dfbaeb5fb8509b470",
+      "svg": "pad_cells/sky130_pad_wirebond_cup__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (report patch)",
+      "stats": {
+        "met4": 1,
+        "met5": 1,
+        "via4": 1512
+      }
+    },
+    {
+      "cell": "sky130_pad_wirebond_staggered",
+      "kind": "wirebond_staggered",
+      "width_um": 107.91,
+      "height_um": 165.4,
+      "gds": "pad_cells/sky130_pad_wirebond_staggered.gds",
+      "gds_sha256": "b1867426cacca539768e6c99c6ccc5c45eb8822baef15f2c83ca26956e1bf134",
+      "svg": "pad_cells/sky130_pad_wirebond_staggered__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (report patch)",
+      "stats": {
+        "via4": 3024,
+        "met4": 2,
+        "met5": 2
+      }
+    },
+    {
+      "cell": "sky130_pad_flip_chip_ubm",
+      "kind": "flip_chip_ubm",
+      "width_um": 84.0,
+      "height_um": 84.0,
+      "gds": "pad_cells/sky130_pad_flip_chip_ubm.gds",
+      "gds_sha256": "a3e19d0e46adcbc7ea04dfe808a3088f213f359f28941a6a4146fc15693cfd65",
+      "svg": "pad_cells/sky130_pad_flip_chip_ubm__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (report patch)",
+      "stats": {
+        "met4": 1,
+        "met5": 1,
+        "via4": 1885
+      }
+    },
+    {
+      "cell": "sky130_pad_flip_chip_rdl",
+      "kind": "flip_chip_rdl",
+      "width_um": 142.0,
+      "height_um": 84.0,
+      "gds": "pad_cells/sky130_pad_flip_chip_rdl.gds",
+      "gds_sha256": "52dae47663fc85fc9508ccfdbe72c6eb907c59a4e1b8056f17bb17041be6cf65",
+      "svg": "pad_cells/sky130_pad_flip_chip_rdl__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (report patch)",
+      "stats": {
+        "met4": 1,
+        "met5": 1,
+        "via4": 1885
+      }
+    },
+    {
+      "cell": "sky130_pad_rf_bondpad",
+      "kind": "rf_bondpad",
+      "width_um": 65.4,
+      "height_um": 75.4,
+      "gds": "pad_cells/sky130_pad_rf_bondpad.gds",
+      "gds_sha256": "8126cbdd7731385b0e4a735fc5a301830fcef279361facea7b689f4d00a4fab4",
+      "svg": "pad_cells/sky130_pad_rf_bondpad__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (report patch)",
+      "stats": {
+        "met4": 1,
+        "met5": 1,
+        "via4": 1240
+      }
+    }
+  ]
+}
