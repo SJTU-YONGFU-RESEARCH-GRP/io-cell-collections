@@ -39,10 +39,19 @@
         "extracted_summary": "M$1 2 1 1 1 nmos_6p0_sab L=1.15U W=304U AS=936.32P AD=936.32P PS=391.28U"
       },
       "files": {
-        "gf180_esd_ggnmos_sab.gds": "7f7763db2999bb490884de257d0f8cc2f13a66b984c82f0fb5df11dee5037454",
+        "gf180_esd_ggnmos_sab.gds": "9876137d2c3d0020e579a42495b02c3fae630ce23101b118616ace6fe74408b1",
         "gf180_esd_ggnmos_sab__all.svg": "fa8259f26cad19e11349fe73794b19f801861a3ae5c1bada6a0b7f16d788bb26",
         "gf180_esd_ggnmos_sab.cdl": "bc516d7f1ed87f9f5f240a2ef35e9cbb9a90c5dcbb9563b3cf13d14c7a5a8888",
         "gf180_esd_ggnmos_sab.extracted.cir": "586f1a0e13db8288fc805330931fcf43f95804f31bac7dedf203a3bd4866e5e5"
+      },
+      "ngspice_baseline_25c_tt": {
+        "model": "sm141064.ngspice typical (nmos_6p0_sab, w=38u m=8 L=1.15u s_sab=0.28u d_sab=3.78u)",
+        "ileak_3v0_pA": 6.11,
+        "ileak_5v0_pA": 10.14,
+        "ileak_6v0_pA": 12.18,
+        "c_esd_0v_fF": 290.0,
+        "c_esd_3v3_fF": 171.3,
+        "c_esd_5v0_fF": 154.7
       }
     },
     {
