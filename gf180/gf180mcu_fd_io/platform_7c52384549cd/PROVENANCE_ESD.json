@@ -8,7 +8,7 @@
     {
       "cell": "gf180_esd_ggnmos_sab",
       "kind": "ggnmos_sab",
-      "width_um": 61.88,
+      "width_um": 65.88,
       "height_um": 59.0,
       "fits_io_box": true,
       "meta": {
@@ -19,11 +19,13 @@
         "rows": 1,
         "s_sab_um": 0.28,
         "d_sab_um": 3.78,
-        "contacts": 2612,
-        "via1": 792,
-        "via2": 792,
-        "via3": 792,
-        "total_vias": 2376
+        "contacts": 3260,
+        "via1": 846,
+        "via2": 846,
+        "via3": 846,
+        "via4": 846,
+        "total_vias": 3384,
+        "cuts_per_um2": 1.71
       },
       "drc": {
         "status": "drc_clean",
@@ -34,13 +36,13 @@
         "status": "lvs_matched",
         "deck": "libs/pv/public-pv/gf180/lvs/klayout/platform_8098479fd61d/lvs/gf180mcu.lvs",
         "lvs_sub": "VSS",
-        "extracted_summary": "M$1 2 1 1 1 nmos_6p0_sab L=1.15U W=304U AS=860.32P AD=860.32P PS=387.28U PD=387.28U"
+        "extracted_summary": "M$1 2 1 1 1 nmos_6p0_sab L=1.15U W=304U AS=936.32P AD=936.32P PS=391.28U"
       },
       "files": {
-        "gf180_esd_ggnmos_sab.gds": "144480ee7bcfb46a0e0c1c7bfa96e9ef12c90f2b3dbaa3988000ce449c7cb78f",
-        "gf180_esd_ggnmos_sab__all.svg": "b55f8156eb45fce3935b122d4f0d758d90767ffd222bcf2424b9f306f4495b76",
+        "gf180_esd_ggnmos_sab.gds": "7f7763db2999bb490884de257d0f8cc2f13a66b984c82f0fb5df11dee5037454",
+        "gf180_esd_ggnmos_sab__all.svg": "fa8259f26cad19e11349fe73794b19f801861a3ae5c1bada6a0b7f16d788bb26",
         "gf180_esd_ggnmos_sab.cdl": "bc516d7f1ed87f9f5f240a2ef35e9cbb9a90c5dcbb9563b3cf13d14c7a5a8888",
-        "gf180_esd_ggnmos_sab.extracted.cir": "696e865d8c74d33b8acc06a8bace3d5400f54a860335f2415487d32d4d4aa8d9"
+        "gf180_esd_ggnmos_sab.extracted.cir": "586f1a0e13db8288fc805330931fcf43f95804f31bac7dedf203a3bd4866e5e5"
       }
     },
     {
@@ -57,7 +59,9 @@
         "via1": 3570,
         "via2": 3570,
         "via3": 3570,
-        "total_vias": 10710
+        "via4": 3570,
+        "total_vias": 14280,
+        "cuts_per_um2": 8.79
       },
       "drc": {
         "status": "drc_clean",
@@ -71,8 +75,8 @@
         "extracted_summary": "D$1 1 2 np_6p0 A=702.24P P=132.2U; D$2 3 4 pn_6p0 A=702.24P P=132.2U"
       },
       "files": {
-        "gf180_esd_esd_diode.gds": "4fd44eb5bd5d3c18cfcf43ee4bebcdf63173e615274561840838045be5c5fda4",
-        "gf180_esd_esd_diode__all.svg": "d78e5807b0602c3acf59506a5ddb4860cb9aaba783b1d2581f9fcc4dec45ecb3",
+        "gf180_esd_esd_diode.gds": "662e6ceaf281f03e1d7cd36bfa6510cfaae5c7b62be3984e56f5e5170e69864f",
+        "gf180_esd_esd_diode__all.svg": "2d3d86cc1bb73a47b580f3d450b916754db8bfeeff98b410fd60d32d0c4443d1",
         "gf180_esd_esd_diode.cdl": "66915830ff204a8984f788a369d357d91eb105a805b9be0c4a5adc0d4acabb6a",
         "gf180_esd_esd_diode.extracted.cir": "df69228cbaacc5e4ff16eabc1ed321b090dd9083e5182060e7feaecd48852ba9"
       }
