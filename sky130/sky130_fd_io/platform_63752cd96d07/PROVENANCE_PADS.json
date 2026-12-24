@@ -1,8 +1,8 @@
 {
   "schema_version": "io-lab.pad_cells.v1",
-  "generated_at": "2026-12-24T07:10:27.411058+00:00",
+  "generated_at": "2026-12-24T07:14:30.598910+00:00",
   "producer": "ios/io-pad-generation/scripts/gen_bondpad.py",
-  "drc_tool": "KLayout 0.30.7 (drc_sky130.lydrc, report-path patch)",
+  "drc_tool": "KLayout 0.30.7 (drc_sky130.lydrc, AL-flow + report + m2.5 patch)",
   "entries": [
     {
       "cell": "sky130_pad_wirebond_cup",
@@ -18,6 +18,29 @@
       "stats": {
         "met4": 1,
         "met5": 1,
+        "via4": 1512
+      }
+    },
+    {
+      "cell": "sky130_pad_wirebond_fullstack",
+      "kind": "wirebond_fullstack",
+      "width_um": 65.4,
+      "height_um": 75.4,
+      "gds": "pad_cells/sky130_pad_wirebond_fullstack.gds",
+      "gds_sha256": "db5ae23e8e0e3a26011fb258941c2426c1cca0daaf1254028a420078480e6eb3",
+      "svg": "pad_cells/sky130_pad_wirebond_fullstack__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (AL-flow + report + m2.5 patch)",
+      "stats": {
+        "met1": 1,
+        "met2": 1,
+        "met3": 1,
+        "met4": 1,
+        "met5": 1,
+        "via": 30268,
+        "via2": 20174,
+        "via3": 20174,
         "via4": 1512
       }
     },
@@ -87,6 +110,30 @@
         "met4": 1,
         "met5": 1,
         "via4": 1240
+      }
+    },
+    {
+      "cell": "sky130_pad_rf_gsg",
+      "kind": "rf_gsg",
+      "width_um": 260.0,
+      "height_um": 66.0,
+      "gds": "pad_cells/sky130_pad_rf_gsg.gds",
+      "gds_sha256": "849555cf83e989a5b3902343a00bcaa34d0d1ba4836347f03858ff7ea0720f0c",
+      "svg": "pad_cells/sky130_pad_rf_gsg__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/sky130/drc/klayout/drc_sky130.lydrc (AL-flow + report + m2.5 patch)",
+      "stats": {
+        "met2": 2,
+        "met3": 2,
+        "met5": 2,
+        "met1": 2,
+        "via": 42632,
+        "via4": 2178,
+        "via3": 28322,
+        "met4": 2,
+        "via2": 28322,
+        "SIG_top_vias": 1041
       }
     }
   ]

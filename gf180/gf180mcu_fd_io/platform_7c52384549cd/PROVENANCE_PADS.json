@@ -1,6 +1,6 @@
 {
   "schema_version": "io-lab.pad_cells.v1",
-  "generated_at": "2026-12-24T06:51:07.765582+00:00",
+  "generated_at": "2026-12-24T07:14:30.185812+00:00",
   "producer": "ios/io-pad-generation/scripts/gen_bondpad.py",
   "drc_tool": "KLayout 0.30.7 (gf180mcu.drc, 5LM)",
   "entries": [
@@ -118,21 +118,21 @@
       "width_um": 260.0,
       "height_um": 66.0,
       "gds": "pad_cells/gf180_pad_rf_gsg.gds",
-      "gds_sha256": "634023bf55fea379e84b34d943c3fbe3bca0bf72f0ac651c4e91f9cab3ec8906",
+      "gds_sha256": "f680141e4d4435e739bcbd24fb25ce21acb8ac25ac2f434b61f6f0e6a7ca7e8e",
       "svg": "pad_cells/gf180_pad_rf_gsg__all.svg",
       "drc_status": "drc_clean",
       "drc_violations": 0,
       "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
       "stats": {
         "Via4": 16562,
-        "Metal5": 2,
-        "Metal4": 2,
-        "Via2": 16562,
-        "Metal1": 2,
-        "Metal3": 2,
         "Metal2": 2,
-        "Via1": 16562,
+        "Via2": 16562,
+        "Metal4": 2,
         "Via3": 16562,
+        "Metal3": 2,
+        "Metal5": 2,
+        "Via1": 16562,
+        "Metal1": 2,
         "SIG_top_vias": 6409
       }
     }

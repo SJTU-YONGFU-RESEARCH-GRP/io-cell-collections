@@ -1,6 +1,6 @@
 {
   "schema_version": "io-lab.pad_cells.v1",
-  "generated_at": "2026-12-24T07:10:27.405258+00:00",
+  "generated_at": "2026-12-24T07:14:30.418994+00:00",
   "producer": "ios/io-pad-generation/scripts/gen_bondpad.py",
   "drc_tool": "KLayout 0.30.7 (ihp-sg13g2.drc + sg13g2_tech_default.json)",
   "entries": [
@@ -114,6 +114,34 @@
         "TopMetal1": 1,
         "TopMetal2": 1,
         "TopVia2": 880
+      }
+    },
+    {
+      "cell": "sg13g2_pad_rf_gsg",
+      "kind": "rf_gsg",
+      "width_um": 260.0,
+      "height_um": 66.0,
+      "gds": "pad_cells/sg13g2_pad_rf_gsg.gds",
+      "gds_sha256": "ef86838791db2605269d89a682c0692a4fd3aa74d7d5d2b2772194d1c4286ba7",
+      "svg": "pad_cells/sg13g2_pad_rf_gsg__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/ihp_sg13g2/drc/klayout/platform_02c0a791f1ee/tech/drc/ihp-sg13g2.drc",
+      "stats": {
+        "TopVia2": 1352,
+        "Via3": 28322,
+        "Metal3": 2,
+        "Via1": 28322,
+        "Metal5": 2,
+        "Metal4": 2,
+        "TopMetal2": 2,
+        "Metal1": 2,
+        "Via2": 28322,
+        "Via4": 28322,
+        "Metal2": 2,
+        "TopMetal1": 2,
+        "TopVia1": 6962,
+        "SIG_top_vias": 641
       }
     }
   ]
