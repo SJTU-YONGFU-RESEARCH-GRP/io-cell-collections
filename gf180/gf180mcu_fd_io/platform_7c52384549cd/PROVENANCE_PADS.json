@@ -1,0 +1,140 @@
+{
+  "schema_version": "io-lab.pad_cells.v1",
+  "generated_at": "2026-12-24T06:51:07.765582+00:00",
+  "producer": "ios/io-pad-generation/scripts/gen_bondpad.py",
+  "drc_tool": "KLayout 0.30.7 (gf180mcu.drc, 5LM)",
+  "entries": [
+    {
+      "cell": "gf180_pad_wirebond_cup",
+      "kind": "wirebond_cup",
+      "width_um": 68.0,
+      "height_um": 64.0,
+      "gds": "pad_cells/gf180_pad_wirebond_cup.gds",
+      "gds_sha256": "b5e0a12b2339994ce05bda8ecb5e26c3e82c429bf250a8563f3a845d25b90f26",
+      "svg": "pad_cells/gf180_pad_wirebond_cup__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Metal4": 1,
+        "Metal5": 1,
+        "Via4": 9991
+      }
+    },
+    {
+      "cell": "gf180_pad_wirebond_fullstack",
+      "kind": "wirebond_fullstack",
+      "width_um": 68.0,
+      "height_um": 64.0,
+      "gds": "pad_cells/gf180_pad_wirebond_fullstack.gds",
+      "gds_sha256": "bb71890068937905f314cd4f53856a742b889b60e6b7395056c4ac7e45d6a366",
+      "svg": "pad_cells/gf180_pad_wirebond_fullstack__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Metal1": 1,
+        "Metal2": 1,
+        "Metal3": 1,
+        "Metal4": 1,
+        "Metal5": 1,
+        "Via1": 9991,
+        "Via2": 9991,
+        "Via3": 9991,
+        "Via4": 9991
+      }
+    },
+    {
+      "cell": "gf180_pad_wirebond_staggered",
+      "kind": "wirebond_staggered",
+      "width_um": 112.2,
+      "height_um": 144.0,
+      "gds": "pad_cells/gf180_pad_wirebond_staggered.gds",
+      "gds_sha256": "e6243d0468315df03d04708669cc6436adb5c3abc5a97a17a7f8f6f6e78111e6",
+      "svg": "pad_cells/gf180_pad_wirebond_staggered__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Via4": 19982,
+        "Metal4": 2,
+        "Metal5": 2
+      }
+    },
+    {
+      "cell": "gf180_pad_flip_chip_ubm",
+      "kind": "flip_chip_ubm",
+      "width_um": 84.0,
+      "height_um": 84.0,
+      "gds": "pad_cells/gf180_pad_flip_chip_ubm.gds",
+      "gds_sha256": "502fd1a0c7b9c5b22a718920b3cae6cbac9beba0a6928d7ff5d900f03b357de9",
+      "svg": "pad_cells/gf180_pad_flip_chip_ubm__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Metal4": 1,
+        "Metal5": 1,
+        "Via4": 11516
+      }
+    },
+    {
+      "cell": "gf180_pad_flip_chip_rdl",
+      "kind": "flip_chip_rdl",
+      "width_um": 142.0,
+      "height_um": 84.0,
+      "gds": "pad_cells/gf180_pad_flip_chip_rdl.gds",
+      "gds_sha256": "978902a5368d55175d2f4eab0b0b5d27e78d883c5c92ea988adf75334a5e7ea5",
+      "svg": "pad_cells/gf180_pad_flip_chip_rdl__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Metal4": 1,
+        "Metal5": 1,
+        "Via4": 11516
+      }
+    },
+    {
+      "cell": "gf180_pad_rf_bondpad",
+      "kind": "rf_bondpad",
+      "width_um": 68.0,
+      "height_um": 64.0,
+      "gds": "pad_cells/gf180_pad_rf_bondpad.gds",
+      "gds_sha256": "fd29f9959c707d2fb26c53928dcb5d84ba0dff12cf20016fe65ffb1fc773c47a",
+      "svg": "pad_cells/gf180_pad_rf_bondpad__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Metal4": 1,
+        "Metal5": 1,
+        "Via4": 7321
+      }
+    },
+    {
+      "cell": "gf180_pad_rf_gsg",
+      "kind": "rf_gsg",
+      "width_um": 260.0,
+      "height_um": 66.0,
+      "gds": "pad_cells/gf180_pad_rf_gsg.gds",
+      "gds_sha256": "634023bf55fea379e84b34d943c3fbe3bca0bf72f0ac651c4e91f9cab3ec8906",
+      "svg": "pad_cells/gf180_pad_rf_gsg__all.svg",
+      "drc_status": "drc_clean",
+      "drc_violations": 0,
+      "drc_deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc",
+      "stats": {
+        "Via4": 16562,
+        "Metal5": 2,
+        "Metal4": 2,
+        "Via2": 16562,
+        "Metal1": 2,
+        "Metal3": 2,
+        "Metal2": 2,
+        "Via1": 16562,
+        "Via3": 16562,
+        "SIG_top_vias": 6409
+      }
+    }
+  ]
+}
