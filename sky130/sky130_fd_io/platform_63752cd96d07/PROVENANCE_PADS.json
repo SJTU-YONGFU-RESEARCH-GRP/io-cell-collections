@@ -19,7 +19,12 @@
         "met4": 1,
         "met5": 1,
         "via4": 1512
-      }
+      },
+      "lef": "pad_cells/sky130_pad_wirebond_cup.lef",
+      "lef_sha256": "1284be01c3cc47aede5cd29604024abb3a660250a29a91543d2aafbfd3d83e25",
+      "verilog": "pad_cells/sky130_pad_wirebond_cup.v",
+      "verilog_sha256": "f50c1b58350ba54e470f79a775c387f0de2bdb70d0f6dc1c35896c42876f765d",
+      "yosys_pass": true
     },
     {
       "cell": "sky130_pad_wirebond_fullstack",
@@ -42,7 +47,12 @@
         "via2": 20174,
         "via3": 20174,
         "via4": 1512
-      }
+      },
+      "lef": "pad_cells/sky130_pad_wirebond_fullstack.lef",
+      "lef_sha256": "c946591635d9bebfff479501fc957bb69e9f75d3aa45dfec652d3fff5729e7d9",
+      "verilog": "pad_cells/sky130_pad_wirebond_fullstack.v",
+      "verilog_sha256": "d57f692f269ad13ee828b3e2863c5168941a546243dbd65b72b9d425b644d64a",
+      "yosys_pass": true
     },
     {
       "cell": "sky130_pad_wirebond_staggered",
@@ -59,7 +69,12 @@
         "via4": 3024,
         "met4": 2,
         "met5": 2
-      }
+      },
+      "lef": "pad_cells/sky130_pad_wirebond_staggered.lef",
+      "lef_sha256": "5a4193a9efecd573d4d47593966b9f60b6c8eac388b8099ea3127d6b17c04bb6",
+      "verilog": "pad_cells/sky130_pad_wirebond_staggered.v",
+      "verilog_sha256": "c2bfa7b97c97cb551255085e2d97f049ca543295cd9899a97f04f9edf7c0dd10",
+      "yosys_pass": true
     },
     {
       "cell": "sky130_pad_flip_chip_ubm",
@@ -76,7 +91,12 @@
         "met4": 1,
         "met5": 1,
         "via4": 1885
-      }
+      },
+      "lef": "pad_cells/sky130_pad_flip_chip_ubm.lef",
+      "lef_sha256": "e331e741396c683fce2f2a6c469a9bb695b72983f9589e395238129316d51014",
+      "verilog": "pad_cells/sky130_pad_flip_chip_ubm.v",
+      "verilog_sha256": "4094d06ba7368953575c8ce5a68e0d9a5c1a65dac4d2dd194c4106f1d5aa2431",
+      "yosys_pass": true
     },
     {
       "cell": "sky130_pad_flip_chip_rdl",
@@ -93,7 +113,12 @@
         "met4": 1,
         "met5": 1,
         "via4": 1885
-      }
+      },
+      "lef": "pad_cells/sky130_pad_flip_chip_rdl.lef",
+      "lef_sha256": "743ebdc19e6b2f3140f2d6611a64030848b42a60dcffa821b677468e5ffe335d",
+      "verilog": "pad_cells/sky130_pad_flip_chip_rdl.v",
+      "verilog_sha256": "c6e31d2b6e8eca53812d264f3b2032aa0a3db2ceddd80387572e0265e3b8be4f",
+      "yosys_pass": true
     },
     {
       "cell": "sky130_pad_rf_bondpad",
@@ -110,7 +135,12 @@
         "met4": 1,
         "met5": 1,
         "via4": 1240
-      }
+      },
+      "lef": "pad_cells/sky130_pad_rf_bondpad.lef",
+      "lef_sha256": "f2822064a05903da21ed6727ceccea602a73e1f9b2b6c247387641cf655c9172",
+      "verilog": "pad_cells/sky130_pad_rf_bondpad.v",
+      "verilog_sha256": "1d9eedca924d4dcf3b0be96bbcf2b443e1ef8e6a7a69a6310a2420684a4b8b8a",
+      "yosys_pass": true
     },
     {
       "cell": "sky130_pad_rf_gsg",
@@ -134,7 +164,12 @@
         "met4": 2,
         "via2": 28322,
         "SIG_top_vias": 1041
-      }
+      },
+      "lef": "pad_cells/sky130_pad_rf_gsg.lef",
+      "lef_sha256": "4e2c480a6d764aa8e3e4df0588f276e462b627b8b19ad34dfe78dc79a7efd0e2",
+      "verilog": "pad_cells/sky130_pad_rf_gsg.v",
+      "verilog_sha256": "7a2602e549d51d10c4653f2ee95f19c710fa3e4473dd011dfa4922d55ee823d4",
+      "yosys_pass": true
     }
   ]
 }

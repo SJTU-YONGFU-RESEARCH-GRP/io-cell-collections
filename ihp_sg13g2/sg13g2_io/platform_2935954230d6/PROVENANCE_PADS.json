@@ -19,7 +19,12 @@
         "TopMetal1": 1,
         "TopMetal2": 1,
         "TopVia2": 961
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_wirebond_cup.lef",
+      "lef_sha256": "55f49caded54b978e916611b89e0d76afa95b9852bee7bec4285078c26473aa5",
+      "verilog": "pad_cells/sg13g2_pad_wirebond_cup.v",
+      "verilog_sha256": "0ee2df63fdf6363ebc575062175f55277571868db2b0ca6974ce06135f7c987d",
+      "yosys_pass": true
     },
     {
       "cell": "sg13g2_pad_wirebond_fullstack",
@@ -46,7 +51,12 @@
         "Via4": 19881,
         "TopVia1": 4900,
         "TopVia2": 961
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_wirebond_fullstack.lef",
+      "lef_sha256": "6752f25e6b98bc1171766b7fac7125296c79ac18e454233f07e582d47e5b830c",
+      "verilog": "pad_cells/sg13g2_pad_wirebond_fullstack.v",
+      "verilog_sha256": "6e920ef856127e226c685b775b60030dcc91ab95268e346932694e64e8b62b9c",
+      "yosys_pass": true
     },
     {
       "cell": "sg13g2_pad_wirebond_staggered",
@@ -63,7 +73,12 @@
         "TopMetal1": 2,
         "TopVia2": 1922,
         "TopMetal2": 2
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_wirebond_staggered.lef",
+      "lef_sha256": "fccb36202bea22894ed006061faefd6fabd3204d55a256c0602e2ab9a193d1e5",
+      "verilog": "pad_cells/sg13g2_pad_wirebond_staggered.v",
+      "verilog_sha256": "51763073bf62e58a0d835984f44b302b3eea12523d5716f0151a58d75a15e088",
+      "yosys_pass": true
     },
     {
       "cell": "sg13g2_pad_flip_chip_ubm",
@@ -80,7 +95,12 @@
         "TopMetal1": 1,
         "TopMetal2": 1,
         "TopVia2": 1177
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_flip_chip_ubm.lef",
+      "lef_sha256": "8731f85501c92fc84dc81ad30ef0c2f6174b14a6e6344febaf6fdfa26d3765aa",
+      "verilog": "pad_cells/sg13g2_pad_flip_chip_ubm.v",
+      "verilog_sha256": "644d2140ce937bb4a32040b61405c605364f90b4c582c1e47c95d199fa713d58",
+      "yosys_pass": true
     },
     {
       "cell": "sg13g2_pad_flip_chip_rdl",
@@ -97,7 +117,12 @@
         "TopMetal1": 1,
         "TopMetal2": 1,
         "TopVia2": 1177
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_flip_chip_rdl.lef",
+      "lef_sha256": "206617310c68b3edded302ed617dbd7191d083d60241ad46bf9bae61dbdb6613",
+      "verilog": "pad_cells/sg13g2_pad_flip_chip_rdl.v",
+      "verilog_sha256": "f1b411bfa30a96caf8e5a0876c88b8e6e2fc3fa34bcbb501bc596f90432ac25d",
+      "yosys_pass": true
     },
     {
       "cell": "sg13g2_pad_rf_bondpad",
@@ -114,7 +139,12 @@
         "TopMetal1": 1,
         "TopMetal2": 1,
         "TopVia2": 880
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_rf_bondpad.lef",
+      "lef_sha256": "577ff1194a010a9bc676924660abbf6b9b9f0dc2156f0c339ff855203529bb0f",
+      "verilog": "pad_cells/sg13g2_pad_rf_bondpad.v",
+      "verilog_sha256": "d5f02bf2481636f4f92d5bc3ad7db6177db6e74f3a540b51f427f1d1de31eb7c",
+      "yosys_pass": true
     },
     {
       "cell": "sg13g2_pad_rf_gsg",
@@ -142,7 +172,12 @@
         "TopMetal1": 2,
         "TopVia1": 6962,
         "SIG_top_vias": 641
-      }
+      },
+      "lef": "pad_cells/sg13g2_pad_rf_gsg.lef",
+      "lef_sha256": "46e3ecbee001d314c62cb5497179b8ba85b68a256ca600f771e18a4f3eeec25f",
+      "verilog": "pad_cells/sg13g2_pad_rf_gsg.v",
+      "verilog_sha256": "202d4e561d28707d2e0c3db07b3ef253e31200240bb2edcb95ea665d0c4fd905",
+      "yosys_pass": true
     }
   ]
 }
