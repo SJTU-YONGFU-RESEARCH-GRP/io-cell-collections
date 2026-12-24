@@ -1,0 +1,16 @@
+
+* cell gf180_esd_esd_diode
+* pin VSS
+* pin PAD_N
+* pin PAD_P
+* pin VDD
+.SUBCKT gf180_esd_esd_diode 1 2 3 4
+* net 1 VSS
+* net 2 PAD_N
+* net 3 PAD_P
+* net 4 VDD
+* device instance $1 r0 *1 30,10.25 np_6p0
+D$1 1 2 np_6p0 A=702.24P P=132.2U
+* device instance $2 r0 *1 30,27.55 pn_6p0
+D$2 3 4 pn_6p0 A=702.24P P=132.2U
+.ENDS gf180_esd_esd_diode

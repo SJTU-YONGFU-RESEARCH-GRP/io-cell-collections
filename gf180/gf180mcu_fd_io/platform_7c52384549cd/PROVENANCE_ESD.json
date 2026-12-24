@@ -1,0 +1,81 @@
+{
+  "generator": "ios/io-esd-pcell-generation/scripts/gen_esd_pcell.py",
+  "config": "ios/io-esd-pcell-generation/configs/gf180.json",
+  "pdk": "gf180",
+  "library": "gf180mcu_fd_io",
+  "platform": "platform_7c52384549cd",
+  "cells": [
+    {
+      "cell": "gf180_esd_ggnmos_sab",
+      "kind": "ggnmos_sab",
+      "width_um": 61.88,
+      "height_um": 59.0,
+      "fits_io_box": true,
+      "meta": {
+        "fingers": 8,
+        "finger_w_um": 38.0,
+        "l_um": 1.15,
+        "cols": 8,
+        "rows": 1,
+        "s_sab_um": 0.28,
+        "d_sab_um": 3.78,
+        "contacts": 2612,
+        "via1": 792,
+        "via2": 792,
+        "via3": 792,
+        "total_vias": 2376
+      },
+      "drc": {
+        "status": "drc_clean",
+        "total_violations": 0,
+        "deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc"
+      },
+      "lvs": {
+        "status": "lvs_matched",
+        "deck": "libs/pv/public-pv/gf180/lvs/klayout/platform_8098479fd61d/lvs/gf180mcu.lvs",
+        "lvs_sub": "VSS",
+        "extracted_summary": "M$1 2 1 1 1 nmos_6p0_sab L=1.15U W=304U AS=860.32P AD=860.32P PS=387.28U PD=387.28U"
+      },
+      "files": {
+        "gf180_esd_ggnmos_sab.gds": "144480ee7bcfb46a0e0c1c7bfa96e9ef12c90f2b3dbaa3988000ce449c7cb78f",
+        "gf180_esd_ggnmos_sab__all.svg": "b55f8156eb45fce3935b122d4f0d758d90767ffd222bcf2424b9f306f4495b76",
+        "gf180_esd_ggnmos_sab.cdl": "bc516d7f1ed87f9f5f240a2ef35e9cbb9a90c5dcbb9563b3cf13d14c7a5a8888",
+        "gf180_esd_ggnmos_sab.extracted.cir": "696e865d8c74d33b8acc06a8bace3d5400f54a860335f2415487d32d4d4aa8d9"
+      }
+    },
+    {
+      "cell": "gf180_esd_esd_diode",
+      "kind": "esd_diode",
+      "width_um": 60.0,
+      "height_um": 40.0,
+      "fits_io_box": true,
+      "meta": {
+        "diode_bars": 2,
+        "bar_w_um": 52.8,
+        "bar_h_um": 13.3,
+        "contacts": 6828,
+        "via1": 3570,
+        "via2": 3570,
+        "via3": 3570,
+        "total_vias": 10710
+      },
+      "drc": {
+        "status": "drc_clean",
+        "total_violations": 0,
+        "deck": "libs/pv/public-pv/gf180/drc/klayout/platform_41cbc788d9dc/drc/gf180mcu.drc"
+      },
+      "lvs": {
+        "status": "lvs_matched",
+        "deck": "libs/pv/public-pv/gf180/lvs/klayout/platform_8098479fd61d/lvs/gf180mcu.lvs",
+        "lvs_sub": "VSS",
+        "extracted_summary": "D$1 1 2 np_6p0 A=702.24P P=132.2U; D$2 3 4 pn_6p0 A=702.24P P=132.2U"
+      },
+      "files": {
+        "gf180_esd_esd_diode.gds": "4fd44eb5bd5d3c18cfcf43ee4bebcdf63173e615274561840838045be5c5fda4",
+        "gf180_esd_esd_diode__all.svg": "d78e5807b0602c3acf59506a5ddb4860cb9aaba783b1d2581f9fcc4dec45ecb3",
+        "gf180_esd_esd_diode.cdl": "66915830ff204a8984f788a369d357d91eb105a805b9be0c4a5adc0d4acabb6a",
+        "gf180_esd_esd_diode.extracted.cir": "df69228cbaacc5e4ff16eabc1ed321b090dd9083e5182060e7feaecd48852ba9"
+      }
+    }
+  ]
+}

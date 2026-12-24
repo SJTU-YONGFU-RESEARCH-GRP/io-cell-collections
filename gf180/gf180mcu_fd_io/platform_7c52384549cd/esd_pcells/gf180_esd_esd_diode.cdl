@@ -1,0 +1,4 @@
+.subckt gf180_esd_esd_diode PAD_N PAD_P VDD VSS
+D1 PAD_N VSS np_6p0
+D2 PAD_P VDD pn_6p0
+.ends gf180_esd_esd_diode
