@@ -1,0 +1,5 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 26/12/2026 00:32
+
+.SUBCKT sg13g2_esd_bjt_pnp C B E
+Q$1 C B E pnpMPA A=100p P=40u m=1
+.ENDS sg13g2_esd_bjt_pnp
