@@ -1,0 +1,14 @@
+
+* cell gf180_esd_local_cdm_clamp
+* pin VSS
+* pin PAD_IN
+* pin CORE_IN
+.SUBCKT gf180_esd_local_cdm_clamp 1 2 3
+* net 1 VSS
+* net 2 PAD_IN
+* net 3 CORE_IN
+* device instance $1 r0 *1 4.32,12.2 ppolyf_u
+R$1 2 3 1 9100 ppolyf_u L=20.8U W=0.8U
+* device instance $3 r0 *1 12.435,12.2 nmos_6p0_sab
+M$3 3 1 1 1 nmos_6p0_sab L=1.15U W=24U AS=73.92P AD=73.92P PS=48.32U PD=48.32U
+.ENDS gf180_esd_local_cdm_clamp

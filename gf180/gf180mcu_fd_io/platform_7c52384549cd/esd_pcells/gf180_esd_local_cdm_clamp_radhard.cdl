@@ -1,0 +1,4 @@
+.SUBCKT gf180_esd_local_cdm_clamp_radhard VSS PAD_IN CORE_IN
+R1 PAD_IN CORE_IN VSS 9100 ppolyf_u L=20.8U W=0.8U
+M1 CORE_IN VSS VSS VSS nmos_6p0_sab L=1.15U W=24U
+.ENDS gf180_esd_local_cdm_clamp_radhard
