@@ -1,0 +1,4 @@
+* Behavioral/physical placeholder (open-PDK LVS has no standalone SCR primitive)
+.SUBCKT gf180_esd_scr ANODE CATHODE VSS
+D1 ANODE ANODE pn_6p0 A=72P P=64.8U
+.ENDS gf180_esd_scr

@@ -1,0 +1,9 @@
+
+* cell gf180_esd_scr
+.SUBCKT gf180_esd_scr
+* net 2 VSS
+* net 3 ANODE
+* net 4 CATHODE
+* device instance $1 r0 *1 7.6,18.6 pn_6p0
+D$1 3 3 pn_6p0 A=72P P=64.8U
+.ENDS gf180_esd_scr
