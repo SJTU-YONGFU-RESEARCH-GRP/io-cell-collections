@@ -1,0 +1,5 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 26/12/2026 00:17
+
+.SUBCKT sg13g2_esd_poly_res_rc P N
+R$4 N P \$6 rppd w=0.94u l=40u ps=0u b=0 m=1
+.ENDS sg13g2_esd_poly_res_rc
