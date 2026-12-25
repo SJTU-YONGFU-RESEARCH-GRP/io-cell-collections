@@ -1,0 +1,15 @@
+
+* cell gf180_esd_diode_stack
+.SUBCKT gf180_esd_diode_stack
+* net 2 VSS
+* net 3 ANODE
+* net 7 CATHODE
+* device instance $1 r0 *1 9.2,6.2 pn_6p0
+D$1 3 4 pn_6p0 A=40P P=28U
+* device instance $2 r0 *1 22.8,6.2 pn_6p0
+D$2 4 5 pn_6p0 A=40P P=28U
+* device instance $3 r0 *1 36.4,6.2 pn_6p0
+D$3 5 6 pn_6p0 A=40P P=28U
+* device instance $4 r0 *1 50,6.2 pn_6p0
+D$4 6 7 pn_6p0 A=40P P=28U
+.ENDS gf180_esd_diode_stack

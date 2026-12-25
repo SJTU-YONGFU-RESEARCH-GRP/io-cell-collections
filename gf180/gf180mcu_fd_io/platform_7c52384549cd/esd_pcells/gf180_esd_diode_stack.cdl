@@ -1,0 +1,6 @@
+.SUBCKT gf180_esd_diode_stack ANODE CATHODE VSS
+D1 ANODE N1 pn_6p0 A=40P P=28U
+D2 N1 N2 pn_6p0 A=40P P=28U
+D3 N2 N3 pn_6p0 A=40P P=28U
+D4 N3 CATHODE pn_6p0 A=40P P=28U
+.ENDS gf180_esd_diode_stack
