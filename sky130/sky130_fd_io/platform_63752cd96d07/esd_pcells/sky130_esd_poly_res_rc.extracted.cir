@@ -1,0 +1,12 @@
+* Extracted by KLayout with SKY130 LVS runset on : 26/12/2026 01:01
+
+.SUBCKT sky130_esd_poly_res_rc
+R$1 \$6 \$8 sky130_gnd sky130_fd_pr__res_high_po_0p69 R=4634.7826087 L=10
++ W=0.69 A=6.9 P=21.38
+R$2 \$12 \$7 sky130_gnd sky130_fd_pr__res_high_po_0p69 R=4634.7826087 L=10
++ W=0.69 A=6.9 P=21.38
+R$3 \$11 \$13 sky130_gnd sky130_fd_pr__res_high_po_0p69 R=4634.7826087 L=10
++ W=0.69 A=6.9 P=21.38
+R$4 \$9 \$10 sky130_gnd sky130_fd_pr__res_high_po_0p69 R=4634.7826087 L=10
++ W=0.69 A=6.9 P=21.38
+.ENDS sky130_esd_poly_res_rc
