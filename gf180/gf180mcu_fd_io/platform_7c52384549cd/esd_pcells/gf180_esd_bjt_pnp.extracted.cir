@@ -1,0 +1,12 @@
+
+* cell gf180_esd_bjt_pnp
+* pin C
+* pin B
+* pin E
+.SUBCKT gf180_esd_bjt_pnp 1 2 3
+* net 1 C
+* net 2 B
+* net 3 E
+* device instance $1 r0 *1 12.2,12.2 vpnp_10x10
+Q$1 1 2 3 vpnp_10x10 AE=100P PE=40U AB=256P PB=64U AC=256P PC=64U NE=1
+.ENDS gf180_esd_bjt_pnp
