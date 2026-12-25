@@ -1,0 +1,3 @@
+.SUBCKT gf180_esd_poly_res_rc P N VSS
+R1 P N VSS 124950 ppolyf_u L=285.6U W=0.8U
+.ENDS gf180_esd_poly_res_rc

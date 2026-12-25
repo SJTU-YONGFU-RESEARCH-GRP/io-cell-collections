@@ -1,0 +1,12 @@
+
+* cell gf180_esd_poly_res_cdm
+* pin P
+* pin N
+* pin VSS
+.SUBCKT gf180_esd_poly_res_cdm 1 2 3
+* net 1 P
+* net 2 N
+* net 3 VSS
+* device instance $1 r0 *1 9.85,3.2 ppolyf_u
+R$1 1 2 3 98 ppolyf_u L=2.8U W=10U
+.ENDS gf180_esd_poly_res_cdm

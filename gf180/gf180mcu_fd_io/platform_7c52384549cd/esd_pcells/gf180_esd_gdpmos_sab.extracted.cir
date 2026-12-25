@@ -1,0 +1,11 @@
+
+* cell gf180_esd_gdpmos_sab
+* pin VDD
+* pin PAD
+.SUBCKT gf180_esd_gdpmos_sab 1 2
+* net 1 VDD
+* net 2 PAD
+* device instance $1 r0 *1 5.53,26.6 pmos_6p0_sab
+M$1 2 1 1 1 pmos_6p0_sab L=0.7U W=304U AS=784.32P AD=784.32P PS=383.28U
++ PD=383.28U
+.ENDS gf180_esd_gdpmos_sab

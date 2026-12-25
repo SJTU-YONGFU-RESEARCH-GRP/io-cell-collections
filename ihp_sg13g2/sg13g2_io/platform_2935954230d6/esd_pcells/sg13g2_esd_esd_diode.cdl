@@ -1,0 +1,4 @@
+.SUBCKT sg13g2_esd_esd_diode VSS PAD_N VDD PAD_P
+D1 VSS PAD_N dantenna A=834.4p P=141.8u m=1
+D2 PAD_P VDD dpantenna A=834.4p P=141.8u m=1
+.ENDS sg13g2_esd_esd_diode

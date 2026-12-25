@@ -1,0 +1,3 @@
+.SUBCKT gf180_esd_gdpmos_sab PAD VDD
+M1 PAD VDD VDD VDD pmos_6p0_sab L=0.7U W=304U
+.ENDS gf180_esd_gdpmos_sab
