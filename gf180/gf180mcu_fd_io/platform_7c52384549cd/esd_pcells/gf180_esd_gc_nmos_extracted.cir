@@ -1,7 +1,7 @@
-* Extracted by KLayout with GF180 LVS runset on : 26/12/2026 03:07
+* Extracted by KLayout with GF180 LVS runset on : 26/12/2026 03:11
 
 .SUBCKT gf180_esd_gc_nmos VSS G_COUPLE PAD
-R$1 G_COUPLE VSS VSS 24276.875 ppolyf_u L=55.49U W=0.8U
-M$3 PAD G_COUPLE VSS VSS nmos_6p0_sab L=1.15U W=176U AS=542.08P AD=542.08P
+R$1 G_COUPLE VSS VSS 24885 ppolyf_u L=56.88U W=0.8U
+M$2 PAD G_COUPLE VSS VSS nmos_6p0_sab L=1.15U W=176U AS=542.08P AD=542.08P
 + PS=247.28U PD=247.28U
 .ENDS gf180_esd_gc_nmos
