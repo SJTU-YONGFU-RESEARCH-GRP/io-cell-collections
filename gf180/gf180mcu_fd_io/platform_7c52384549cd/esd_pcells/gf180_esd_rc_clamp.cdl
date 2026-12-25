@@ -1,0 +1,4 @@
+.SUBCKT gf180_esd_rc_clamp VDD VSS G_CLAMP RC_IN RC_NODE
+R1 RC_IN RC_NODE VSS 56586.25 ppolyf_u L=129.34U W=0.8U
+M1 VDD G_CLAMP VSS VSS nmos_6p0_sab L=1.15U W=176U
+.ENDS gf180_esd_rc_clamp

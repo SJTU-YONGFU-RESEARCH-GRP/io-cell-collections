@@ -1,0 +1,13 @@
+
+* cell gf180_esd_elt_nmos
+.SUBCKT gf180_esd_elt_nmos
+* net 1 VDD
+* net 5 B
+* net 6 G
+* net 7 S
+* net 8 D
+* net 10 VSS
+* device instance $1 r0 *1 10.55,9.65 nmos_6p0
+M$1 8 6 7 10 nmos_6p0 L=1.20254484773U W=16.779U AS=52.9975P AD=9.635P
++ PS=57.647U PD=11.511U
+.ENDS gf180_esd_elt_nmos
