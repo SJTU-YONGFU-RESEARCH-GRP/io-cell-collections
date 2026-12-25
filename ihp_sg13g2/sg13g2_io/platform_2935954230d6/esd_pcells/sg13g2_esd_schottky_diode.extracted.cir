@@ -1,0 +1,5 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 26/12/2026 00:53
+
+.SUBCKT sg13g2_esd_schottky_diode S C A
+D$1 A C S schottky_nbl1 m=1
+.ENDS sg13g2_esd_schottky_diode
